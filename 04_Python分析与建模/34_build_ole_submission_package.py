@@ -100,9 +100,10 @@ def m_acc(base: str, ch: str = "\u0302") -> str:
 # Pure-Python OOXML (.docx) Builder (Academic Black & White 3-Line Styling)
 # ---------------------------------------------------------------------------
 class AcademicDocx:
-    def __init__(self, mode: str = "en"):
+    def __init__(self, mode: str = "en", show_page_numbers: bool = False):
         self.mode = mode  # "en", "zh", "bilingual"
         self.bilingual = (mode == "bilingual")
+        self.show_page_numbers = show_page_numbers
         self.body_parts: list[str] = []
         self.media_files: list[tuple[str, str, str]] = []
         self._img_counter = 0
@@ -328,6 +329,7 @@ class AcademicDocx:
         return "\n".join(self._plain_text_chunks)
 
     def save(self, out_path: Path) -> None:
+        footer_ref_xml = '<w:footerReference w:type="default" r:id="rIdFooter1"/>' if self.show_page_numbers else ""
         doc_xml = (
             '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
             '<w:document xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" '
@@ -336,11 +338,84 @@ class AcademicDocx:
             'xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">'
             "<w:body>"
             + "".join(self.body_parts)
-            + '<w:sectPr><w:pgSz w:w="12240" w:h="15840"/>'
+            + f'<w:sectPr>{footer_ref_xml}<w:pgSz w:w="12240" w:h="15840"/>'
             '<w:pgMar w:top="1296" w:right="1296" w:bottom="1296" w:left="1296" w:header="720" w:footer="720" w:gutter="0"/>'
+            '<w:cols w:space="720"/>'
             "</w:sectPr></w:body></w:document>"
         )
-        ET.fromstring(doc_xml)
+        styles_xml = (
+            '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
+            '<w:styles xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">'
+            '<w:docDefaults>'
+            '<w:rPrDefault><w:rPr>'
+            '<w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman" w:eastAsia="SimSun"/>'
+            '<w:sz w:val="21"/><w:szCs w:val="21"/>'
+            '<w:lang w:val="en-US" w:eastAsia="zh-CN" w:bidi="ar-SA"/>'
+            '</w:rPr></w:rPrDefault>'
+            '<w:pPrDefault><w:pPr><w:spacing w:after="0" w:line="240" w:lineRule="auto"/></w:pPr></w:pPrDefault>'
+            '</w:docDefaults>'
+            '<w:style w:type="paragraph" w:default="1" w:styleId="Normal">'
+            '<w:name w:val="Normal"/><w:qFormat/>'
+            '</w:style>'
+            '<w:style w:type="paragraph" w:styleId="Footer">'
+            '<w:name w:val="footer"/><w:basedOn w:val="Normal"/>'
+            '<w:pPr><w:spacing w:after="0" w:line="240" w:lineRule="auto"/><w:jc w:val="center"/></w:pPr>'
+            '<w:rPr><w:sz w:val="19"/><w:szCs w:val="19"/><w:color w:val="444444"/></w:rPr>'
+            '</w:style>'
+            '</w:styles>'
+        )
+        settings_xml = (
+            '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
+            '<w:settings xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" '
+            'xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" '
+            'xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">'
+            '<w:view w:val="print"/>'
+            '<w:zoom w:percent="100"/>'
+            '<w:bordersDoNotSurroundHeader/><w:bordersDoNotSurroundFooter/>'
+            '<w:defaultTabStop w:val="420"/>'
+            '<w:compat>'
+            '<w:compatSetting w:name="compatibilityMode" w:uri="http://schemas.microsoft.com/office/word" w:val="15"/>'
+            '<w:compatSetting w:name="overrideTableStyleFontSizeAndJustification" w:uri="http://schemas.microsoft.com/office/word" w:val="1"/>'
+            '<w:compatSetting w:name="enableOpenTypeFeatures" w:uri="http://schemas.microsoft.com/office/word" w:val="1"/>'
+            '</w:compat>'
+            '<m:mathPr>'
+            '<m:mathFont m:val="Cambria Math"/><m:brkBin m:val="before"/><m:brkBinSub m:val="--"/>'
+            '<m:smallFrac m:val="0"/><m:dispDef/><m:lMargin m:val="0"/><m:rMargin m:val="0"/>'
+            '<m:defJc m:val="centerGroup"/><m:wrapIndent m:val="1440"/>'
+            '<m:intLim m:val="subSup"/><m:naryLim m:val="undOvr"/>'
+            '</m:mathPr>'
+            '<w:themeFontLang w:val="en-US" w:eastAsia="zh-CN"/>'
+            '<w:decimalSymbol w:val="."/><w:listSeparator w:val=","/>'
+            '</w:settings>'
+        )
+        footer_xml = None
+        if self.show_page_numbers:
+            f_rpr = (
+                '<w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>'
+                '<w:color w:val="444444"/><w:sz w:val="19"/><w:szCs w:val="19"/></w:rPr>'
+            )
+            footer_xml = (
+                '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
+                '<w:ftr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">'
+                '<w:p><w:pPr><w:pStyle w:val="Footer"/><w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/><w:jc w:val="center"/></w:pPr>'
+                f'<w:r>{f_rpr}<w:fldChar w:fldCharType="begin"/></w:r>'
+                f'<w:r>{f_rpr}<w:instrText xml:space="preserve"> PAGE </w:instrText></w:r>'
+                f'<w:r>{f_rpr}<w:fldChar w:fldCharType="separate"/></w:r>'
+                f'<w:r>{f_rpr}<w:t>1</w:t></w:r>'
+                f'<w:r>{f_rpr}<w:fldChar w:fldCharType="end"/></w:r>'
+                f'<w:r>{f_rpr}<w:t xml:space="preserve"> / </w:t></w:r>'
+                f'<w:r>{f_rpr}<w:fldChar w:fldCharType="begin"/></w:r>'
+                f'<w:r>{f_rpr}<w:instrText xml:space="preserve"> NUMPAGES </w:instrText></w:r>'
+                f'<w:r>{f_rpr}<w:fldChar w:fldCharType="separate"/></w:r>'
+                f'<w:r>{f_rpr}<w:t>1</w:t></w:r>'
+                f'<w:r>{f_rpr}<w:fldChar w:fldCharType="end"/></w:r>'
+                '</w:p></w:ftr>'
+            )
+        footer_ct = (
+            '<Override PartName="/word/footer1.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.footer+xml"/>'
+            if self.show_page_numbers
+            else ""
+        )
         ct_xml = (
             '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
             '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">'
@@ -348,6 +423,9 @@ class AcademicDocx:
             '<Default Extension="xml" ContentType="application/xml"/>'
             '<Default Extension="png" ContentType="image/png"/>'
             '<Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/>'
+            '<Override PartName="/word/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml"/>'
+            '<Override PartName="/word/settings.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.settings+xml"/>'
+            f'{footer_ct}'
             "</Types>"
         )
         rels_root = (
@@ -360,15 +438,31 @@ class AcademicDocx:
             f'<Relationship Id="{rid}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="{arc}"/>'
             for rid, arc, _ in self.media_files
         )
+        footer_rel = (
+            '<Relationship Id="rIdFooter1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/footer" Target="footer1.xml"/>'
+            if self.show_page_numbers
+            else ""
+        )
         doc_rels = (
             '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
-            f'<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">{img_rels}</Relationships>'
+            '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'
+            '<Relationship Id="rIdStyles" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/>'
+            '<Relationship Id="rIdSettings" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/settings" Target="settings.xml"/>'
+            f'{footer_rel}{img_rels}</Relationships>'
         )
+        for xml_blob in (doc_xml, styles_xml, settings_xml, ct_xml, rels_root, doc_rels):
+            ET.fromstring(xml_blob)
+        if footer_xml is not None:
+            ET.fromstring(footer_xml)
         with zipfile.ZipFile(out_path, "w", zipfile.ZIP_DEFLATED) as zf:
             zf.writestr("[Content_Types].xml", ct_xml)
             zf.writestr("_rels/.rels", rels_root)
             zf.writestr("word/_rels/document.xml.rels", doc_rels)
             zf.writestr("word/document.xml", doc_xml)
+            zf.writestr("word/styles.xml", styles_xml)
+            zf.writestr("word/settings.xml", settings_xml)
+            if footer_xml is not None:
+                zf.writestr("word/footer1.xml", footer_xml)
             for _, arc, fp in self.media_files:
                 zf.write(fp, f"word/{arc}")
 
@@ -429,7 +523,7 @@ def load_all_data() -> dict:
 
 
 def build_manuscript(mode: str, D: dict) -> tuple[AcademicDocx, str, list[str]]:
-    doc = AcademicDocx(mode=mode)
+    doc = AcademicDocx(mode=mode, show_page_numbers=True)
     b4, rob4, lat4, mod3, padim3 = D["b4"], D["rob4"], D["lat4"], D["mod3"], D["padim3"]
     inv4, inv2, looo, p28, p27, gam3 = D["inv4"], D["inv2"], D["looo"], D["p28"], D["p27"], D["gam3"]
     da, mpda = D["da"], D["mpda"]
@@ -1141,7 +1235,7 @@ def build_cover_letter(D: dict) -> AcademicDocx:
 
 def build_supplementary(D: dict) -> AcademicDocx:
     b4, gam3, p28, p27, looo = D["b4"], D["gam3"], D["p28"], D["p27"], D["looo"]
-    doc = AcademicDocx(mode="en")
+    doc = AcademicDocx(mode="en", show_page_numbers=True)
     doc.add_title("Supplementary Material: RI-SpecAD v4")
 
     # Table S1: Per-category 24 clean breakdown
