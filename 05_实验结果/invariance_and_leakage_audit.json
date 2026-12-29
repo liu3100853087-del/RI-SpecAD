@@ -1,0 +1,199 @@
+{
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "rotation_equivariance": {
+    "v1_cartesian": {
+      "n_images": 20,
+      "feat_dim": 18,
+      "per_d4": {
+        "rot_90": {
+          "rel_l2_err": 0.13548221,
+          "max_abs_err": 0.46461162,
+          "mean_patch_cos_sim": 0.99082226
+        },
+        "rot_180": {
+          "rel_l2_err": 3.486e-05,
+          "max_abs_err": 0.0001716,
+          "mean_patch_cos_sim": 1.0
+        },
+        "rot_270": {
+          "rel_l2_err": 0.13548221,
+          "max_abs_err": 0.46460983,
+          "mean_patch_cos_sim": 0.99082226
+        },
+        "hflip": {
+          "rel_l2_err": 0.08409322,
+          "max_abs_err": 0.32869679,
+          "mean_patch_cos_sim": 0.99646419
+        },
+        "hflip_rot90": {
+          "rel_l2_err": 0.10622488,
+          "max_abs_err": 0.46460965,
+          "mean_patch_cos_sim": 0.99435818
+        },
+        "hflip_rot180": {
+          "rel_l2_err": 0.08409324,
+          "max_abs_err": 0.32869637,
+          "mean_patch_cos_sim": 0.99646419
+        },
+        "hflip_rot270": {
+          "rel_l2_err": 0.10622483,
+          "max_abs_err": 0.4646115,
+          "mean_patch_cos_sim": 0.99435818
+        }
+      },
+      "per_angle": {
+        "rot_90": {
+          "rel_l2_err": 0.13548221,
+          "max_abs_err": 0.46461162,
+          "mean_patch_cos_sim": 0.99082226
+        },
+        "rot_180": {
+          "rel_l2_err": 3.486e-05,
+          "max_abs_err": 0.0001716,
+          "mean_patch_cos_sim": 1.0
+        },
+        "rot_270": {
+          "rel_l2_err": 0.13548221,
+          "max_abs_err": 0.46460983,
+          "mean_patch_cos_sim": 0.99082226
+        }
+      },
+      "worst_rel_l2_err": 0.13548221,
+      "worst_patch_cos_sim": 0.99082226
+    },
+    "legacy_v2_with_st_lap": {
+      "n_images": 20,
+      "feat_dim": 16,
+      "per_d4": {
+        "rot_90": {
+          "rel_l2_err": 5.039e-05,
+          "max_abs_err": 0.00044698,
+          "mean_patch_cos_sim": 1.0
+        },
+        "rot_180": {
+          "rel_l2_err": 3.103e-05,
+          "max_abs_err": 0.0001992,
+          "mean_patch_cos_sim": 1.0
+        },
+        "rot_270": {
+          "rel_l2_err": 2.643e-05,
+          "max_abs_err": 0.00010288,
+          "mean_patch_cos_sim": 1.0
+        },
+        "hflip": {
+          "rel_l2_err": 1.372e-05,
+          "max_abs_err": 9.215e-05,
+          "mean_patch_cos_sim": 1.0
+        },
+        "hflip_rot90": {
+          "rel_l2_err": 3.074e-05,
+          "max_abs_err": 0.00020844,
+          "mean_patch_cos_sim": 1.0
+        },
+        "hflip_rot180": {
+          "rel_l2_err": 2.806e-05,
+          "max_abs_err": 0.00017804,
+          "mean_patch_cos_sim": 1.0
+        },
+        "hflip_rot270": {
+          "rel_l2_err": 4.081e-05,
+          "max_abs_err": 0.0003823,
+          "mean_patch_cos_sim": 1.0
+        }
+      },
+      "per_angle": {
+        "rot_90": {
+          "rel_l2_err": 5.039e-05,
+          "max_abs_err": 0.00044698,
+          "mean_patch_cos_sim": 1.0
+        },
+        "rot_180": {
+          "rel_l2_err": 3.103e-05,
+          "max_abs_err": 0.0001992,
+          "mean_patch_cos_sim": 1.0
+        },
+        "rot_270": {
+          "rel_l2_err": 2.643e-05,
+          "max_abs_err": 0.00010288,
+          "mean_patch_cos_sim": 1.0
+        }
+      },
+      "worst_rel_l2_err": 5.039e-05,
+      "worst_patch_cos_sim": 1.0
+    },
+    "ri_specad_v2_enphot": {
+      "n_images": 20,
+      "feat_dim": 8,
+      "per_d4": {
+        "rot_90": {
+          "rel_l2_err": 7.341e-05,
+          "max_abs_err": 0.00076041,
+          "mean_patch_cos_sim": 1.0
+        },
+        "rot_180": {
+          "rel_l2_err": 3.009e-05,
+          "max_abs_err": 0.00025225,
+          "mean_patch_cos_sim": 1.0
+        },
+        "rot_270": {
+          "rel_l2_err": 2.541e-05,
+          "max_abs_err": 0.00010651,
+          "mean_patch_cos_sim": 1.0
+        },
+        "hflip": {
+          "rel_l2_err": 1.641e-05,
+          "max_abs_err": 0.00011078,
+          "mean_patch_cos_sim": 1.0
+        },
+        "hflip_rot90": {
+          "rel_l2_err": 3.508e-05,
+          "max_abs_err": 0.00030842,
+          "mean_patch_cos_sim": 1.0
+        },
+        "hflip_rot180": {
+          "rel_l2_err": 3.961e-05,
+          "max_abs_err": 0.00026083,
+          "mean_patch_cos_sim": 1.0
+        },
+        "hflip_rot270": {
+          "rel_l2_err": 5.993e-05,
+          "max_abs_err": 0.00060937,
+          "mean_patch_cos_sim": 1.0
+        }
+      },
+      "per_angle": {
+        "rot_90": {
+          "rel_l2_err": 7.341e-05,
+          "max_abs_err": 0.00076041,
+          "mean_patch_cos_sim": 1.0
+        },
+        "rot_180": {
+          "rel_l2_err": 3.009e-05,
+          "max_abs_err": 0.00025225,
+          "mean_patch_cos_sim": 1.0
+        },
+        "rot_270": {
+          "rel_l2_err": 2.541e-05,
+          "max_abs_err": 0.00010651,
+          "mean_patch_cos_sim": 1.0
+        }
+      },
+      "worst_rel_l2_err": 7.341e-05,
+      "worst_patch_cos_sim": 1.0
+    }
+  },
+  "differential_leakage_probe": {
+    "train_only_sigma_base": 0.014674,
+    "train_only_S_sp": 0.368281,
+    "train_only_alpha_c": 0.081378,
+    "max_diff_sigma_base": 0.0,
+    "max_diff_s_sp": 0.0,
+    "max_diff_alpha_c": 0.0,
+    "max_diff_bank": 0.0,
+    "max_diff_other_test_scores": 0.0,
+    "max_diff_other_test_maps": 0.0,
+    "perturbed_sample0_score_delta": 0.11856,
+    "passed": true
+  },
+  "elapsed_sec": 18.28
+}

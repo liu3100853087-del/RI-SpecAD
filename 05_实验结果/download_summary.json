@@ -1,0 +1,19 @@
+{
+  "mvtec": {
+    "total_repo_pngs": 6612,
+    "copied_from_pilot": 0,
+    "newly_downloaded": 1758,
+    "elapsed_sec": 152.05
+  },
+  "btad": {
+    "status": "already_present",
+    "root": "01_原始实验数据\\btad\\BTech_Dataset_transformed"
+  },
+  "visa_probe": {
+    "reachable": true,
+    "size_mb": 1840.4,
+    "speed_mb_s": 2.22
+  },
+  "disk_free_gb": 12.0,
+  "total_elapsed_sec": 156.85
+}

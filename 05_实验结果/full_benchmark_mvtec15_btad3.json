@@ -1,0 +1,3305 @@
+{
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "alpha_freq": 0.25,
+  "models": [
+    "Heavy_PatchCore_WRN50",
+    "Heavy_RISpecAD_WRN50",
+    "PaDiM_ResNet18",
+    "Edge_Base_ResNet18",
+    "Pilot_v1_Cartesian_ResNet18",
+    "RI_SpecAD_ResNet18",
+    "Edge_Base_MobileNetV3",
+    "RI_SpecAD_MobileNetV3"
+  ],
+  "macro_summary": {
+    "MVTec_Textures_5": {
+      "Heavy_PatchCore_WRN50": {
+        "image_auroc": 92.46,
+        "pixel_auroc": 97.29,
+        "pixel_ap": 50.2,
+        "aupro_30": 90.65,
+        "bank_mb": 12.0
+      },
+      "Heavy_RISpecAD_WRN50": {
+        "image_auroc": 94.73,
+        "pixel_auroc": 97.64,
+        "pixel_ap": 53.53,
+        "aupro_30": 91.52,
+        "bank_mb": 12.12
+      },
+      "PaDiM_ResNet18": {
+        "image_auroc": 95.63,
+        "pixel_auroc": 94.23,
+        "pixel_ap": 38.79,
+        "aupro_30": 86.3,
+        "bank_mb": 39.45
+      },
+      "Edge_Base_ResNet18": {
+        "image_auroc": 96.14,
+        "pixel_auroc": 96.84,
+        "pixel_ap": 46.26,
+        "aupro_30": 91.12,
+        "bank_mb": 3.0
+      },
+      "Pilot_v1_Cartesian_ResNet18": {
+        "image_auroc": 97.29,
+        "pixel_auroc": 97.36,
+        "pixel_ap": 48.61,
+        "aupro_30": 92.5,
+        "bank_mb": 3.14
+      },
+      "RI_SpecAD_ResNet18": {
+        "image_auroc": 97.38,
+        "pixel_auroc": 97.35,
+        "pixel_ap": 49.77,
+        "aupro_30": 92.63,
+        "bank_mb": 3.12
+      },
+      "Edge_Base_MobileNetV3": {
+        "image_auroc": 88.59,
+        "pixel_auroc": 96.03,
+        "pixel_ap": 52.13,
+        "aupro_30": 85.39,
+        "bank_mb": 0.56
+      },
+      "RI_SpecAD_MobileNetV3": {
+        "image_auroc": 88.91,
+        "pixel_auroc": 96.97,
+        "pixel_ap": 53.64,
+        "aupro_30": 87.76,
+        "bank_mb": 0.69
+      }
+    },
+    "MVTec_Objects_10": {
+      "Heavy_PatchCore_WRN50": {
+        "image_auroc": 93.36,
+        "pixel_auroc": 96.92,
+        "pixel_ap": 57.75,
+        "aupro_30": 88.12,
+        "bank_mb": 12.0
+      },
+      "Heavy_RISpecAD_WRN50": {
+        "image_auroc": 93.58,
+        "pixel_auroc": 96.92,
+        "pixel_ap": 57.24,
+        "aupro_30": 87.99,
+        "bank_mb": 12.12
+      },
+      "PaDiM_ResNet18": {
+        "image_auroc": 83.9,
+        "pixel_auroc": 95.64,
+        "pixel_ap": 46.85,
+        "aupro_30": 84.81,
+        "bank_mb": 39.45
+      },
+      "Edge_Base_ResNet18": {
+        "image_auroc": 94.41,
+        "pixel_auroc": 96.88,
+        "pixel_ap": 54.03,
+        "aupro_30": 89.65,
+        "bank_mb": 3.0
+      },
+      "Pilot_v1_Cartesian_ResNet18": {
+        "image_auroc": 94.46,
+        "pixel_auroc": 96.68,
+        "pixel_ap": 53.62,
+        "aupro_30": 88.85,
+        "bank_mb": 3.14
+      },
+      "RI_SpecAD_ResNet18": {
+        "image_auroc": 94.65,
+        "pixel_auroc": 96.72,
+        "pixel_ap": 53.79,
+        "aupro_30": 89.07,
+        "bank_mb": 3.12
+      },
+      "Edge_Base_MobileNetV3": {
+        "image_auroc": 93.33,
+        "pixel_auroc": 96.85,
+        "pixel_ap": 55.55,
+        "aupro_30": 89.14,
+        "bank_mb": 0.56
+      },
+      "RI_SpecAD_MobileNetV3": {
+        "image_auroc": 93.01,
+        "pixel_auroc": 96.85,
+        "pixel_ap": 55.69,
+        "aupro_30": 89.6,
+        "bank_mb": 0.69
+      }
+    },
+    "MVTec_All_15": {
+      "Heavy_PatchCore_WRN50": {
+        "image_auroc": 93.06,
+        "pixel_auroc": 97.04,
+        "pixel_ap": 55.24,
+        "aupro_30": 88.96,
+        "bank_mb": 12.0
+      },
+      "Heavy_RISpecAD_WRN50": {
+        "image_auroc": 93.96,
+        "pixel_auroc": 97.16,
+        "pixel_ap": 56.0,
+        "aupro_30": 89.17,
+        "bank_mb": 12.12
+      },
+      "PaDiM_ResNet18": {
+        "image_auroc": 87.81,
+        "pixel_auroc": 95.17,
+        "pixel_ap": 44.16,
+        "aupro_30": 85.31,
+        "bank_mb": 39.45
+      },
+      "Edge_Base_ResNet18": {
+        "image_auroc": 94.99,
+        "pixel_auroc": 96.86,
+        "pixel_ap": 51.44,
+        "aupro_30": 90.14,
+        "bank_mb": 3.0
+      },
+      "Pilot_v1_Cartesian_ResNet18": {
+        "image_auroc": 95.41,
+        "pixel_auroc": 96.9,
+        "pixel_ap": 51.95,
+        "aupro_30": 90.07,
+        "bank_mb": 3.14
+      },
+      "RI_SpecAD_ResNet18": {
+        "image_auroc": 95.56,
+        "pixel_auroc": 96.93,
+        "pixel_ap": 52.45,
+        "aupro_30": 90.26,
+        "bank_mb": 3.12
+      },
+      "Edge_Base_MobileNetV3": {
+        "image_auroc": 91.75,
+        "pixel_auroc": 96.58,
+        "pixel_ap": 54.41,
+        "aupro_30": 87.89,
+        "bank_mb": 0.56
+      },
+      "RI_SpecAD_MobileNetV3": {
+        "image_auroc": 91.65,
+        "pixel_auroc": 96.89,
+        "pixel_ap": 55.0,
+        "aupro_30": 88.99,
+        "bank_mb": 0.69
+      }
+    },
+    "BTAD_All_3": {
+      "Heavy_PatchCore_WRN50": {
+        "image_auroc": 94.37,
+        "pixel_auroc": 96.94,
+        "pixel_ap": 51.95,
+        "aupro_30": 71.28,
+        "bank_mb": 12.0
+      },
+      "Heavy_RISpecAD_WRN50": {
+        "image_auroc": 94.77,
+        "pixel_auroc": 96.9,
+        "pixel_ap": 51.86,
+        "aupro_30": 70.72,
+        "bank_mb": 12.12
+      },
+      "PaDiM_ResNet18": {
+        "image_auroc": 90.88,
+        "pixel_auroc": 96.52,
+        "pixel_ap": 42.83,
+        "aupro_30": 71.53,
+        "bank_mb": 39.45
+      },
+      "Edge_Base_ResNet18": {
+        "image_auroc": 94.16,
+        "pixel_auroc": 97.25,
+        "pixel_ap": 55.16,
+        "aupro_30": 73.04,
+        "bank_mb": 3.0
+      },
+      "Pilot_v1_Cartesian_ResNet18": {
+        "image_auroc": 93.78,
+        "pixel_auroc": 97.11,
+        "pixel_ap": 55.11,
+        "aupro_30": 71.93,
+        "bank_mb": 3.14
+      },
+      "RI_SpecAD_ResNet18": {
+        "image_auroc": 93.14,
+        "pixel_auroc": 97.21,
+        "pixel_ap": 56.09,
+        "aupro_30": 72.59,
+        "bank_mb": 3.12
+      },
+      "Edge_Base_MobileNetV3": {
+        "image_auroc": 92.82,
+        "pixel_auroc": 97.18,
+        "pixel_ap": 58.49,
+        "aupro_30": 71.44,
+        "bank_mb": 0.56
+      },
+      "RI_SpecAD_MobileNetV3": {
+        "image_auroc": 92.74,
+        "pixel_auroc": 97.15,
+        "pixel_ap": 58.5,
+        "aupro_30": 71.34,
+        "bank_mb": 0.69
+      }
+    },
+    "Overall_18": {
+      "Heavy_PatchCore_WRN50": {
+        "image_auroc": 93.28,
+        "pixel_auroc": 97.03,
+        "pixel_ap": 54.69,
+        "aupro_30": 86.01,
+        "bank_mb": 12.0
+      },
+      "Heavy_RISpecAD_WRN50": {
+        "image_auroc": 94.1,
+        "pixel_auroc": 97.12,
+        "pixel_ap": 55.31,
+        "aupro_30": 86.09,
+        "bank_mb": 12.12
+      },
+      "PaDiM_ResNet18": {
+        "image_auroc": 88.32,
+        "pixel_auroc": 95.39,
+        "pixel_ap": 43.94,
+        "aupro_30": 83.01,
+        "bank_mb": 39.45
+      },
+      "Edge_Base_ResNet18": {
+        "image_auroc": 94.85,
+        "pixel_auroc": 96.93,
+        "pixel_ap": 52.06,
+        "aupro_30": 87.29,
+        "bank_mb": 3.0
+      },
+      "Pilot_v1_Cartesian_ResNet18": {
+        "image_auroc": 95.14,
+        "pixel_auroc": 96.94,
+        "pixel_ap": 52.47,
+        "aupro_30": 87.04,
+        "bank_mb": 3.14
+      },
+      "RI_SpecAD_ResNet18": {
+        "image_auroc": 95.15,
+        "pixel_auroc": 96.98,
+        "pixel_ap": 53.06,
+        "aupro_30": 87.32,
+        "bank_mb": 3.12
+      },
+      "Edge_Base_MobileNetV3": {
+        "image_auroc": 91.93,
+        "pixel_auroc": 96.68,
+        "pixel_ap": 55.09,
+        "aupro_30": 85.15,
+        "bank_mb": 0.56
+      },
+      "RI_SpecAD_MobileNetV3": {
+        "image_auroc": 91.83,
+        "pixel_auroc": 96.93,
+        "pixel_ap": 55.59,
+        "aupro_30": 86.05,
+        "bank_mb": 0.69
+      }
+    }
+  },
+  "seed_stability_macro": {
+    "MVTec_All_15": {
+      "Edge_Base_ResNet18": {
+        "image_auroc_mean": 94.85,
+        "image_auroc_sd": 0.67,
+        "pixel_ap_mean": 51.46,
+        "pixel_ap_sd": 0.4,
+        "aupro_30_mean": 90.08,
+        "aupro_30_sd": 0.54
+      },
+      "RI_SpecAD_ResNet18": {
+        "image_auroc_mean": 95.5,
+        "image_auroc_sd": 0.6,
+        "pixel_ap_mean": 52.53,
+        "pixel_ap_sd": 0.34,
+        "aupro_30_mean": 90.3,
+        "aupro_30_sd": 0.34
+      }
+    },
+    "BTAD_All_3": {
+      "Edge_Base_ResNet18": {
+        "image_auroc_mean": 94.05,
+        "image_auroc_sd": 0.56,
+        "pixel_ap_mean": 55.24,
+        "pixel_ap_sd": 0.89,
+        "aupro_30_mean": 72.82,
+        "aupro_30_sd": 0.36
+      },
+      "RI_SpecAD_ResNet18": {
+        "image_auroc_mean": 93.06,
+        "image_auroc_sd": 0.57,
+        "pixel_ap_mean": 55.85,
+        "pixel_ap_sd": 0.53,
+        "aupro_30_mean": 72.32,
+        "aupro_30_sd": 0.39
+      }
+    },
+    "Overall_18": {
+      "Edge_Base_ResNet18": {
+        "image_auroc_mean": 94.72,
+        "image_auroc_sd": 0.65,
+        "pixel_ap_mean": 52.09,
+        "pixel_ap_sd": 0.48,
+        "aupro_30_mean": 87.2,
+        "aupro_30_sd": 0.51
+      },
+      "RI_SpecAD_ResNet18": {
+        "image_auroc_mean": 95.09,
+        "image_auroc_sd": 0.59,
+        "pixel_ap_mean": 53.09,
+        "pixel_ap_sd": 0.37,
+        "aupro_30_mean": 87.3,
+        "aupro_30_sd": 0.35
+      }
+    }
+  },
+  "wilcoxon_18cat": {
+    "RI_SpecAD_ResNet18_vs_Edge_Base_ResNet18": {
+      "image_auroc": {
+        "mean_diff": 0.303,
+        "wins_losses_ties": [
+          7,
+          8,
+          3
+        ],
+        "wilcoxon_stat": 59.0,
+        "p_two_sided": 0.97797
+      },
+      "pixel_auroc": {
+        "mean_diff": 0.049,
+        "wins_losses_ties": [
+          6,
+          9,
+          3
+        ],
+        "wilcoxon_stat": 49.0,
+        "p_two_sided": 0.5614
+      },
+      "pixel_ap": {
+        "mean_diff": 0.997,
+        "wins_losses_ties": [
+          9,
+          9,
+          0
+        ],
+        "wilcoxon_stat": 62.0,
+        "p_two_sided": 0.32473
+      },
+      "aupro_30": {
+        "mean_diff": 0.023,
+        "wins_losses_ties": [
+          10,
+          8,
+          0
+        ],
+        "wilcoxon_stat": 82.5,
+        "p_two_sided": 0.89604
+      }
+    },
+    "RI_SpecAD_ResNet18_vs_Pilot_v1_Cartesian_ResNet18": {
+      "image_auroc": {
+        "mean_diff": 0.019,
+        "wins_losses_ties": [
+          8,
+          6,
+          4
+        ],
+        "wilcoxon_stat": 46.0,
+        "p_two_sided": 0.71484
+      },
+      "pixel_auroc": {
+        "mean_diff": 0.037,
+        "wins_losses_ties": [
+          11,
+          7,
+          0
+        ],
+        "wilcoxon_stat": 60.0,
+        "p_two_sided": 0.26666
+      },
+      "pixel_ap": {
+        "mean_diff": 0.585,
+        "wins_losses_ties": [
+          12,
+          6,
+          0
+        ],
+        "wilcoxon_stat": 34.0,
+        "p_two_sided": 0.02367
+      },
+      "aupro_30": {
+        "mean_diff": 0.271,
+        "wins_losses_ties": [
+          11,
+          7,
+          0
+        ],
+        "wilcoxon_stat": 45.5,
+        "p_two_sided": 0.08147
+      }
+    }
+  },
+  "y_scrambling_mvtec15": {
+    "n_perms": 200,
+    "observed_mvtec15_image_auroc": 95.56,
+    "null_mean": 49.98,
+    "null_sd": 1.73,
+    "null_max": 54.99,
+    "count_ge_observed": 0,
+    "empirical_p": 0.005
+  },
+  "per_category": {
+    "mvtec/carpet": {
+      "dataset": "mvtec",
+      "category": "carpet",
+      "n_train": 280,
+      "n_test": 117,
+      "n_anom": 89,
+      "metrics": {
+        "Heavy_PatchCore_WRN50": {
+          "image_auroc": 96.27,
+          "pixel_auroc": 98.93,
+          "pixel_ap": 59.66,
+          "aupro_30": 93.39,
+          "bank_mb": 12.0
+        },
+        "Heavy_RISpecAD_WRN50": {
+          "image_auroc": 96.59,
+          "pixel_auroc": 98.98,
+          "pixel_ap": 62.13,
+          "aupro_30": 93.78,
+          "bank_mb": 12.125
+        },
+        "PaDiM_ResNet18": {
+          "image_auroc": 98.8,
+          "pixel_auroc": 99.07,
+          "pixel_ap": 61.16,
+          "aupro_30": 96.27,
+          "bank_mb": 39.453
+        },
+        "Edge_Base_ResNet18": {
+          "image_auroc": 98.07,
+          "pixel_auroc": 99.0,
+          "pixel_ap": 59.44,
+          "aupro_30": 95.52,
+          "bank_mb": 3.0
+        },
+        "Pilot_v1_Cartesian_ResNet18": {
+          "image_auroc": 97.99,
+          "pixel_auroc": 99.04,
+          "pixel_ap": 60.24,
+          "aupro_30": 95.6,
+          "bank_mb": 3.141
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc": 97.95,
+          "pixel_auroc": 99.07,
+          "pixel_ap": 62.58,
+          "aupro_30": 95.75,
+          "bank_mb": 3.125
+        },
+        "Edge_Base_MobileNetV3": {
+          "image_auroc": 83.95,
+          "pixel_auroc": 96.93,
+          "pixel_ap": 56.04,
+          "aupro_30": 81.76,
+          "bank_mb": 0.562
+        },
+        "RI_SpecAD_MobileNetV3": {
+          "image_auroc": 84.23,
+          "pixel_auroc": 97.09,
+          "pixel_ap": 57.8,
+          "aupro_30": 82.88,
+          "bank_mb": 0.688
+        }
+      },
+      "seed_stability": {
+        "Edge_Base_ResNet18": {
+          "image_auroc_mean": 97.78,
+          "image_auroc_sd": 0.3,
+          "pixel_ap_mean": 59.52,
+          "pixel_ap_sd": 0.33,
+          "aupro_30_mean": 95.44,
+          "aupro_30_sd": 0.08
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc_mean": 97.6,
+          "image_auroc_sd": 0.31,
+          "pixel_ap_mean": 62.35,
+          "pixel_ap_sd": 0.22,
+          "aupro_30_mean": 95.76,
+          "aupro_30_sd": 0.07
+        }
+      },
+      "paired_bootstrap": {
+        "RI_SpecAD_ResNet18_vs_Edge_Base_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": -0.0012568218298555376,
+            "ci95": [
+              -0.006420545746388506,
+              0.0036115569823435
+            ],
+            "p_two_sided": 0.651
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.03010453312528496,
+            "ci95": [
+              0.021044652787605957,
+              0.04066618978021715
+            ],
+            "p_two_sided": 0.0
+          }
+        },
+        "RI_SpecAD_ResNet18_vs_Pilot_v1_Cartesian_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": -0.0003509229534510419,
+            "ci95": [
+              -0.005216693418940599,
+              0.004414125200642105
+            ],
+            "p_two_sided": 0.973
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.022357733104543073,
+            "ci95": [
+              0.014674101986555273,
+              0.03154342467835073
+            ],
+            "p_two_sided": 0.0
+          }
+        },
+        "RI_SpecAD_MobileNetV3_vs_Edge_Base_MobileNetV3": {
+          "delta_image_auroc": {
+            "mean_diff": 0.002732945425361155,
+            "ci95": [
+              -0.007624398073836194,
+              0.012841091492776902
+            ],
+            "p_two_sided": 0.619
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.017240939622988654,
+            "ci95": [
+              0.01236937825736508,
+              0.02276114811797812
+            ],
+            "p_two_sided": 0.0
+          }
+        },
+        "Heavy_RISpecAD_WRN50_vs_Heavy_PatchCore_WRN50": {
+          "delta_image_auroc": {
+            "mean_diff": 0.0033406902086677353,
+            "ci95": [
+              -0.002808988764044895,
+              0.0108346709470305
+            ],
+            "p_two_sided": 0.34
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.023325222881062615,
+            "ci95": [
+              0.012555657240451015,
+              0.034171776738518116
+            ],
+            "p_two_sided": 0.0
+          }
+        }
+      },
+      "elapsed_sec": 42.92
+    },
+    "mvtec/grid": {
+      "dataset": "mvtec",
+      "category": "grid",
+      "n_train": 264,
+      "n_test": 78,
+      "n_anom": 57,
+      "metrics": {
+        "Heavy_PatchCore_WRN50": {
+          "image_auroc": 68.42,
+          "pixel_auroc": 96.25,
+          "pixel_ap": 26.01,
+          "aupro_30": 87.76,
+          "bank_mb": 12.0
+        },
+        "Heavy_RISpecAD_WRN50": {
+          "image_auroc": 79.62,
+          "pixel_auroc": 97.8,
+          "pixel_ap": 31.98,
+          "aupro_30": 90.99,
+          "bank_mb": 12.125
+        },
+        "PaDiM_ResNet18": {
+          "image_auroc": 81.87,
+          "pixel_auroc": 87.18,
+          "pixel_ap": 17.61,
+          "aupro_30": 69.36,
+          "bank_mb": 39.453
+        },
+        "Edge_Base_ResNet18": {
+          "image_auroc": 84.21,
+          "pixel_auroc": 96.17,
+          "pixel_ap": 28.2,
+          "aupro_30": 87.37,
+          "bank_mb": 3.0
+        },
+        "Pilot_v1_Cartesian_ResNet18": {
+          "image_auroc": 90.06,
+          "pixel_auroc": 98.23,
+          "pixel_ap": 35.1,
+          "aupro_30": 93.1,
+          "bank_mb": 3.141
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc": 90.64,
+          "pixel_auroc": 98.11,
+          "pixel_ap": 35.04,
+          "aupro_30": 93.33,
+          "bank_mb": 3.125
+        },
+        "Edge_Base_MobileNetV3": {
+          "image_auroc": 65.91,
+          "pixel_auroc": 91.38,
+          "pixel_ap": 16.99,
+          "aupro_30": 77.23,
+          "bank_mb": 0.562
+        },
+        "RI_SpecAD_MobileNetV3": {
+          "image_auroc": 66.92,
+          "pixel_auroc": 95.95,
+          "pixel_ap": 21.01,
+          "aupro_30": 86.57,
+          "bank_mb": 0.688
+        }
+      },
+      "seed_stability": {
+        "Edge_Base_ResNet18": {
+          "image_auroc_mean": 78.95,
+          "image_auroc_sd": 5.18,
+          "pixel_ap_mean": 28.51,
+          "pixel_ap_sd": 0.36,
+          "aupro_30_mean": 88.6,
+          "aupro_30_sd": 1.08
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc_mean": 86.33,
+          "image_auroc_sd": 3.93,
+          "pixel_ap_mean": 35.47,
+          "pixel_ap_sd": 0.69,
+          "aupro_30_mean": 93.85,
+          "aupro_30_sd": 0.48
+        }
+      },
+      "paired_bootstrap": {
+        "RI_SpecAD_ResNet18_vs_Edge_Base_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": 0.06466750208855472,
+            "ci95": [
+              0.022535505430242218,
+              0.11781537176274012
+            ],
+            "p_two_sided": 0.003
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.06784466084315537,
+            "ci95": [
+              0.046677519265574605,
+              0.09196711552884335
+            ],
+            "p_two_sided": 0.0
+          }
+        },
+        "RI_SpecAD_ResNet18_vs_Pilot_v1_Cartesian_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": 0.005847953216374268,
+            "ci95": [
+              -0.021741854636591475,
+              0.03508771929824561
+            ],
+            "p_two_sided": 0.687
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.00045617928147916964,
+            "ci95": [
+              -0.014427494053024792,
+              0.018267837955162326
+            ],
+            "p_two_sided": 0.999
+          }
+        },
+        "RI_SpecAD_MobileNetV3_vs_Edge_Base_MobileNetV3": {
+          "delta_image_auroc": {
+            "mean_diff": 0.010221804511278196,
+            "ci95": [
+              -0.0451336675020886,
+              0.06265664160400997
+            ],
+            "p_two_sided": 0.706
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.041228771164243574,
+            "ci95": [
+              0.027336716413271345,
+              0.05771294000708161
+            ],
+            "p_two_sided": 0.0
+          }
+        },
+        "Heavy_RISpecAD_WRN50_vs_Heavy_PatchCore_WRN50": {
+          "delta_image_auroc": {
+            "mean_diff": 0.11095572263993315,
+            "ci95": [
+              0.05096073517126143,
+              0.17794486215538852
+            ],
+            "p_two_sided": 0.0
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.05984038711513263,
+            "ci95": [
+              0.045080306232304586,
+              0.07808343475874897
+            ],
+            "p_two_sided": 0.0
+          }
+        }
+      },
+      "elapsed_sec": 29.8
+    },
+    "mvtec/leather": {
+      "dataset": "mvtec",
+      "category": "leather",
+      "n_train": 245,
+      "n_test": 124,
+      "n_anom": 92,
+      "metrics": {
+        "Heavy_PatchCore_WRN50": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 99.4,
+          "pixel_ap": 51.51,
+          "aupro_30": 97.29,
+          "bank_mb": 12.0
+        },
+        "Heavy_RISpecAD_WRN50": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 99.44,
+          "pixel_ap": 53.51,
+          "aupro_30": 97.69,
+          "bank_mb": 12.125
+        },
+        "PaDiM_ResNet18": {
+          "image_auroc": 99.83,
+          "pixel_auroc": 98.97,
+          "pixel_ap": 35.57,
+          "aupro_30": 96.6,
+          "bank_mb": 39.453
+        },
+        "Edge_Base_ResNet18": {
+          "image_auroc": 99.93,
+          "pixel_auroc": 99.4,
+          "pixel_ap": 49.98,
+          "aupro_30": 97.91,
+          "bank_mb": 3.0
+        },
+        "Pilot_v1_Cartesian_ResNet18": {
+          "image_auroc": 99.9,
+          "pixel_auroc": 99.41,
+          "pixel_ap": 50.18,
+          "aupro_30": 97.92,
+          "bank_mb": 3.141
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc": 99.97,
+          "pixel_auroc": 99.42,
+          "pixel_ap": 50.86,
+          "aupro_30": 98.04,
+          "bank_mb": 3.125
+        },
+        "Edge_Base_MobileNetV3": {
+          "image_auroc": 98.71,
+          "pixel_auroc": 99.29,
+          "pixel_ap": 49.7,
+          "aupro_30": 96.05,
+          "bank_mb": 0.562
+        },
+        "RI_SpecAD_MobileNetV3": {
+          "image_auroc": 99.12,
+          "pixel_auroc": 99.32,
+          "pixel_ap": 50.4,
+          "aupro_30": 96.38,
+          "bank_mb": 0.688
+        }
+      },
+      "seed_stability": {
+        "Edge_Base_ResNet18": {
+          "image_auroc_mean": 99.97,
+          "image_auroc_sd": 0.04,
+          "pixel_ap_mean": 49.87,
+          "pixel_ap_sd": 0.5,
+          "aupro_30_mean": 97.91,
+          "aupro_30_sd": 0.06
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc_mean": 99.99,
+          "image_auroc_sd": 0.02,
+          "pixel_ap_mean": 51.04,
+          "pixel_ap_sd": 0.36,
+          "aupro_30_mean": 98.05,
+          "aupro_30_sd": 0.05
+        }
+      },
+      "paired_bootstrap": {
+        "RI_SpecAD_ResNet18_vs_Edge_Base_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": 0.0003525815217391341,
+            "ci95": [
+              0.0,
+              0.0020380434782608647
+            ],
+            "p_two_sided": 1.0
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.00874238432380044,
+            "ci95": [
+              -0.0012204150062902622,
+              0.020352541715367864
+            ],
+            "p_two_sided": 0.097
+          }
+        },
+        "RI_SpecAD_ResNet18_vs_Pilot_v1_Cartesian_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": 0.000702105978260877,
+            "ci95": [
+              0.0,
+              0.0033967391304347005
+            ],
+            "p_two_sided": 0.876
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.006830208229536133,
+            "ci95": [
+              -0.00041366811634349626,
+              0.015062566883947649
+            ],
+            "p_two_sided": 0.072
+          }
+        },
+        "RI_SpecAD_MobileNetV3_vs_Edge_Base_MobileNetV3": {
+          "delta_image_auroc": {
+            "mean_diff": 0.004129245923913041,
+            "ci95": [
+              -0.0044157608695652995,
+              0.014605978260869623
+            ],
+            "p_two_sided": 0.413
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.007043750547609246,
+            "ci95": [
+              0.0012257011975906286,
+              0.01388634329591383
+            ],
+            "p_two_sided": 0.013
+          }
+        },
+        "Heavy_RISpecAD_WRN50_vs_Heavy_PatchCore_WRN50": {
+          "delta_image_auroc": {
+            "mean_diff": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "p_two_sided": 1.0
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.019751356056947552,
+            "ci95": [
+              0.0073918014596811715,
+              0.03370586424658814
+            ],
+            "p_two_sided": 0.0
+          }
+        }
+      },
+      "elapsed_sec": 39.25
+    },
+    "mvtec/tile": {
+      "dataset": "mvtec",
+      "category": "tile",
+      "n_train": 230,
+      "n_test": 117,
+      "n_anom": 84,
+      "metrics": {
+        "Heavy_PatchCore_WRN50": {
+          "image_auroc": 99.78,
+          "pixel_auroc": 96.62,
+          "pixel_ap": 62.39,
+          "aupro_30": 88.4,
+          "bank_mb": 12.0
+        },
+        "Heavy_RISpecAD_WRN50": {
+          "image_auroc": 99.89,
+          "pixel_auroc": 96.9,
+          "pixel_ap": 66.95,
+          "aupro_30": 89.0,
+          "bank_mb": 12.125
+        },
+        "PaDiM_ResNet18": {
+          "image_auroc": 99.49,
+          "pixel_auroc": 94.03,
+          "pixel_ap": 42.83,
+          "aupro_30": 82.58,
+          "bank_mb": 39.453
+        },
+        "Edge_Base_ResNet18": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 95.07,
+          "pixel_ap": 45.82,
+          "aupro_30": 85.66,
+          "bank_mb": 3.0
+        },
+        "Pilot_v1_Cartesian_ResNet18": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 95.44,
+          "pixel_ap": 49.1,
+          "aupro_30": 86.5,
+          "bank_mb": 3.141
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 95.61,
+          "pixel_ap": 51.61,
+          "aupro_30": 86.82,
+          "bank_mb": 3.125
+        },
+        "Edge_Base_MobileNetV3": {
+          "image_auroc": 99.31,
+          "pixel_auroc": 97.53,
+          "pixel_ap": 81.72,
+          "aupro_30": 90.11,
+          "bank_mb": 0.562
+        },
+        "RI_SpecAD_MobileNetV3": {
+          "image_auroc": 99.46,
+          "pixel_auroc": 97.65,
+          "pixel_ap": 83.02,
+          "aupro_30": 90.24,
+          "bank_mb": 0.688
+        }
+      },
+      "seed_stability": {
+        "Edge_Base_ResNet18": {
+          "image_auroc_mean": 99.96,
+          "image_auroc_sd": 0.04,
+          "pixel_ap_mean": 45.89,
+          "pixel_ap_sd": 0.18,
+          "aupro_30_mean": 85.69,
+          "aupro_30_sd": 0.1
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc_mean": 99.95,
+          "image_auroc_sd": 0.08,
+          "pixel_ap_mean": 52.03,
+          "pixel_ap_sd": 0.42,
+          "aupro_30_mean": 86.94,
+          "aupro_30_sd": 0.13
+        }
+      },
+      "paired_bootstrap": {
+        "RI_SpecAD_ResNet18_vs_Edge_Base_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "p_two_sided": 1.0
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.05716528468542985,
+            "ci95": [
+              0.03454805927924091,
+              0.08123368963786894
+            ],
+            "p_two_sided": 0.0
+          }
+        },
+        "RI_SpecAD_ResNet18_vs_Pilot_v1_Cartesian_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "p_two_sided": 1.0
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.024482576351811454,
+            "ci95": [
+              0.014273485138335464,
+              0.03556481694110297
+            ],
+            "p_two_sided": 0.0
+          }
+        },
+        "RI_SpecAD_MobileNetV3_vs_Edge_Base_MobileNetV3": {
+          "delta_image_auroc": {
+            "mean_diff": 0.0014410173160173147,
+            "ci95": [
+              0.0,
+              0.005050505050505083
+            ],
+            "p_two_sided": 0.393
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.01297918479150778,
+            "ci95": [
+              0.004832136095592981,
+              0.023261750283652866
+            ],
+            "p_two_sided": 0.0
+          }
+        },
+        "Heavy_RISpecAD_WRN50_vs_Heavy_PatchCore_WRN50": {
+          "delta_image_auroc": {
+            "mean_diff": 0.0010243506493506508,
+            "ci95": [
+              0.0,
+              0.003607503607503615
+            ],
+            "p_two_sided": 0.539
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.04486519338919575,
+            "ci95": [
+              0.026190759553874173,
+              0.06839281731193032
+            ],
+            "p_two_sided": 0.0
+          }
+        }
+      },
+      "elapsed_sec": 37.78
+    },
+    "mvtec/wood": {
+      "dataset": "mvtec",
+      "category": "wood",
+      "n_train": 247,
+      "n_test": 79,
+      "n_anom": 60,
+      "metrics": {
+        "Heavy_PatchCore_WRN50": {
+          "image_auroc": 97.81,
+          "pixel_auroc": 95.24,
+          "pixel_ap": 51.44,
+          "aupro_30": 86.4,
+          "bank_mb": 12.0
+        },
+        "Heavy_RISpecAD_WRN50": {
+          "image_auroc": 97.54,
+          "pixel_auroc": 95.09,
+          "pixel_ap": 53.08,
+          "aupro_30": 86.12,
+          "bank_mb": 12.125
+        },
+        "PaDiM_ResNet18": {
+          "image_auroc": 98.16,
+          "pixel_auroc": 91.89,
+          "pixel_ap": 36.77,
+          "aupro_30": 86.67,
+          "bank_mb": 39.453
+        },
+        "Edge_Base_ResNet18": {
+          "image_auroc": 98.51,
+          "pixel_auroc": 94.54,
+          "pixel_ap": 47.85,
+          "aupro_30": 89.16,
+          "bank_mb": 3.0
+        },
+        "Pilot_v1_Cartesian_ResNet18": {
+          "image_auroc": 98.51,
+          "pixel_auroc": 94.69,
+          "pixel_ap": 48.42,
+          "aupro_30": 89.37,
+          "bank_mb": 3.141
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc": 98.33,
+          "pixel_auroc": 94.54,
+          "pixel_ap": 48.78,
+          "aupro_30": 89.23,
+          "bank_mb": 3.125
+        },
+        "Edge_Base_MobileNetV3": {
+          "image_auroc": 95.09,
+          "pixel_auroc": 95.01,
+          "pixel_ap": 56.22,
+          "aupro_30": 81.79,
+          "bank_mb": 0.562
+        },
+        "RI_SpecAD_MobileNetV3": {
+          "image_auroc": 94.82,
+          "pixel_auroc": 94.84,
+          "pixel_ap": 55.96,
+          "aupro_30": 82.75,
+          "bank_mb": 0.688
+        }
+      },
+      "seed_stability": {
+        "Edge_Base_ResNet18": {
+          "image_auroc_mean": 98.6,
+          "image_auroc_sd": 0.23,
+          "pixel_ap_mean": 47.76,
+          "pixel_ap_sd": 0.12,
+          "aupro_30_mean": 89.37,
+          "aupro_30_sd": 0.19
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc_mean": 98.6,
+          "image_auroc_sd": 0.32,
+          "pixel_ap_mean": 48.61,
+          "pixel_ap_sd": 0.17,
+          "aupro_30_mean": 89.41,
+          "aupro_30_sd": 0.28
+        }
+      },
+      "paired_bootstrap": {
+        "RI_SpecAD_ResNet18_vs_Edge_Base_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": -0.001745175438596489,
+            "ci95": [
+              -0.007017543859649145,
+              0.0
+            ],
+            "p_two_sided": 0.679
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.009555185840874508,
+            "ci95": [
+              0.0007694977342259477,
+              0.020415741695173333
+            ],
+            "p_two_sided": 0.031
+          }
+        },
+        "RI_SpecAD_ResNet18_vs_Pilot_v1_Cartesian_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": -0.0016622807017543835,
+            "ci95": [
+              -0.00877192982456143,
+              0.0035087719298245723
+            ],
+            "p_two_sided": 0.75
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.003852274565089594,
+            "ci95": [
+              -0.0017811312200729137,
+              0.010621045859184306
+            ],
+            "p_two_sided": 0.211
+          }
+        },
+        "RI_SpecAD_MobileNetV3_vs_Edge_Base_MobileNetV3": {
+          "delta_image_auroc": {
+            "mean_diff": -0.0023425438596491243,
+            "ci95": [
+              -0.014057017543859688,
+              0.008771929824561323
+            ],
+            "p_two_sided": 0.726
+          },
+          "delta_pixel_ap": {
+            "mean_diff": -0.0024593072663092164,
+            "ci95": [
+              -0.00785957458004306,
+              0.0038503789227413345
+            ],
+            "p_two_sided": 0.409
+          }
+        },
+        "Heavy_RISpecAD_WRN50_vs_Heavy_PatchCore_WRN50": {
+          "delta_image_auroc": {
+            "mean_diff": -0.0026627192982456127,
+            "ci95": [
+              -0.014912280701754432,
+              0.007039473684210425
+            ],
+            "p_two_sided": 0.715
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.016506045708239544,
+            "ci95": [
+              0.0034028652830684373,
+              0.031638010172238974
+            ],
+            "p_two_sided": 0.005
+          }
+        }
+      },
+      "elapsed_sec": 35.35
+    },
+    "mvtec/bottle": {
+      "dataset": "mvtec",
+      "category": "bottle",
+      "n_train": 209,
+      "n_test": 83,
+      "n_anom": 63,
+      "metrics": {
+        "Heavy_PatchCore_WRN50": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.56,
+          "pixel_ap": 75.15,
+          "aupro_30": 93.86,
+          "bank_mb": 12.0
+        },
+        "Heavy_RISpecAD_WRN50": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.54,
+          "pixel_ap": 74.67,
+          "aupro_30": 93.62,
+          "bank_mb": 12.125
+        },
+        "PaDiM_ResNet18": {
+          "image_auroc": 99.44,
+          "pixel_auroc": 97.88,
+          "pixel_ap": 65.52,
+          "aupro_30": 92.93,
+          "bank_mb": 39.453
+        },
+        "Edge_Base_ResNet18": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.26,
+          "pixel_ap": 70.3,
+          "aupro_30": 93.51,
+          "bank_mb": 3.0
+        },
+        "Pilot_v1_Cartesian_ResNet18": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.28,
+          "pixel_ap": 70.55,
+          "aupro_30": 93.39,
+          "bank_mb": 3.141
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.26,
+          "pixel_ap": 69.96,
+          "aupro_30": 93.17,
+          "bank_mb": 3.125
+        },
+        "Edge_Base_MobileNetV3": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.68,
+          "pixel_ap": 78.77,
+          "aupro_30": 93.88,
+          "bank_mb": 0.562
+        },
+        "RI_SpecAD_MobileNetV3": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.68,
+          "pixel_ap": 78.55,
+          "aupro_30": 94.07,
+          "bank_mb": 0.688
+        }
+      },
+      "seed_stability": {
+        "Edge_Base_ResNet18": {
+          "image_auroc_mean": 100.0,
+          "image_auroc_sd": 0.0,
+          "pixel_ap_mean": 70.04,
+          "pixel_ap_sd": 0.23,
+          "aupro_30_mean": 93.37,
+          "aupro_30_sd": 0.12
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc_mean": 100.0,
+          "image_auroc_sd": 0.0,
+          "pixel_ap_mean": 69.72,
+          "pixel_ap_sd": 0.21,
+          "aupro_30_mean": 92.93,
+          "aupro_30_sd": 0.34
+        }
+      },
+      "paired_bootstrap": {
+        "RI_SpecAD_ResNet18_vs_Edge_Base_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "p_two_sided": 1.0
+          },
+          "delta_pixel_ap": {
+            "mean_diff": -0.0032797879278562148,
+            "ci95": [
+              -0.010269703440001355,
+              0.003848225503878055
+            ],
+            "p_two_sided": 0.379
+          }
+        },
+        "RI_SpecAD_ResNet18_vs_Pilot_v1_Cartesian_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "p_two_sided": 1.0
+          },
+          "delta_pixel_ap": {
+            "mean_diff": -0.005711523373521249,
+            "ci95": [
+              -0.010293973015262258,
+              -0.001558150038120337
+            ],
+            "p_two_sided": 0.003
+          }
+        },
+        "RI_SpecAD_MobileNetV3_vs_Edge_Base_MobileNetV3": {
+          "delta_image_auroc": {
+            "mean_diff": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "p_two_sided": 1.0
+          },
+          "delta_pixel_ap": {
+            "mean_diff": -0.0021638839967802175,
+            "ci95": [
+              -0.006030443226909254,
+              0.0014855317061022019
+            ],
+            "p_two_sided": 0.27
+          }
+        },
+        "Heavy_RISpecAD_WRN50_vs_Heavy_PatchCore_WRN50": {
+          "delta_image_auroc": {
+            "mean_diff": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "p_two_sided": 1.0
+          },
+          "delta_pixel_ap": {
+            "mean_diff": -0.005141535831400253,
+            "ci95": [
+              -0.01149432947425021,
+              0.0011001981832514402
+            ],
+            "p_two_sided": 0.092
+          }
+        }
+      },
+      "elapsed_sec": 30.94
+    },
+    "mvtec/cable": {
+      "dataset": "mvtec",
+      "category": "cable",
+      "n_train": 224,
+      "n_test": 150,
+      "n_anom": 92,
+      "metrics": {
+        "Heavy_PatchCore_WRN50": {
+          "image_auroc": 93.93,
+          "pixel_auroc": 98.31,
+          "pixel_ap": 71.08,
+          "aupro_30": 91.96,
+          "bank_mb": 12.0
+        },
+        "Heavy_RISpecAD_WRN50": {
+          "image_auroc": 95.35,
+          "pixel_auroc": 98.23,
+          "pixel_ap": 70.82,
+          "aupro_30": 92.17,
+          "bank_mb": 12.125
+        },
+        "PaDiM_ResNet18": {
+          "image_auroc": 87.52,
+          "pixel_auroc": 96.97,
+          "pixel_ap": 60.15,
+          "aupro_30": 89.15,
+          "bank_mb": 39.453
+        },
+        "Edge_Base_ResNet18": {
+          "image_auroc": 97.94,
+          "pixel_auroc": 97.67,
+          "pixel_ap": 65.64,
+          "aupro_30": 92.29,
+          "bank_mb": 3.0
+        },
+        "Pilot_v1_Cartesian_ResNet18": {
+          "image_auroc": 97.79,
+          "pixel_auroc": 97.55,
+          "pixel_ap": 66.16,
+          "aupro_30": 92.55,
+          "bank_mb": 3.141
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc": 98.18,
+          "pixel_auroc": 97.62,
+          "pixel_ap": 65.87,
+          "aupro_30": 93.32,
+          "bank_mb": 3.125
+        },
+        "Edge_Base_MobileNetV3": {
+          "image_auroc": 99.1,
+          "pixel_auroc": 96.5,
+          "pixel_ap": 64.75,
+          "aupro_30": 88.18,
+          "bank_mb": 0.562
+        },
+        "RI_SpecAD_MobileNetV3": {
+          "image_auroc": 98.71,
+          "pixel_auroc": 96.46,
+          "pixel_ap": 64.69,
+          "aupro_30": 89.46,
+          "bank_mb": 0.688
+        }
+      },
+      "seed_stability": {
+        "Edge_Base_ResNet18": {
+          "image_auroc_mean": 98.62,
+          "image_auroc_sd": 0.6,
+          "pixel_ap_mean": 66.22,
+          "pixel_ap_sd": 0.51,
+          "aupro_30_mean": 92.64,
+          "aupro_30_sd": 0.33
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc_mean": 98.64,
+          "image_auroc_sd": 0.41,
+          "pixel_ap_mean": 66.3,
+          "pixel_ap_sd": 0.37,
+          "aupro_30_mean": 93.03,
+          "aupro_30_sd": 0.34
+        }
+      },
+      "paired_bootstrap": {
+        "RI_SpecAD_ResNet18_vs_Edge_Base_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": 0.0024695464767616197,
+            "ci95": [
+              -0.004872563718140932,
+              0.010312031484257871
+            ],
+            "p_two_sided": 0.505
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.0015356542242870059,
+            "ci95": [
+              -0.007243620757758129,
+              0.00941875948405363
+            ],
+            "p_two_sided": 0.699
+          }
+        },
+        "RI_SpecAD_ResNet18_vs_Pilot_v1_Cartesian_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": 0.00402961019490255,
+            "ci95": [
+              -0.0028110944527736104,
+              0.012931034482758674
+            ],
+            "p_two_sided": 0.293
+          },
+          "delta_pixel_ap": {
+            "mean_diff": -0.0030971645965974016,
+            "ci95": [
+              -0.007988455415260961,
+              0.001516127827639154
+            ],
+            "p_two_sided": 0.208
+          }
+        },
+        "RI_SpecAD_MobileNetV3_vs_Edge_Base_MobileNetV3": {
+          "delta_image_auroc": {
+            "mean_diff": -0.003946120689655172,
+            "ci95": [
+              -0.01274362818590713,
+              0.0020661544227885847
+            ],
+            "p_two_sided": 0.248
+          },
+          "delta_pixel_ap": {
+            "mean_diff": -0.0002768659823691245,
+            "ci95": [
+              -0.007625967757239269,
+              0.007084556377647203
+            ],
+            "p_two_sided": 0.932
+          }
+        },
+        "Heavy_RISpecAD_WRN50_vs_Heavy_PatchCore_WRN50": {
+          "delta_image_auroc": {
+            "mean_diff": 0.014328242128935532,
+            "ci95": [
+              -0.005434782608695676,
+              0.035429160419790086
+            ],
+            "p_two_sided": 0.139
+          },
+          "delta_pixel_ap": {
+            "mean_diff": -0.002747408118772798,
+            "ci95": [
+              -0.009483495526404845,
+              0.0038205153171350825
+            ],
+            "p_two_sided": 0.426
+          }
+        }
+      },
+      "elapsed_sec": 49.41
+    },
+    "mvtec/capsule": {
+      "dataset": "mvtec",
+      "category": "capsule",
+      "n_train": 219,
+      "n_test": 132,
+      "n_anom": 109,
+      "metrics": {
+        "Heavy_PatchCore_WRN50": {
+          "image_auroc": 87.12,
+          "pixel_auroc": 97.92,
+          "pixel_ap": 39.08,
+          "aupro_30": 86.38,
+          "bank_mb": 12.0
+        },
+        "Heavy_RISpecAD_WRN50": {
+          "image_auroc": 86.76,
+          "pixel_auroc": 98.14,
+          "pixel_ap": 38.77,
+          "aupro_30": 87.6,
+          "bank_mb": 12.125
+        },
+        "PaDiM_ResNet18": {
+          "image_auroc": 83.13,
+          "pixel_auroc": 96.12,
+          "pixel_ap": 27.84,
+          "aupro_30": 79.35,
+          "bank_mb": 39.453
+        },
+        "Edge_Base_ResNet18": {
+          "image_auroc": 94.93,
+          "pixel_auroc": 98.19,
+          "pixel_ap": 38.66,
+          "aupro_30": 89.46,
+          "bank_mb": 3.0
+        },
+        "Pilot_v1_Cartesian_ResNet18": {
+          "image_auroc": 95.17,
+          "pixel_auroc": 98.11,
+          "pixel_ap": 38.37,
+          "aupro_30": 88.08,
+          "bank_mb": 3.141
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc": 95.45,
+          "pixel_auroc": 98.08,
+          "pixel_ap": 38.12,
+          "aupro_30": 87.53,
+          "bank_mb": 3.125
+        },
+        "Edge_Base_MobileNetV3": {
+          "image_auroc": 88.35,
+          "pixel_auroc": 98.6,
+          "pixel_ap": 43.16,
+          "aupro_30": 89.58,
+          "bank_mb": 0.562
+        },
+        "RI_SpecAD_MobileNetV3": {
+          "image_auroc": 88.75,
+          "pixel_auroc": 98.68,
+          "pixel_ap": 43.61,
+          "aupro_30": 90.11,
+          "bank_mb": 0.688
+        }
+      },
+      "seed_stability": {
+        "Edge_Base_ResNet18": {
+          "image_auroc_mean": 94.68,
+          "image_auroc_sd": 0.47,
+          "pixel_ap_mean": 38.58,
+          "pixel_ap_sd": 0.24,
+          "aupro_30_mean": 88.41,
+          "aupro_30_sd": 0.97
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc_mean": 95.64,
+          "image_auroc_sd": 0.26,
+          "pixel_ap_mean": 38.31,
+          "pixel_ap_sd": 0.2,
+          "aupro_30_mean": 88.15,
+          "aupro_30_sd": 0.55
+        }
+      },
+      "paired_bootstrap": {
+        "RI_SpecAD_ResNet18_vs_Edge_Base_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": 0.005249301954527322,
+            "ci95": [
+              -0.004786597526924563,
+              0.01715197447147987
+            ],
+            "p_two_sided": 0.333
+          },
+          "delta_pixel_ap": {
+            "mean_diff": -0.005476133691530413,
+            "ci95": [
+              -0.010484430485278466,
+              -0.0007302528834648972
+            ],
+            "p_two_sided": 0.028
+          }
+        },
+        "RI_SpecAD_ResNet18_vs_Pilot_v1_Cartesian_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": 0.0027979656960510565,
+            "ci95": [
+              -0.007977662544874309,
+              0.013960909453530124
+            ],
+            "p_two_sided": 0.619
+          },
+          "delta_pixel_ap": {
+            "mean_diff": -0.0025067848681197056,
+            "ci95": [
+              -0.006333763372015607,
+              0.0015074651609350126
+            ],
+            "p_two_sided": 0.213
+          }
+        },
+        "RI_SpecAD_MobileNetV3_vs_Edge_Base_MobileNetV3": {
+          "delta_image_auroc": {
+            "mean_diff": 0.003684483446350218,
+            "ci95": [
+              -0.01955524531312324,
+              0.02632628639808543
+            ],
+            "p_two_sided": 0.744
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.004878117259379097,
+            "ci95": [
+              -0.0008102179137941103,
+              0.011918802990139244
+            ],
+            "p_two_sided": 0.097
+          }
+        },
+        "Heavy_RISpecAD_WRN50_vs_Heavy_PatchCore_WRN50": {
+          "delta_image_auroc": {
+            "mean_diff": -0.0038045472676505794,
+            "ci95": [
+              -0.02354407658556045,
+              0.012764260071798872
+            ],
+            "p_two_sided": 0.73
+          },
+          "delta_pixel_ap": {
+            "mean_diff": -0.0029870608559208795,
+            "ci95": [
+              -0.010309578000340946,
+              0.0060505810633207655
+            ],
+            "p_two_sided": 0.43
+          }
+        }
+      },
+      "elapsed_sec": 51.33
+    },
+    "mvtec/hazelnut": {
+      "dataset": "mvtec",
+      "category": "hazelnut",
+      "n_train": 391,
+      "n_test": 110,
+      "n_anom": 70,
+      "metrics": {
+        "Heavy_PatchCore_WRN50": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 99.0,
+          "pixel_ap": 61.23,
+          "aupro_30": 95.45,
+          "bank_mb": 12.0
+        },
+        "Heavy_RISpecAD_WRN50": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.96,
+          "pixel_ap": 59.96,
+          "aupro_30": 95.56,
+          "bank_mb": 12.125
+        },
+        "PaDiM_ResNet18": {
+          "image_auroc": 84.25,
+          "pixel_auroc": 97.11,
+          "pixel_ap": 38.83,
+          "aupro_30": 88.77,
+          "bank_mb": 39.453
+        },
+        "Edge_Base_ResNet18": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.57,
+          "pixel_ap": 53.88,
+          "aupro_30": 94.37,
+          "bank_mb": 3.0
+        },
+        "Pilot_v1_Cartesian_ResNet18": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.56,
+          "pixel_ap": 53.67,
+          "aupro_30": 94.48,
+          "bank_mb": 3.141
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.54,
+          "pixel_ap": 52.92,
+          "aupro_30": 94.36,
+          "bank_mb": 3.125
+        },
+        "Edge_Base_MobileNetV3": {
+          "image_auroc": 98.29,
+          "pixel_auroc": 98.33,
+          "pixel_ap": 57.42,
+          "aupro_30": 92.74,
+          "bank_mb": 0.562
+        },
+        "RI_SpecAD_MobileNetV3": {
+          "image_auroc": 98.18,
+          "pixel_auroc": 98.3,
+          "pixel_ap": 57.25,
+          "aupro_30": 92.76,
+          "bank_mb": 0.688
+        }
+      },
+      "seed_stability": {
+        "Edge_Base_ResNet18": {
+          "image_auroc_mean": 100.0,
+          "image_auroc_sd": 0.0,
+          "pixel_ap_mean": 54.6,
+          "pixel_ap_sd": 0.64,
+          "aupro_30_mean": 94.07,
+          "aupro_30_sd": 0.27
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc_mean": 100.0,
+          "image_auroc_sd": 0.0,
+          "pixel_ap_mean": 53.75,
+          "pixel_ap_sd": 0.77,
+          "aupro_30_mean": 94.13,
+          "aupro_30_sd": 0.3
+        }
+      },
+      "paired_bootstrap": {
+        "RI_SpecAD_ResNet18_vs_Edge_Base_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "p_two_sided": 1.0
+          },
+          "delta_pixel_ap": {
+            "mean_diff": -0.009392167274038481,
+            "ci95": [
+              -0.015036259845521866,
+              -0.003991082820992073
+            ],
+            "p_two_sided": 0.0
+          }
+        },
+        "RI_SpecAD_ResNet18_vs_Pilot_v1_Cartesian_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "p_two_sided": 1.0
+          },
+          "delta_pixel_ap": {
+            "mean_diff": -0.00722714774052458,
+            "ci95": [
+              -0.014280678459564294,
+              -0.000720116001693987
+            ],
+            "p_two_sided": 0.033
+          }
+        },
+        "RI_SpecAD_MobileNetV3_vs_Edge_Base_MobileNetV3": {
+          "delta_image_auroc": {
+            "mean_diff": -0.0007969642857142871,
+            "ci95": [
+              -0.015000000000000013,
+              0.013571428571428568
+            ],
+            "p_two_sided": 0.945
+          },
+          "delta_pixel_ap": {
+            "mean_diff": -0.00211122934400209,
+            "ci95": [
+              -0.009214523724379536,
+              0.0067979088101070674
+            ],
+            "p_two_sided": 0.579
+          }
+        },
+        "Heavy_RISpecAD_WRN50_vs_Heavy_PatchCore_WRN50": {
+          "delta_image_auroc": {
+            "mean_diff": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "p_two_sided": 1.0
+          },
+          "delta_pixel_ap": {
+            "mean_diff": -0.01216274782923829,
+            "ci95": [
+              -0.02028567331435834,
+              -0.0042149320418336245
+            ],
+            "p_two_sided": 0.002
+          }
+        }
+      },
+      "elapsed_sec": 440.46
+    },
+    "mvtec/metal_nut": {
+      "dataset": "mvtec",
+      "category": "metal_nut",
+      "n_train": 220,
+      "n_test": 115,
+      "n_anom": 93,
+      "metrics": {
+        "Heavy_PatchCore_WRN50": {
+          "image_auroc": 99.56,
+          "pixel_auroc": 98.19,
+          "pixel_ap": 86.02,
+          "aupro_30": 91.62,
+          "bank_mb": 12.0
+        },
+        "Heavy_RISpecAD_WRN50": {
+          "image_auroc": 99.51,
+          "pixel_auroc": 98.16,
+          "pixel_ap": 87.17,
+          "aupro_30": 90.75,
+          "bank_mb": 12.125
+        },
+        "PaDiM_ResNet18": {
+          "image_auroc": 93.55,
+          "pixel_auroc": 90.91,
+          "pixel_ap": 56.72,
+          "aupro_30": 78.88,
+          "bank_mb": 39.453
+        },
+        "Edge_Base_ResNet18": {
+          "image_auroc": 99.76,
+          "pixel_auroc": 96.2,
+          "pixel_ap": 76.67,
+          "aupro_30": 90.72,
+          "bank_mb": 3.0
+        },
+        "Pilot_v1_Cartesian_ResNet18": {
+          "image_auroc": 99.71,
+          "pixel_auroc": 95.77,
+          "pixel_ap": 76.96,
+          "aupro_30": 89.95,
+          "bank_mb": 3.141
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc": 99.61,
+          "pixel_auroc": 96.06,
+          "pixel_ap": 77.42,
+          "aupro_30": 89.76,
+          "bank_mb": 3.125
+        },
+        "Edge_Base_MobileNetV3": {
+          "image_auroc": 98.68,
+          "pixel_auroc": 95.75,
+          "pixel_ap": 79.96,
+          "aupro_30": 90.48,
+          "bank_mb": 0.562
+        },
+        "RI_SpecAD_MobileNetV3": {
+          "image_auroc": 98.78,
+          "pixel_auroc": 95.83,
+          "pixel_ap": 80.26,
+          "aupro_30": 89.54,
+          "bank_mb": 0.688
+        }
+      },
+      "seed_stability": {
+        "Edge_Base_ResNet18": {
+          "image_auroc_mean": 99.73,
+          "image_auroc_sd": 0.03,
+          "pixel_ap_mean": 76.26,
+          "pixel_ap_sd": 0.42,
+          "aupro_30_mean": 90.55,
+          "aupro_30_sd": 0.15
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc_mean": 99.54,
+          "image_auroc_sd": 0.12,
+          "pixel_ap_mean": 77.55,
+          "pixel_ap_sd": 0.29,
+          "aupro_30_mean": 89.89,
+          "aupro_30_sd": 0.15
+        }
+      },
+      "paired_bootstrap": {
+        "RI_SpecAD_ResNet18_vs_Edge_Base_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": -0.0015078201368523936,
+            "ci95": [
+              -0.007331378299120228,
+              0.00245601173020521
+            ],
+            "p_two_sided": 0.68
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.007487205079645772,
+            "ci95": [
+              0.0035565087303590067,
+              0.012060120110636157
+            ],
+            "p_two_sided": 0.0
+          }
+        },
+        "RI_SpecAD_ResNet18_vs_Pilot_v1_Cartesian_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": -0.0009677419354838701,
+            "ci95": [
+              -0.004887585532746819,
+              0.0019550342130987275
+            ],
+            "p_two_sided": 0.789
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.004650976150782414,
+            "ci95": [
+              0.0006889327400497414,
+              0.008918410130923916
+            ],
+            "p_two_sided": 0.02
+          }
+        },
+        "RI_SpecAD_MobileNetV3_vs_Edge_Base_MobileNetV3": {
+          "delta_image_auroc": {
+            "mean_diff": 0.001080156402737047,
+            "ci95": [
+              -0.003421309872922773,
+              0.006353861192570864
+            ],
+            "p_two_sided": 0.731
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.002925379964581289,
+            "ci95": [
+              -0.0014585015528757906,
+              0.007559271884143318
+            ],
+            "p_two_sided": 0.195
+          }
+        },
+        "Heavy_RISpecAD_WRN50_vs_Heavy_PatchCore_WRN50": {
+          "delta_image_auroc": {
+            "mean_diff": -0.00049535679374389,
+            "ci95": [
+              -0.004398826979472137,
+              0.0024437927663734094
+            ],
+            "p_two_sided": 1.0
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.011321253652288041,
+            "ci95": [
+              0.007162592130748083,
+              0.015524457163875627
+            ],
+            "p_two_sided": 0.0
+          }
+        }
+      },
+      "elapsed_sec": 38.92
+    },
+    "mvtec/pill": {
+      "dataset": "mvtec",
+      "category": "pill",
+      "n_train": 267,
+      "n_test": 167,
+      "n_anom": 141,
+      "metrics": {
+        "Heavy_PatchCore_WRN50": {
+          "image_auroc": 95.31,
+          "pixel_auroc": 97.88,
+          "pixel_ap": 82.42,
+          "aupro_30": 92.18,
+          "bank_mb": 12.0
+        },
+        "Heavy_RISpecAD_WRN50": {
+          "image_auroc": 93.75,
+          "pixel_auroc": 97.38,
+          "pixel_ap": 81.46,
+          "aupro_30": 91.64,
+          "bank_mb": 12.125
+        },
+        "PaDiM_ResNet18": {
+          "image_auroc": 78.51,
+          "pixel_auroc": 95.46,
+          "pixel_ap": 63.32,
+          "aupro_30": 88.1,
+          "bank_mb": 39.453
+        },
+        "Edge_Base_ResNet18": {
+          "image_auroc": 95.06,
+          "pixel_auroc": 96.88,
+          "pixel_ap": 73.55,
+          "aupro_30": 92.55,
+          "bank_mb": 3.0
+        },
+        "Pilot_v1_Cartesian_ResNet18": {
+          "image_auroc": 93.29,
+          "pixel_auroc": 96.36,
+          "pixel_ap": 73.33,
+          "aupro_30": 90.76,
+          "bank_mb": 3.141
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc": 94.57,
+          "pixel_auroc": 96.23,
+          "pixel_ap": 73.99,
+          "aupro_30": 90.35,
+          "bank_mb": 3.125
+        },
+        "Edge_Base_MobileNetV3": {
+          "image_auroc": 93.15,
+          "pixel_auroc": 95.82,
+          "pixel_ap": 74.36,
+          "aupro_30": 91.45,
+          "bank_mb": 0.562
+        },
+        "RI_SpecAD_MobileNetV3": {
+          "image_auroc": 93.51,
+          "pixel_auroc": 95.79,
+          "pixel_ap": 74.13,
+          "aupro_30": 91.06,
+          "bank_mb": 0.688
+        }
+      },
+      "seed_stability": {
+        "Edge_Base_ResNet18": {
+          "image_auroc_mean": 95.14,
+          "image_auroc_sd": 0.44,
+          "pixel_ap_mean": 73.82,
+          "pixel_ap_sd": 0.25,
+          "aupro_30_mean": 91.92,
+          "aupro_30_sd": 0.56
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc_mean": 95.33,
+          "image_auroc_sd": 0.66,
+          "pixel_ap_mean": 73.89,
+          "pixel_ap_sd": 0.08,
+          "aupro_30_mean": 90.74,
+          "aupro_30_sd": 0.44
+        }
+      },
+      "paired_bootstrap": {
+        "RI_SpecAD_ResNet18_vs_Edge_Base_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": -0.0053128750681942175,
+            "ci95": [
+              -0.023186033824331598,
+              0.011729405346426636
+            ],
+            "p_two_sided": 0.581
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.004650124483809599,
+            "ci95": [
+              -0.00957317469410857,
+              0.021674610856768656
+            ],
+            "p_two_sided": 0.563
+          }
+        },
+        "RI_SpecAD_ResNet18_vs_Pilot_v1_Cartesian_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": 0.01269039825422804,
+            "ci95": [
+              -0.0013638843426077019,
+              0.030012274959083443
+            ],
+            "p_two_sided": 0.083
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.006559732393604385,
+            "ci95": [
+              0.0013652129025354786,
+              0.012472613925554894
+            ],
+            "p_two_sided": 0.007
+          }
+        },
+        "RI_SpecAD_MobileNetV3_vs_Edge_Base_MobileNetV3": {
+          "delta_image_auroc": {
+            "mean_diff": 0.003610338243316966,
+            "ci95": [
+              -0.01554828150572829,
+              0.024011183851609396
+            ],
+            "p_two_sided": 0.735
+          },
+          "delta_pixel_ap": {
+            "mean_diff": -0.002523248323562818,
+            "ci95": [
+              -0.010174475136914291,
+              0.005250546925323352
+            ],
+            "p_two_sided": 0.483
+          }
+        },
+        "Heavy_RISpecAD_WRN50_vs_Heavy_PatchCore_WRN50": {
+          "delta_image_auroc": {
+            "mean_diff": -0.015279187124931806,
+            "ci95": [
+              -0.05019776322967822,
+              0.013638843426077463
+            ],
+            "p_two_sided": 0.358
+          },
+          "delta_pixel_ap": {
+            "mean_diff": -0.009297586120971741,
+            "ci95": [
+              -0.017119585789651136,
+              -0.00166832872445972
+            ],
+            "p_two_sided": 0.02
+          }
+        }
+      },
+      "elapsed_sec": 53.31
+    },
+    "mvtec/screw": {
+      "dataset": "mvtec",
+      "category": "screw",
+      "n_train": 320,
+      "n_test": 160,
+      "n_anom": 119,
+      "metrics": {
+        "Heavy_PatchCore_WRN50": {
+          "image_auroc": 77.11,
+          "pixel_auroc": 87.42,
+          "pixel_ap": 12.88,
+          "aupro_30": 63.81,
+          "bank_mb": 12.0
+        },
+        "Heavy_RISpecAD_WRN50": {
+          "image_auroc": 82.07,
+          "pixel_auroc": 88.06,
+          "pixel_ap": 12.09,
+          "aupro_30": 63.17,
+          "bank_mb": 12.125
+        },
+        "PaDiM_ResNet18": {
+          "image_auroc": 54.5,
+          "pixel_auroc": 90.86,
+          "pixel_ap": 2.52,
+          "aupro_30": 73.32,
+          "bank_mb": 39.453
+        },
+        "Edge_Base_ResNet18": {
+          "image_auroc": 75.88,
+          "pixel_auroc": 93.68,
+          "pixel_ap": 15.52,
+          "aupro_30": 78.95,
+          "bank_mb": 3.0
+        },
+        "Pilot_v1_Cartesian_ResNet18": {
+          "image_auroc": 77.6,
+          "pixel_auroc": 93.35,
+          "pixel_ap": 13.86,
+          "aupro_30": 77.48,
+          "bank_mb": 3.141
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc": 78.91,
+          "pixel_auroc": 93.57,
+          "pixel_ap": 14.6,
+          "aupro_30": 79.12,
+          "bank_mb": 3.125
+        },
+        "Edge_Base_MobileNetV3": {
+          "image_auroc": 80.14,
+          "pixel_auroc": 96.91,
+          "pixel_ap": 19.49,
+          "aupro_30": 87.06,
+          "bank_mb": 0.562
+        },
+        "RI_SpecAD_MobileNetV3": {
+          "image_auroc": 75.43,
+          "pixel_auroc": 96.69,
+          "pixel_ap": 19.51,
+          "aupro_30": 87.12,
+          "bank_mb": 0.688
+        }
+      },
+      "seed_stability": {
+        "Edge_Base_ResNet18": {
+          "image_auroc_mean": 77.61,
+          "image_auroc_sd": 1.51,
+          "pixel_ap_mean": 16.03,
+          "pixel_ap_sd": 0.92,
+          "aupro_30_mean": 80.62,
+          "aupro_30_sd": 1.86
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc_mean": 80.22,
+          "image_auroc_sd": 1.14,
+          "pixel_ap_mean": 14.49,
+          "pixel_ap_sd": 0.62,
+          "aupro_30_mean": 79.29,
+          "aupro_30_sd": 0.26
+        }
+      },
+      "paired_bootstrap": {
+        "RI_SpecAD_ResNet18_vs_Edge_Base_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": 0.02977290428366469,
+            "ci95": [
+              -0.031568969051035095,
+              0.09039249846279979
+            ],
+            "p_two_sided": 0.354
+          },
+          "delta_pixel_ap": {
+            "mean_diff": -0.00929194381832368,
+            "ci95": [
+              -0.022300435667336693,
+              0.0034322034991463544
+            ],
+            "p_two_sided": 0.163
+          }
+        },
+        "RI_SpecAD_ResNet18_vs_Pilot_v1_Cartesian_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": 0.012451219512195123,
+            "ci95": [
+              -0.039557286329165886,
+              0.06333777413404379
+            ],
+            "p_two_sided": 0.637
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.007420428520749549,
+            "ci95": [
+              -0.006523717765591802,
+              0.024447595137765187
+            ],
+            "p_two_sided": 0.361
+          }
+        },
+        "RI_SpecAD_MobileNetV3_vs_Edge_Base_MobileNetV3": {
+          "delta_image_auroc": {
+            "mean_diff": -0.04731123180979709,
+            "ci95": [
+              -0.12277105964336954,
+              0.024825783972125263
+            ],
+            "p_two_sided": 0.224
+          },
+          "delta_pixel_ap": {
+            "mean_diff": -0.00029575154862573465,
+            "ci95": [
+              -0.020183438230155903,
+              0.019275397927694643
+            ],
+            "p_two_sided": 0.946
+          }
+        },
+        "Heavy_RISpecAD_WRN50_vs_Heavy_PatchCore_WRN50": {
+          "delta_image_auroc": {
+            "mean_diff": 0.050212748514039764,
+            "ci95": [
+              0.0030744004919041057,
+              0.10043041606886649
+            ],
+            "p_two_sided": 0.035
+          },
+          "delta_pixel_ap": {
+            "mean_diff": -0.006689067427376706,
+            "ci95": [
+              -0.021962111597586553,
+              0.010532057123727215
+            ],
+            "p_two_sided": 0.395
+          }
+        }
+      },
+      "elapsed_sec": 53.9
+    },
+    "mvtec/toothbrush": {
+      "dataset": "mvtec",
+      "category": "toothbrush",
+      "n_train": 60,
+      "n_test": 42,
+      "n_anom": 30,
+      "metrics": {
+        "Heavy_PatchCore_WRN50": {
+          "image_auroc": 87.78,
+          "pixel_auroc": 98.48,
+          "pixel_ap": 46.83,
+          "aupro_30": 84.09,
+          "bank_mb": 12.0
+        },
+        "Heavy_RISpecAD_WRN50": {
+          "image_auroc": 86.94,
+          "pixel_auroc": 98.51,
+          "pixel_ap": 46.53,
+          "aupro_30": 84.25,
+          "bank_mb": 12.125
+        },
+        "PaDiM_ResNet18": {
+          "image_auroc": 85.83,
+          "pixel_auroc": 98.27,
+          "pixel_ap": 46.95,
+          "aupro_30": 84.05,
+          "bank_mb": 39.453
+        },
+        "Edge_Base_ResNet18": {
+          "image_auroc": 87.22,
+          "pixel_auroc": 98.53,
+          "pixel_ap": 43.44,
+          "aupro_30": 87.19,
+          "bank_mb": 3.0
+        },
+        "Pilot_v1_Cartesian_ResNet18": {
+          "image_auroc": 87.5,
+          "pixel_auroc": 98.52,
+          "pixel_ap": 42.47,
+          "aupro_30": 87.28,
+          "bank_mb": 3.141
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc": 87.5,
+          "pixel_auroc": 98.53,
+          "pixel_ap": 43.34,
+          "aupro_30": 87.2,
+          "bank_mb": 3.125
+        },
+        "Edge_Base_MobileNetV3": {
+          "image_auroc": 86.94,
+          "pixel_auroc": 98.54,
+          "pixel_ap": 46.63,
+          "aupro_30": 84.95,
+          "bank_mb": 0.562
+        },
+        "RI_SpecAD_MobileNetV3": {
+          "image_auroc": 86.39,
+          "pixel_auroc": 98.58,
+          "pixel_ap": 46.83,
+          "aupro_30": 85.53,
+          "bank_mb": 0.688
+        }
+      },
+      "seed_stability": {
+        "Edge_Base_ResNet18": {
+          "image_auroc_mean": 87.31,
+          "image_auroc_sd": 0.16,
+          "pixel_ap_mean": 43.28,
+          "pixel_ap_sd": 0.28,
+          "aupro_30_mean": 87.29,
+          "aupro_30_sd": 0.18
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc_mean": 87.04,
+          "image_auroc_sd": 0.42,
+          "pixel_ap_mean": 43.04,
+          "pixel_ap_sd": 0.26,
+          "aupro_30_mean": 87.25,
+          "aupro_30_sd": 0.05
+        }
+      },
+      "paired_bootstrap": {
+        "RI_SpecAD_ResNet18_vs_Edge_Base_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": 0.0029486111111111093,
+            "ci95": [
+              -0.011111111111111183,
+              0.02499999999999991
+            ],
+            "p_two_sided": 1.0
+          },
+          "delta_pixel_ap": {
+            "mean_diff": -0.0011231395360949681,
+            "ci95": [
+              -0.00511141675420731,
+              0.004132947675388576
+            ],
+            "p_two_sided": 0.637
+          }
+        },
+        "RI_SpecAD_ResNet18_vs_Pilot_v1_Cartesian_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": 3.888888888888758e-05,
+            "ci95": [
+              -0.01118055555555562,
+              0.016666666666666607
+            ],
+            "p_two_sided": 1.0
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.008209593917717537,
+            "ci95": [
+              0.0019159361104477371,
+              0.014611025313850858
+            ],
+            "p_two_sided": 0.006
+          }
+        },
+        "RI_SpecAD_MobileNetV3_vs_Edge_Base_MobileNetV3": {
+          "delta_image_auroc": {
+            "mean_diff": -0.005431944444444445,
+            "ci95": [
+              -0.022222222222222254,
+              0.0
+            ],
+            "p_two_sided": 0.696
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.001892002663266146,
+            "ci95": [
+              -0.0024516343208253353,
+              0.005930680157575014
+            ],
+            "p_two_sided": 0.394
+          }
+        },
+        "Heavy_RISpecAD_WRN50_vs_Heavy_PatchCore_WRN50": {
+          "delta_image_auroc": {
+            "mean_diff": -0.008351388888888889,
+            "ci95": [
+              -0.030555555555555558,
+              0.0
+            ],
+            "p_two_sided": 0.489
+          },
+          "delta_pixel_ap": {
+            "mean_diff": -0.002994231871163131,
+            "ci95": [
+              -0.01022245765900127,
+              0.005392172690597116
+            ],
+            "p_two_sided": 0.488
+          }
+        }
+      },
+      "elapsed_sec": 21.69
+    },
+    "mvtec/transistor": {
+      "dataset": "mvtec",
+      "category": "transistor",
+      "n_train": 213,
+      "n_test": 100,
+      "n_anom": 40,
+      "metrics": {
+        "Heavy_PatchCore_WRN50": {
+          "image_auroc": 97.83,
+          "pixel_auroc": 97.33,
+          "pixel_ap": 64.99,
+          "aupro_30": 93.56,
+          "bank_mb": 12.0
+        },
+        "Heavy_RISpecAD_WRN50": {
+          "image_auroc": 96.92,
+          "pixel_auroc": 96.96,
+          "pixel_ap": 63.07,
+          "aupro_30": 92.51,
+          "bank_mb": 12.125
+        },
+        "PaDiM_ResNet18": {
+          "image_auroc": 93.92,
+          "pixel_auroc": 97.92,
+          "pixel_ap": 77.03,
+          "aupro_30": 89.13,
+          "bank_mb": 39.453
+        },
+        "Edge_Base_ResNet18": {
+          "image_auroc": 98.71,
+          "pixel_auroc": 93.12,
+          "pixel_ap": 59.74,
+          "aupro_30": 85.19,
+          "bank_mb": 3.0
+        },
+        "Pilot_v1_Cartesian_ResNet18": {
+          "image_auroc": 98.96,
+          "pixel_auroc": 92.63,
+          "pixel_ap": 58.81,
+          "aupro_30": 82.27,
+          "bank_mb": 3.141
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc": 97.29,
+          "pixel_auroc": 92.54,
+          "pixel_ap": 59.07,
+          "aupro_30": 83.38,
+          "bank_mb": 3.125
+        },
+        "Edge_Base_MobileNetV3": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 94.18,
+          "pixel_ap": 56.66,
+          "aupro_30": 86.61,
+          "bank_mb": 0.562
+        },
+        "RI_SpecAD_MobileNetV3": {
+          "image_auroc": 99.92,
+          "pixel_auroc": 93.71,
+          "pixel_ap": 57.22,
+          "aupro_30": 88.45,
+          "bank_mb": 0.688
+        }
+      },
+      "seed_stability": {
+        "Edge_Base_ResNet18": {
+          "image_auroc_mean": 99.11,
+          "image_auroc_sd": 0.36,
+          "pixel_ap_mean": 59.05,
+          "pixel_ap_sd": 0.6,
+          "aupro_30_mean": 83.28,
+          "aupro_30_sd": 1.81
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc_mean": 98.4,
+          "image_auroc_sd": 0.99,
+          "pixel_ap_mean": 59.24,
+          "pixel_ap_sd": 0.15,
+          "aupro_30_mean": 82.84,
+          "aupro_30_sd": 1.34
+        }
+      },
+      "paired_bootstrap": {
+        "RI_SpecAD_ResNet18_vs_Edge_Base_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": -0.014349375000000001,
+            "ci95": [
+              -0.037510416666666754,
+              0.0
+            ],
+            "p_two_sided": 0.068
+          },
+          "delta_pixel_ap": {
+            "mean_diff": -0.006695207831741016,
+            "ci95": [
+              -0.015350785061938118,
+              0.002960531892717426
+            ],
+            "p_two_sided": 0.149
+          }
+        },
+        "RI_SpecAD_ResNet18_vs_Pilot_v1_Cartesian_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": -0.016912916666666666,
+            "ci95": [
+              -0.039583333333333304,
+              -0.0024999999999999467
+            ],
+            "p_two_sided": 0.002
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.002661929304048866,
+            "ci95": [
+              -0.004935763442827509,
+              0.011842949849229829
+            ],
+            "p_two_sided": 0.557
+          }
+        },
+        "RI_SpecAD_MobileNetV3_vs_Edge_Base_MobileNetV3": {
+          "delta_image_auroc": {
+            "mean_diff": -0.0007870833333333299,
+            "ci95": [
+              -0.003750000000000031,
+              0.0
+            ],
+            "p_two_sided": 0.913
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.005740035230500511,
+            "ci95": [
+              -0.006014409369870455,
+              0.020495945913409582
+            ],
+            "p_two_sided": 0.4
+          }
+        },
+        "Heavy_RISpecAD_WRN50_vs_Heavy_PatchCore_WRN50": {
+          "delta_image_auroc": {
+            "mean_diff": -0.009176875000000001,
+            "ci95": [
+              -0.023760416666666714,
+              0.0008333333333333526
+            ],
+            "p_two_sided": 0.092
+          },
+          "delta_pixel_ap": {
+            "mean_diff": -0.019996708175718778,
+            "ci95": [
+              -0.03010657534009515,
+              -0.011764762784011226
+            ],
+            "p_two_sided": 0.0
+          }
+        }
+      },
+      "elapsed_sec": 39.97
+    },
+    "mvtec/zipper": {
+      "dataset": "mvtec",
+      "category": "zipper",
+      "n_train": 240,
+      "n_test": 151,
+      "n_anom": 119,
+      "metrics": {
+        "Heavy_PatchCore_WRN50": {
+          "image_auroc": 94.93,
+          "pixel_auroc": 96.12,
+          "pixel_ap": 37.86,
+          "aupro_30": 88.26,
+          "bank_mb": 12.0
+        },
+        "Heavy_RISpecAD_WRN50": {
+          "image_auroc": 94.51,
+          "pixel_auroc": 96.29,
+          "pixel_ap": 37.84,
+          "aupro_30": 88.64,
+          "bank_mb": 12.125
+        },
+        "PaDiM_ResNet18": {
+          "image_auroc": 78.31,
+          "pixel_auroc": 94.91,
+          "pixel_ap": 29.64,
+          "aupro_30": 84.44,
+          "bank_mb": 39.453
+        },
+        "Edge_Base_ResNet18": {
+          "image_auroc": 94.64,
+          "pixel_auroc": 97.66,
+          "pixel_ap": 42.93,
+          "aupro_30": 92.29,
+          "bank_mb": 3.0
+        },
+        "Pilot_v1_Cartesian_ResNet18": {
+          "image_auroc": 94.62,
+          "pixel_auroc": 97.63,
+          "pixel_ap": 41.98,
+          "aupro_30": 92.28,
+          "bank_mb": 3.141
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc": 94.96,
+          "pixel_auroc": 97.76,
+          "pixel_ap": 42.61,
+          "aupro_30": 92.55,
+          "bank_mb": 3.125
+        },
+        "Edge_Base_MobileNetV3": {
+          "image_auroc": 88.68,
+          "pixel_auroc": 95.18,
+          "pixel_ap": 34.3,
+          "aupro_30": 86.46,
+          "bank_mb": 0.562
+        },
+        "RI_SpecAD_MobileNetV3": {
+          "image_auroc": 90.47,
+          "pixel_auroc": 95.76,
+          "pixel_ap": 34.8,
+          "aupro_30": 87.87,
+          "bank_mb": 0.688
+        }
+      },
+      "seed_stability": {
+        "Edge_Base_ResNet18": {
+          "image_auroc_mean": 95.27,
+          "image_auroc_sd": 0.62,
+          "pixel_ap_mean": 42.42,
+          "pixel_ap_sd": 0.44,
+          "aupro_30_mean": 92.0,
+          "aupro_30_sd": 0.31
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc_mean": 95.17,
+          "image_auroc_sd": 0.32,
+          "pixel_ap_mean": 42.21,
+          "pixel_ap_sd": 0.35,
+          "aupro_30_mean": 92.17,
+          "aupro_30_sd": 0.37
+        }
+      },
+      "paired_bootstrap": {
+        "RI_SpecAD_ResNet18_vs_Edge_Base_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": 0.0030980829831932775,
+            "ci95": [
+              -0.0021008403361344463,
+              0.010241596638655426
+            ],
+            "p_two_sided": 0.328
+          },
+          "delta_pixel_ap": {
+            "mean_diff": -0.003426526617321216,
+            "ci95": [
+              -0.00902391612745585,
+              0.002181813799127385
+            ],
+            "p_two_sided": 0.24
+          }
+        },
+        "RI_SpecAD_ResNet18_vs_Pilot_v1_Cartesian_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": 0.0033525472689075624,
+            "ci95": [
+              -0.0007878151260504174,
+              0.008928571428571508
+            ],
+            "p_two_sided": 0.143
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.006389853836612076,
+            "ci95": [
+              0.0030657115530660943,
+              0.009676980378963211
+            ],
+            "p_two_sided": 0.0
+          }
+        },
+        "RI_SpecAD_MobileNetV3_vs_Edge_Base_MobileNetV3": {
+          "delta_image_auroc": {
+            "mean_diff": 0.01792436974789916,
+            "ci95": [
+              -0.0010504201680672232,
+              0.03939732142857147
+            ],
+            "p_two_sided": 0.082
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.005300862047597812,
+            "ci95": [
+              -0.0008093319542497313,
+              0.011738785652051472
+            ],
+            "p_two_sided": 0.091
+          }
+        },
+        "Heavy_RISpecAD_WRN50_vs_Heavy_PatchCore_WRN50": {
+          "delta_image_auroc": {
+            "mean_diff": -0.004038077731092438,
+            "ci95": [
+              -0.012605042016806681,
+              0.0023634453781512547
+            ],
+            "p_two_sided": 0.278
+          },
+          "delta_pixel_ap": {
+            "mean_diff": -0.0003503935520582482,
+            "ci95": [
+              -0.00551839905604431,
+              0.005026951411299811
+            ],
+            "p_two_sided": 0.872
+          }
+        }
+      },
+      "elapsed_sec": 45.1
+    },
+    "btad/01": {
+      "dataset": "btad",
+      "category": "01",
+      "n_train": 400,
+      "n_test": 70,
+      "n_anom": 49,
+      "metrics": {
+        "Heavy_PatchCore_WRN50": {
+          "image_auroc": 98.93,
+          "pixel_auroc": 95.52,
+          "pixel_ap": 44.24,
+          "aupro_30": 64.74,
+          "bank_mb": 12.0
+        },
+        "Heavy_RISpecAD_WRN50": {
+          "image_auroc": 98.35,
+          "pixel_auroc": 95.35,
+          "pixel_ap": 44.33,
+          "aupro_30": 63.04,
+          "bank_mb": 12.125
+        },
+        "PaDiM_ResNet18": {
+          "image_auroc": 96.4,
+          "pixel_auroc": 95.29,
+          "pixel_ap": 44.69,
+          "aupro_30": 66.89,
+          "bank_mb": 39.453
+        },
+        "Edge_Base_ResNet18": {
+          "image_auroc": 99.22,
+          "pixel_auroc": 95.91,
+          "pixel_ap": 49.16,
+          "aupro_30": 66.67,
+          "bank_mb": 3.0
+        },
+        "Pilot_v1_Cartesian_ResNet18": {
+          "image_auroc": 98.15,
+          "pixel_auroc": 95.63,
+          "pixel_ap": 48.08,
+          "aupro_30": 64.49,
+          "bank_mb": 3.141
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc": 96.99,
+          "pixel_auroc": 95.68,
+          "pixel_ap": 48.65,
+          "aupro_30": 65.12,
+          "bank_mb": 3.125
+        },
+        "Edge_Base_MobileNetV3": {
+          "image_auroc": 99.32,
+          "pixel_auroc": 95.91,
+          "pixel_ap": 51.43,
+          "aupro_30": 63.64,
+          "bank_mb": 0.562
+        },
+        "RI_SpecAD_MobileNetV3": {
+          "image_auroc": 98.35,
+          "pixel_auroc": 95.77,
+          "pixel_ap": 51.25,
+          "aupro_30": 63.4,
+          "bank_mb": 0.688
+        }
+      },
+      "seed_stability": {
+        "Edge_Base_ResNet18": {
+          "image_auroc_mean": 98.67,
+          "image_auroc_sd": 0.79,
+          "pixel_ap_mean": 48.93,
+          "pixel_ap_sd": 0.2,
+          "aupro_30_mean": 66.21,
+          "aupro_30_sd": 0.51
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc_mean": 97.51,
+          "image_auroc_sd": 0.82,
+          "pixel_ap_mean": 48.41,
+          "pixel_ap_sd": 0.38,
+          "aupro_30_mean": 64.62,
+          "aupro_30_sd": 0.67
+        }
+      },
+      "paired_bootstrap": {
+        "RI_SpecAD_ResNet18_vs_Edge_Base_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": -0.022818270165208942,
+            "ci95": [
+              -0.060276967930029186,
+              0.0009718172983478324
+            ],
+            "p_two_sided": 0.115
+          },
+          "delta_pixel_ap": {
+            "mean_diff": -0.0053712943262198875,
+            "ci95": [
+              -0.01186187766654959,
+              0.0005573352337200966
+            ],
+            "p_two_sided": 0.071
+          }
+        },
+        "RI_SpecAD_ResNet18_vs_Pilot_v1_Cartesian_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": -0.011903304178814382,
+            "ci95": [
+              -0.0388726919339164,
+              0.008770651117589831
+            ],
+            "p_two_sided": 0.324
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.005547894932485625,
+            "ci95": [
+              0.002701224075630444,
+              0.008691979509493478
+            ],
+            "p_two_sided": 0.0
+          }
+        },
+        "RI_SpecAD_MobileNetV3_vs_Edge_Base_MobileNetV3": {
+          "delta_image_auroc": {
+            "mean_diff": -0.00991399416909621,
+            "ci95": [
+              -0.0340136054421768,
+              0.002915451895043719
+            ],
+            "p_two_sided": 0.399
+          },
+          "delta_pixel_ap": {
+            "mean_diff": -0.0019779712250931948,
+            "ci95": [
+              -0.008641976648054803,
+              0.004020968867017496
+            ],
+            "p_two_sided": 0.546
+          }
+        },
+        "Heavy_RISpecAD_WRN50_vs_Heavy_PatchCore_WRN50": {
+          "delta_image_auroc": {
+            "mean_diff": -0.006007288629737612,
+            "ci95": [
+              -0.02235179786200192,
+              0.004859086491739495
+            ],
+            "p_two_sided": 0.397
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.0003879458698545932,
+            "ci95": [
+              -0.010823752045247527,
+              0.008939974392377776
+            ],
+            "p_two_sided": 0.885
+          }
+        }
+      },
+      "elapsed_sec": 114.56
+    },
+    "btad/02": {
+      "dataset": "btad",
+      "category": "02",
+      "n_train": 399,
+      "n_test": 230,
+      "n_anom": 200,
+      "metrics": {
+        "Heavy_PatchCore_WRN50": {
+          "image_auroc": 84.23,
+          "pixel_auroc": 95.83,
+          "pixel_ap": 59.05,
+          "aupro_30": 51.57,
+          "bank_mb": 12.0
+        },
+        "Heavy_RISpecAD_WRN50": {
+          "image_auroc": 86.05,
+          "pixel_auroc": 95.91,
+          "pixel_ap": 59.88,
+          "aupro_30": 51.8,
+          "bank_mb": 12.125
+        },
+        "PaDiM_ResNet18": {
+          "image_auroc": 78.12,
+          "pixel_auroc": 95.42,
+          "pixel_ap": 51.47,
+          "aupro_30": 51.45,
+          "bank_mb": 39.453
+        },
+        "Edge_Base_ResNet18": {
+          "image_auroc": 83.35,
+          "pixel_auroc": 96.38,
+          "pixel_ap": 64.27,
+          "aupro_30": 54.64,
+          "bank_mb": 3.0
+        },
+        "Pilot_v1_Cartesian_ResNet18": {
+          "image_auroc": 83.35,
+          "pixel_auroc": 96.34,
+          "pixel_ap": 65.12,
+          "aupro_30": 53.92,
+          "bank_mb": 3.141
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc": 82.57,
+          "pixel_auroc": 96.53,
+          "pixel_ap": 67.58,
+          "aupro_30": 54.95,
+          "bank_mb": 3.125
+        },
+        "Edge_Base_MobileNetV3": {
+          "image_auroc": 80.27,
+          "pixel_auroc": 96.16,
+          "pixel_ap": 69.47,
+          "aupro_30": 53.21,
+          "bank_mb": 0.562
+        },
+        "RI_SpecAD_MobileNetV3": {
+          "image_auroc": 81.3,
+          "pixel_auroc": 96.21,
+          "pixel_ap": 69.95,
+          "aupro_30": 53.18,
+          "bank_mb": 0.688
+        }
+      },
+      "seed_stability": {
+        "Edge_Base_ResNet18": {
+          "image_auroc_mean": 83.57,
+          "image_auroc_sd": 0.86,
+          "pixel_ap_mean": 64.94,
+          "pixel_ap_sd": 2.03,
+          "aupro_30_mean": 54.46,
+          "aupro_30_sd": 0.5
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc_mean": 81.82,
+          "image_auroc_sd": 0.79,
+          "pixel_ap_mean": 67.24,
+          "pixel_ap_sd": 0.65,
+          "aupro_30_mean": 54.68,
+          "aupro_30_sd": 0.44
+        }
+      },
+      "paired_bootstrap": {
+        "RI_SpecAD_ResNet18_vs_Edge_Base_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": -0.007509416666666667,
+            "ci95": [
+              -0.04467083333333341,
+              0.027670833333333263
+            ],
+            "p_two_sided": 0.688
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.033319834019667115,
+            "ci95": [
+              0.024753928412957874,
+              0.042306997241919185
+            ],
+            "p_two_sided": 0.0
+          }
+        },
+        "RI_SpecAD_ResNet18_vs_Pilot_v1_Cartesian_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": -0.007771999999999999,
+            "ci95": [
+              -0.04166666666666663,
+              0.02433749999999996
+            ],
+            "p_two_sided": 0.637
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.024701533707785116,
+            "ci95": [
+              0.019851389984480917,
+              0.029408791081965913
+            ],
+            "p_two_sided": 0.0
+          }
+        },
+        "RI_SpecAD_MobileNetV3_vs_Edge_Base_MobileNetV3": {
+          "delta_image_auroc": {
+            "mean_diff": 0.010247000000000003,
+            "ci95": [
+              -0.020333333333333314,
+              0.04133333333333333
+            ],
+            "p_two_sided": 0.524
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.004740978260440084,
+            "ci95": [
+              0.002591396459048914,
+              0.007015379905284874
+            ],
+            "p_two_sided": 0.0
+          }
+        },
+        "Heavy_RISpecAD_WRN50_vs_Heavy_PatchCore_WRN50": {
+          "delta_image_auroc": {
+            "mean_diff": 0.018109250000000004,
+            "ci95": [
+              -0.008004166666666673,
+              0.04699999999999993
+            ],
+            "p_two_sided": 0.181
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.008423065944297325,
+            "ci95": [
+              0.0003758691894741762,
+              0.016288968696380614
+            ],
+            "p_two_sided": 0.04
+          }
+        }
+      },
+      "elapsed_sec": 489.64
+    },
+    "btad/03": {
+      "dataset": "btad",
+      "category": "03",
+      "n_train": 1000,
+      "n_test": 441,
+      "n_anom": 41,
+      "metrics": {
+        "Heavy_PatchCore_WRN50": {
+          "image_auroc": 99.95,
+          "pixel_auroc": 99.48,
+          "pixel_ap": 52.56,
+          "aupro_30": 97.53,
+          "bank_mb": 12.0
+        },
+        "Heavy_RISpecAD_WRN50": {
+          "image_auroc": 99.9,
+          "pixel_auroc": 99.44,
+          "pixel_ap": 51.36,
+          "aupro_30": 97.31,
+          "bank_mb": 12.125
+        },
+        "PaDiM_ResNet18": {
+          "image_auroc": 98.13,
+          "pixel_auroc": 98.85,
+          "pixel_ap": 32.33,
+          "aupro_30": 96.25,
+          "bank_mb": 39.453
+        },
+        "Edge_Base_ResNet18": {
+          "image_auroc": 99.9,
+          "pixel_auroc": 99.45,
+          "pixel_ap": 52.06,
+          "aupro_30": 97.82,
+          "bank_mb": 3.0
+        },
+        "Pilot_v1_Cartesian_ResNet18": {
+          "image_auroc": 99.84,
+          "pixel_auroc": 99.35,
+          "pixel_ap": 52.12,
+          "aupro_30": 97.38,
+          "bank_mb": 3.141
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc": 99.86,
+          "pixel_auroc": 99.41,
+          "pixel_ap": 52.05,
+          "aupro_30": 97.7,
+          "bank_mb": 3.125
+        },
+        "Edge_Base_MobileNetV3": {
+          "image_auroc": 98.86,
+          "pixel_auroc": 99.46,
+          "pixel_ap": 54.58,
+          "aupro_30": 97.48,
+          "bank_mb": 0.562
+        },
+        "RI_SpecAD_MobileNetV3": {
+          "image_auroc": 98.57,
+          "pixel_auroc": 99.48,
+          "pixel_ap": 54.31,
+          "aupro_30": 97.44,
+          "bank_mb": 0.688
+        }
+      },
+      "seed_stability": {
+        "Edge_Base_ResNet18": {
+          "image_auroc_mean": 99.92,
+          "image_auroc_sd": 0.03,
+          "pixel_ap_mean": 51.84,
+          "pixel_ap_sd": 0.44,
+          "aupro_30_mean": 97.78,
+          "aupro_30_sd": 0.06
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc_mean": 99.86,
+          "image_auroc_sd": 0.1,
+          "pixel_ap_mean": 51.9,
+          "pixel_ap_sd": 0.55,
+          "aupro_30_mean": 97.67,
+          "aupro_30_sd": 0.07
+        }
+      },
+      "paired_bootstrap": {
+        "RI_SpecAD_ResNet18_vs_Edge_Base_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": -0.0004152439024390227,
+            "ci95": [
+              -0.0014024390243901896,
+              0.00012195121951219523
+            ],
+            "p_two_sided": 0.249
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 0.0007774673926362497,
+            "ci95": [
+              -0.0076062453851387405,
+              0.011708562968797225
+            ],
+            "p_two_sided": 0.952
+          }
+        },
+        "RI_SpecAD_ResNet18_vs_Pilot_v1_Cartesian_ResNet18": {
+          "delta_image_auroc": {
+            "mean_diff": 0.00017426829268292793,
+            "ci95": [
+              -0.0006112804878048771,
+              0.0012804878048779944
+            ],
+            "p_two_sided": 0.81
+          },
+          "delta_pixel_ap": {
+            "mean_diff": 8.376760665583696e-05,
+            "ci95": [
+              -0.00935474089382583,
+              0.012779789546583695
+            ],
+            "p_two_sided": 0.927
+          }
+        },
+        "RI_SpecAD_MobileNetV3_vs_Edge_Base_MobileNetV3": {
+          "delta_image_auroc": {
+            "mean_diff": -0.0028816463414634173,
+            "ci95": [
+              -0.007257621951219572,
+              0.00024390243902439046
+            ],
+            "p_two_sided": 0.087
+          },
+          "delta_pixel_ap": {
+            "mean_diff": -0.0023053654327833376,
+            "ci95": [
+              -0.010712757213008545,
+              0.00823219333781296
+            ],
+            "p_two_sided": 0.554
+          }
+        },
+        "Heavy_RISpecAD_WRN50_vs_Heavy_PatchCore_WRN50": {
+          "delta_image_auroc": {
+            "mean_diff": -0.0005343902439024355,
+            "ci95": [
+              -0.001586890243902439,
+              6.0975609756153126e-05
+            ],
+            "p_two_sided": 0.256
+          },
+          "delta_pixel_ap": {
+            "mean_diff": -0.011203831667174275,
+            "ci95": [
+              -0.01828953416446974,
+              -0.00437062005727684
+            ],
+            "p_two_sided": 0.003
+          }
+        }
+      },
+      "elapsed_sec": 106.41
+    }
+  },
+  "peak_vram_mb": 1721.4,
+  "elapsed_sec": 108.17
+}

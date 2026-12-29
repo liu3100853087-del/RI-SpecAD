@@ -1,0 +1,97 @@
+{
+  "dataset": "MPDD",
+  "source_url": "https://hf-mirror.com/datasets/meksamiao/mpdd/resolve/main/MPDD.zip",
+  "zip_path": "D:\\Optical_Surface_FreqAD\\01_原始实验数据\\MPDD.zip",
+  "zip_size_bytes": 1825041283,
+  "expected_zip_bytes": 1825041283,
+  "zip_crc_ok": true,
+  "num_categories": 6,
+  "total_train_images": 888,
+  "total_test_good": 176,
+  "total_test_anom": 282,
+  "total_images": 1346,
+  "total_gt_masks": 282,
+  "total_corrupt_files": 0,
+  "total_missing_masks": 0,
+  "global_train_test_md5_overlap": 0,
+  "passed": true,
+  "per_category": {
+    "bracket_black": {
+      "train_good": 289,
+      "test_good": 32,
+      "test_anom": 47,
+      "gt_masks": 47,
+      "defect_subtypes": [
+        "hole",
+        "scratches"
+      ],
+      "corrupt_files": 0,
+      "missing_masks": 0,
+      "intra_cat_train_test_md5_overlap": 0
+    },
+    "bracket_brown": {
+      "train_good": 185,
+      "test_good": 26,
+      "test_anom": 51,
+      "gt_masks": 51,
+      "defect_subtypes": [
+        "bend_and_parts_mismatch",
+        "parts_mismatch"
+      ],
+      "corrupt_files": 0,
+      "missing_masks": 0,
+      "intra_cat_train_test_md5_overlap": 0
+    },
+    "bracket_white": {
+      "train_good": 110,
+      "test_good": 30,
+      "test_anom": 30,
+      "gt_masks": 30,
+      "defect_subtypes": [
+        "defective_painting",
+        "scratches"
+      ],
+      "corrupt_files": 0,
+      "missing_masks": 0,
+      "intra_cat_train_test_md5_overlap": 0
+    },
+    "connector": {
+      "train_good": 128,
+      "test_good": 30,
+      "test_anom": 14,
+      "gt_masks": 14,
+      "defect_subtypes": [
+        "parts_mismatch"
+      ],
+      "corrupt_files": 0,
+      "missing_masks": 0,
+      "intra_cat_train_test_md5_overlap": 0
+    },
+    "metal_plate": {
+      "train_good": 54,
+      "test_good": 26,
+      "test_anom": 71,
+      "gt_masks": 71,
+      "defect_subtypes": [
+        "major_rust",
+        "scratches",
+        "total_rust"
+      ],
+      "corrupt_files": 0,
+      "missing_masks": 0,
+      "intra_cat_train_test_md5_overlap": 0
+    },
+    "tubes": {
+      "train_good": 122,
+      "test_good": 32,
+      "test_anom": 69,
+      "gt_masks": 69,
+      "defect_subtypes": [
+        "anomalous"
+      ],
+      "corrupt_files": 0,
+      "missing_masks": 0,
+      "intra_cat_train_test_md5_overlap": 0
+    }
+  }
+}

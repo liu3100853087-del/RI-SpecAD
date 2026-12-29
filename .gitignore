@@ -1,0 +1,22 @@
+# Raw multi-GB datasets & intermediate caches (reproducible from download scripts)
+01_原始实验数据/
+02_清洗后缓存/
+_backup_v2_frozen/
+
+# Python / IDE / temp artifacts
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Large downloaded third-party pretrained checkpoint (auto-fetched / referenced)
+04_Python分析与建模/third_party_baselines/*.pth
+04_Python分析与建模/third_party_baselines/*.pt
+
+# Internal working report kept local
+06_论文写作/OLE_Submission_v4/Internal_Evidence_Verification_Report.md

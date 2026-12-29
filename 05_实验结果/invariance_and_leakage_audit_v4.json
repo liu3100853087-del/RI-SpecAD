@@ -1,0 +1,106 @@
+{
+  "experiment": "RI_SpecAD_v4 (Theory_T1 + P1_Guided + Mech C) invariance & differential leakage audit",
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "d4_audit": {
+    "n_images": 20,
+    "baseline_s_sp": 0.678365,
+    "baseline_h_intra": 0.697795,
+    "baseline_alpha_theory_t1": 0.12617,
+    "h_intra_feature_grid_max_abs_diff": 0.0,
+    "s_sp_feature_grid_max_abs_diff": 1.895e-07,
+    "alpha_t1_feature_grid_max_abs_diff": 7.94e-08,
+    "pixel_immerkaer_max_abs_diff": 2.98e-08,
+    "p1_guided_worst_rel_l2_err": 2.27e-07,
+    "mechc_raw32_p25_max_abs_diff": 0.0,
+    "opt_worst_rel_l2_err": 7.341e-05,
+    "opt_worst_patch_cos_sim": 1.0,
+    "passed": true,
+    "per_d4": {
+      "rot_90": {
+        "opt_rel_l2_err": 7.341e-05,
+        "opt_cos_sim": 1.0,
+        "p1_guided_rel_l2_err": 2.03e-07,
+        "sig_pix_max_abs_diff": 2.98e-08,
+        "mechc_score_max_abs_diff": 0.0,
+        "h_intra_abs_diff": 0.0,
+        "alpha_t1_abs_diff": 7.94e-08
+      },
+      "rot_180": {
+        "opt_rel_l2_err": 3.009e-05,
+        "opt_cos_sim": 1.0,
+        "p1_guided_rel_l2_err": 2.27e-07,
+        "sig_pix_max_abs_diff": 2.98e-08,
+        "mechc_score_max_abs_diff": 0.0,
+        "h_intra_abs_diff": 0.0,
+        "alpha_t1_abs_diff": 0.0
+      },
+      "rot_270": {
+        "opt_rel_l2_err": 2.541e-05,
+        "opt_cos_sim": 1.0,
+        "p1_guided_rel_l2_err": 2.03e-07,
+        "sig_pix_max_abs_diff": 2.98e-08,
+        "mechc_score_max_abs_diff": 0.0,
+        "h_intra_abs_diff": 0.0,
+        "alpha_t1_abs_diff": 7.94e-08
+      },
+      "hflip": {
+        "opt_rel_l2_err": 1.641e-05,
+        "opt_cos_sim": 1.0,
+        "p1_guided_rel_l2_err": 1.54e-07,
+        "sig_pix_max_abs_diff": 2.98e-08,
+        "mechc_score_max_abs_diff": 0.0,
+        "h_intra_abs_diff": 0.0,
+        "alpha_t1_abs_diff": 0.0
+      },
+      "hflip_rot90": {
+        "opt_rel_l2_err": 3.508e-05,
+        "opt_cos_sim": 1.0,
+        "p1_guided_rel_l2_err": 1.85e-07,
+        "sig_pix_max_abs_diff": 2.98e-08,
+        "mechc_score_max_abs_diff": 0.0,
+        "h_intra_abs_diff": 0.0,
+        "alpha_t1_abs_diff": 7.94e-08
+      },
+      "hflip_rot180": {
+        "opt_rel_l2_err": 3.961e-05,
+        "opt_cos_sim": 1.0,
+        "p1_guided_rel_l2_err": 2.23e-07,
+        "sig_pix_max_abs_diff": 1.49e-08,
+        "mechc_score_max_abs_diff": 0.0,
+        "h_intra_abs_diff": 0.0,
+        "alpha_t1_abs_diff": 0.0
+      },
+      "hflip_rot270": {
+        "opt_rel_l2_err": 5.993e-05,
+        "opt_cos_sim": 1.0,
+        "p1_guided_rel_l2_err": 2.08e-07,
+        "sig_pix_max_abs_diff": 2.98e-08,
+        "mechc_score_max_abs_diff": 0.0,
+        "h_intra_abs_diff": 0.0,
+        "alpha_t1_abs_diff": 7.94e-08
+      }
+    }
+  },
+  "differential_leakage_probe": {
+    "train_only_sigma_base_pix": 0.002228,
+    "train_only_sigma_base": 0.014674,
+    "train_only_S_sp": 0.368281,
+    "train_only_H_intra": 0.607007,
+    "train_only_alpha_t1": 0.025627,
+    "p1_trig_rate_clean_sub": 0.0,
+    "p1_trig_rate_perturbed_sample0": 0.0625,
+    "max_diff_sigma_base_pix": 0.0,
+    "max_diff_sigma_base": 0.0,
+    "max_diff_s_sp": 0.0,
+    "max_diff_h_intra": 0.0,
+    "max_diff_alpha_t1": 0.0,
+    "max_diff_bank": 0.0,
+    "max_diff_other_test_scores_sm": 0.0,
+    "max_diff_other_test_scores_cal": 0.0,
+    "max_diff_other_test_maps": 0.0,
+    "perturbed_sample0_score_sm_delta": 0.001797,
+    "perturbed_sample0_score_cal_delta": 0.17056,
+    "passed": true
+  },
+  "elapsed_sec": 16.53
+}

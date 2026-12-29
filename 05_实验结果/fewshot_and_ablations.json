@@ -1,0 +1,6701 @@
+{
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "fewshot_summary": {
+    "MVTec_All_15": {
+      "1-shot": {
+        "Edge_Base_ResNet18": {
+          "image_auroc_mean": 82.99,
+          "image_auroc_sd": 0.33,
+          "pixel_auroc_mean": 91.48,
+          "pixel_auroc_sd": 0.08,
+          "pixel_ap_mean": 40.99,
+          "pixel_ap_sd": 0.22,
+          "aupro_30_mean": 78.32,
+          "aupro_30_sd": 0.59
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc_mean": 82.19,
+          "image_auroc_sd": 0.13,
+          "pixel_auroc_mean": 91.72,
+          "pixel_auroc_sd": 0.09,
+          "pixel_ap_mean": 41.27,
+          "pixel_ap_sd": 0.36,
+          "aupro_30_mean": 78.32,
+          "aupro_30_sd": 0.65
+        },
+        "Edge_Base_ResNet18_RotAug": {
+          "image_auroc_mean": 85.02,
+          "image_auroc_sd": 0.84,
+          "pixel_auroc_mean": 91.83,
+          "pixel_auroc_sd": 0.32,
+          "pixel_ap_mean": 41.64,
+          "pixel_ap_sd": 0.34,
+          "aupro_30_mean": 79.2,
+          "aupro_30_sd": 0.82
+        },
+        "RI_SpecAD_ResNet18_RotAug": {
+          "image_auroc_mean": 84.75,
+          "image_auroc_sd": 0.91,
+          "pixel_auroc_mean": 92.15,
+          "pixel_auroc_sd": 0.28,
+          "pixel_ap_mean": 42.32,
+          "pixel_ap_sd": 0.48,
+          "aupro_30_mean": 79.47,
+          "aupro_30_sd": 0.77
+        }
+      },
+      "2-shot": {
+        "Edge_Base_ResNet18": {
+          "image_auroc_mean": 85.53,
+          "image_auroc_sd": 1.35,
+          "pixel_auroc_mean": 92.51,
+          "pixel_auroc_sd": 0.27,
+          "pixel_ap_mean": 43.05,
+          "pixel_ap_sd": 0.54,
+          "aupro_30_mean": 80.49,
+          "aupro_30_sd": 0.43
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc_mean": 85.1,
+          "image_auroc_sd": 1.55,
+          "pixel_auroc_mean": 92.78,
+          "pixel_auroc_sd": 0.28,
+          "pixel_ap_mean": 43.61,
+          "pixel_ap_sd": 0.56,
+          "aupro_30_mean": 80.69,
+          "aupro_30_sd": 0.36
+        },
+        "Edge_Base_ResNet18_RotAug": {
+          "image_auroc_mean": 87.17,
+          "image_auroc_sd": 1.06,
+          "pixel_auroc_mean": 92.75,
+          "pixel_auroc_sd": 0.32,
+          "pixel_ap_mean": 43.49,
+          "pixel_ap_sd": 0.39,
+          "aupro_30_mean": 81.1,
+          "aupro_30_sd": 0.51
+        },
+        "RI_SpecAD_ResNet18_RotAug": {
+          "image_auroc_mean": 86.95,
+          "image_auroc_sd": 1.18,
+          "pixel_auroc_mean": 93.02,
+          "pixel_auroc_sd": 0.38,
+          "pixel_ap_mean": 44.26,
+          "pixel_ap_sd": 0.42,
+          "aupro_30_mean": 81.35,
+          "aupro_30_sd": 0.56
+        }
+      },
+      "4-shot": {
+        "Edge_Base_ResNet18": {
+          "image_auroc_mean": 87.71,
+          "image_auroc_sd": 0.52,
+          "pixel_auroc_mean": 93.5,
+          "pixel_auroc_sd": 0.28,
+          "pixel_ap_mean": 44.79,
+          "pixel_ap_sd": 0.8,
+          "aupro_30_mean": 82.38,
+          "aupro_30_sd": 0.58
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc_mean": 87.43,
+          "image_auroc_sd": 0.56,
+          "pixel_auroc_mean": 93.83,
+          "pixel_auroc_sd": 0.26,
+          "pixel_ap_mean": 45.49,
+          "pixel_ap_sd": 0.92,
+          "aupro_30_mean": 82.85,
+          "aupro_30_sd": 0.62
+        },
+        "Edge_Base_ResNet18_RotAug": {
+          "image_auroc_mean": 90.05,
+          "image_auroc_sd": 1.0,
+          "pixel_auroc_mean": 94.37,
+          "pixel_auroc_sd": 0.49,
+          "pixel_ap_mean": 45.85,
+          "pixel_ap_sd": 0.67,
+          "aupro_30_mean": 84.2,
+          "aupro_30_sd": 1.32
+        },
+        "RI_SpecAD_ResNet18_RotAug": {
+          "image_auroc_mean": 90.03,
+          "image_auroc_sd": 0.73,
+          "pixel_auroc_mean": 94.68,
+          "pixel_auroc_sd": 0.46,
+          "pixel_ap_mean": 46.62,
+          "pixel_ap_sd": 0.71,
+          "aupro_30_mean": 84.77,
+          "aupro_30_sd": 1.29
+        }
+      }
+    },
+    "BTAD_All_3": {
+      "1-shot": {
+        "Edge_Base_ResNet18": {
+          "image_auroc_mean": 90.6,
+          "image_auroc_sd": 0.45,
+          "pixel_auroc_mean": 96.11,
+          "pixel_auroc_sd": 0.51,
+          "pixel_ap_mean": 48.46,
+          "pixel_ap_sd": 1.16,
+          "aupro_30_mean": 68.97,
+          "aupro_30_sd": 1.05
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc_mean": 90.95,
+          "image_auroc_sd": 0.5,
+          "pixel_auroc_mean": 95.91,
+          "pixel_auroc_sd": 0.47,
+          "pixel_ap_mean": 48.84,
+          "pixel_ap_sd": 0.62,
+          "aupro_30_mean": 68.05,
+          "aupro_30_sd": 0.92
+        },
+        "Edge_Base_ResNet18_RotAug": {
+          "image_auroc_mean": 90.54,
+          "image_auroc_sd": 0.73,
+          "pixel_auroc_mean": 95.92,
+          "pixel_auroc_sd": 0.44,
+          "pixel_ap_mean": 43.74,
+          "pixel_ap_sd": 0.74,
+          "aupro_30_mean": 69.53,
+          "aupro_30_sd": 1.05
+        },
+        "RI_SpecAD_ResNet18_RotAug": {
+          "image_auroc_mean": 90.96,
+          "image_auroc_sd": 0.76,
+          "pixel_auroc_mean": 95.64,
+          "pixel_auroc_sd": 0.44,
+          "pixel_ap_mean": 42.67,
+          "pixel_ap_sd": 0.49,
+          "aupro_30_mean": 68.58,
+          "aupro_30_sd": 1.02
+        }
+      },
+      "2-shot": {
+        "Edge_Base_ResNet18": {
+          "image_auroc_mean": 90.35,
+          "image_auroc_sd": 1.47,
+          "pixel_auroc_mean": 96.56,
+          "pixel_auroc_sd": 0.11,
+          "pixel_ap_mean": 51.14,
+          "pixel_ap_sd": 0.93,
+          "aupro_30_mean": 70.16,
+          "aupro_30_sd": 0.47
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc_mean": 90.33,
+          "image_auroc_sd": 0.94,
+          "pixel_auroc_mean": 96.31,
+          "pixel_auroc_sd": 0.17,
+          "pixel_ap_mean": 50.82,
+          "pixel_ap_sd": 1.06,
+          "aupro_30_mean": 69.1,
+          "aupro_30_sd": 0.65
+        },
+        "Edge_Base_ResNet18_RotAug": {
+          "image_auroc_mean": 90.66,
+          "image_auroc_sd": 1.25,
+          "pixel_auroc_mean": 96.35,
+          "pixel_auroc_sd": 0.19,
+          "pixel_ap_mean": 46.33,
+          "pixel_ap_sd": 1.3,
+          "aupro_30_mean": 70.67,
+          "aupro_30_sd": 0.68
+        },
+        "RI_SpecAD_ResNet18_RotAug": {
+          "image_auroc_mean": 90.54,
+          "image_auroc_sd": 0.82,
+          "pixel_auroc_mean": 96.06,
+          "pixel_auroc_sd": 0.22,
+          "pixel_ap_mean": 45.16,
+          "pixel_ap_sd": 1.28,
+          "aupro_30_mean": 69.59,
+          "aupro_30_sd": 0.76
+        }
+      },
+      "4-shot": {
+        "Edge_Base_ResNet18": {
+          "image_auroc_mean": 91.15,
+          "image_auroc_sd": 1.38,
+          "pixel_auroc_mean": 96.84,
+          "pixel_auroc_sd": 0.03,
+          "pixel_ap_mean": 51.74,
+          "pixel_ap_sd": 0.94,
+          "aupro_30_mean": 70.72,
+          "aupro_30_sd": 0.1
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc_mean": 90.85,
+          "image_auroc_sd": 0.92,
+          "pixel_auroc_mean": 96.7,
+          "pixel_auroc_sd": 0.03,
+          "pixel_ap_mean": 51.92,
+          "pixel_ap_sd": 0.64,
+          "aupro_30_mean": 70.0,
+          "aupro_30_sd": 0.16
+        },
+        "Edge_Base_ResNet18_RotAug": {
+          "image_auroc_mean": 91.31,
+          "image_auroc_sd": 1.57,
+          "pixel_auroc_mean": 96.62,
+          "pixel_auroc_sd": 0.02,
+          "pixel_ap_mean": 47.13,
+          "pixel_ap_sd": 0.68,
+          "aupro_30_mean": 71.36,
+          "aupro_30_sd": 0.22
+        },
+        "RI_SpecAD_ResNet18_RotAug": {
+          "image_auroc_mean": 91.13,
+          "image_auroc_sd": 1.56,
+          "pixel_auroc_mean": 96.46,
+          "pixel_auroc_sd": 0.04,
+          "pixel_ap_mean": 46.76,
+          "pixel_ap_sd": 0.54,
+          "aupro_30_mean": 70.63,
+          "aupro_30_sd": 0.25
+        }
+      }
+    },
+    "Overall_18": {
+      "1-shot": {
+        "Edge_Base_ResNet18": {
+          "image_auroc_mean": 84.26,
+          "image_auroc_sd": 0.34,
+          "pixel_auroc_mean": 92.26,
+          "pixel_auroc_sd": 0.15,
+          "pixel_ap_mean": 42.23,
+          "pixel_ap_sd": 0.26,
+          "aupro_30_mean": 76.76,
+          "aupro_30_sd": 0.66
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc_mean": 83.65,
+          "image_auroc_sd": 0.19,
+          "pixel_auroc_mean": 92.42,
+          "pixel_auroc_sd": 0.15,
+          "pixel_ap_mean": 42.53,
+          "pixel_ap_sd": 0.22,
+          "aupro_30_mean": 76.61,
+          "aupro_30_sd": 0.68
+        },
+        "Edge_Base_ResNet18_RotAug": {
+          "image_auroc_mean": 85.94,
+          "image_auroc_sd": 0.79,
+          "pixel_auroc_mean": 92.52,
+          "pixel_auroc_sd": 0.32,
+          "pixel_ap_mean": 41.99,
+          "pixel_ap_sd": 0.4,
+          "aupro_30_mean": 77.59,
+          "aupro_30_sd": 0.81
+        },
+        "RI_SpecAD_ResNet18_RotAug": {
+          "image_auroc_mean": 85.79,
+          "image_auroc_sd": 0.79,
+          "pixel_auroc_mean": 92.74,
+          "pixel_auroc_sd": 0.29,
+          "pixel_ap_mean": 42.38,
+          "pixel_ap_sd": 0.48,
+          "aupro_30_mean": 77.65,
+          "aupro_30_sd": 0.76
+        }
+      },
+      "2-shot": {
+        "Edge_Base_ResNet18": {
+          "image_auroc_mean": 86.33,
+          "image_auroc_sd": 1.34,
+          "pixel_auroc_mean": 93.19,
+          "pixel_auroc_sd": 0.23,
+          "pixel_ap_mean": 44.4,
+          "pixel_ap_sd": 0.53,
+          "aupro_30_mean": 78.77,
+          "aupro_30_sd": 0.42
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc_mean": 85.97,
+          "image_auroc_sd": 1.44,
+          "pixel_auroc_mean": 93.37,
+          "pixel_auroc_sd": 0.23,
+          "pixel_ap_mean": 44.81,
+          "pixel_ap_sd": 0.48,
+          "aupro_30_mean": 78.76,
+          "aupro_30_sd": 0.36
+        },
+        "Edge_Base_ResNet18_RotAug": {
+          "image_auroc_mean": 87.75,
+          "image_auroc_sd": 1.05,
+          "pixel_auroc_mean": 93.35,
+          "pixel_auroc_sd": 0.26,
+          "pixel_ap_mean": 43.97,
+          "pixel_ap_sd": 0.49,
+          "aupro_30_mean": 79.36,
+          "aupro_30_sd": 0.48
+        },
+        "RI_SpecAD_ResNet18_RotAug": {
+          "image_auroc_mean": 87.54,
+          "image_auroc_sd": 1.1,
+          "pixel_auroc_mean": 93.53,
+          "pixel_auroc_sd": 0.3,
+          "pixel_ap_mean": 44.41,
+          "pixel_ap_sd": 0.49,
+          "aupro_30_mean": 79.39,
+          "aupro_30_sd": 0.51
+        }
+      },
+      "4-shot": {
+        "Edge_Base_ResNet18": {
+          "image_auroc_mean": 88.28,
+          "image_auroc_sd": 0.36,
+          "pixel_auroc_mean": 94.06,
+          "pixel_auroc_sd": 0.24,
+          "pixel_ap_mean": 45.95,
+          "pixel_ap_sd": 0.78,
+          "aupro_30_mean": 80.44,
+          "aupro_30_sd": 0.48
+        },
+        "RI_SpecAD_ResNet18": {
+          "image_auroc_mean": 88.0,
+          "image_auroc_sd": 0.38,
+          "pixel_auroc_mean": 94.31,
+          "pixel_auroc_sd": 0.22,
+          "pixel_ap_mean": 46.56,
+          "pixel_ap_sd": 0.85,
+          "aupro_30_mean": 80.71,
+          "aupro_30_sd": 0.49
+        },
+        "Edge_Base_ResNet18_RotAug": {
+          "image_auroc_mean": 90.26,
+          "image_auroc_sd": 1.1,
+          "pixel_auroc_mean": 94.75,
+          "pixel_auroc_sd": 0.4,
+          "pixel_ap_mean": 46.06,
+          "pixel_ap_sd": 0.67,
+          "aupro_30_mean": 82.06,
+          "aupro_30_sd": 1.1
+        },
+        "RI_SpecAD_ResNet18_RotAug": {
+          "image_auroc_mean": 90.21,
+          "image_auroc_sd": 0.85,
+          "pixel_auroc_mean": 94.97,
+          "pixel_auroc_sd": 0.38,
+          "pixel_ap_mean": 46.64,
+          "pixel_ap_sd": 0.67,
+          "aupro_30_mean": 82.41,
+          "aupro_30_sd": 1.06
+        }
+      }
+    }
+  },
+  "modular_ablation_mvtec": {
+    "MVTec_Textures_5": {
+      "Base_Spatial": {
+        "image_auroc": 96.14,
+        "pixel_auroc": 96.84,
+        "pixel_ap": 46.26,
+        "aupro_30": 91.12
+      },
+      "+Homomorphic_Only": {
+        "image_auroc": 95.4,
+        "pixel_auroc": 97.16,
+        "pixel_ap": 48.37,
+        "aupro_30": 91.94
+      },
+      "+Homo_AnnularFFT": {
+        "image_auroc": 96.18,
+        "pixel_auroc": 96.96,
+        "pixel_ap": 48.15,
+        "aupro_30": 91.64
+      },
+      "+Homo_PhaseOnly": {
+        "image_auroc": 95.77,
+        "pixel_auroc": 96.89,
+        "pixel_ap": 46.25,
+        "aupro_30": 91.44
+      },
+      "+Homo_StructureTensor": {
+        "image_auroc": 95.29,
+        "pixel_auroc": 96.95,
+        "pixel_ap": 48.95,
+        "aupro_30": 91.65
+      },
+      "NoHomo_Full_Optical": {
+        "image_auroc": 96.88,
+        "pixel_auroc": 97.29,
+        "pixel_ap": 48.94,
+        "aupro_30": 92.14
+      },
+      "Full_RI_SpecAD": {
+        "image_auroc": 97.38,
+        "pixel_auroc": 97.35,
+        "pixel_ap": 49.77,
+        "aupro_30": 92.63
+      }
+    },
+    "MVTec_Objects_10": {
+      "Base_Spatial": {
+        "image_auroc": 94.41,
+        "pixel_auroc": 96.88,
+        "pixel_ap": 54.03,
+        "aupro_30": 89.65
+      },
+      "+Homomorphic_Only": {
+        "image_auroc": 94.29,
+        "pixel_auroc": 96.72,
+        "pixel_ap": 53.66,
+        "aupro_30": 88.93
+      },
+      "+Homo_AnnularFFT": {
+        "image_auroc": 94.23,
+        "pixel_auroc": 96.71,
+        "pixel_ap": 53.91,
+        "aupro_30": 89.0
+      },
+      "+Homo_PhaseOnly": {
+        "image_auroc": 94.62,
+        "pixel_auroc": 96.74,
+        "pixel_ap": 54.0,
+        "aupro_30": 89.07
+      },
+      "+Homo_StructureTensor": {
+        "image_auroc": 93.97,
+        "pixel_auroc": 96.52,
+        "pixel_ap": 53.29,
+        "aupro_30": 88.41
+      },
+      "NoHomo_Full_Optical": {
+        "image_auroc": 93.95,
+        "pixel_auroc": 96.79,
+        "pixel_ap": 53.54,
+        "aupro_30": 88.98
+      },
+      "Full_RI_SpecAD": {
+        "image_auroc": 94.65,
+        "pixel_auroc": 96.72,
+        "pixel_ap": 53.79,
+        "aupro_30": 89.07
+      }
+    },
+    "MVTec_All_15": {
+      "Base_Spatial": {
+        "image_auroc": 94.99,
+        "pixel_auroc": 96.86,
+        "pixel_ap": 51.44,
+        "aupro_30": 90.14
+      },
+      "+Homomorphic_Only": {
+        "image_auroc": 94.66,
+        "pixel_auroc": 96.86,
+        "pixel_ap": 51.9,
+        "aupro_30": 89.93
+      },
+      "+Homo_AnnularFFT": {
+        "image_auroc": 94.88,
+        "pixel_auroc": 96.8,
+        "pixel_ap": 51.99,
+        "aupro_30": 89.88
+      },
+      "+Homo_PhaseOnly": {
+        "image_auroc": 95.01,
+        "pixel_auroc": 96.79,
+        "pixel_ap": 51.42,
+        "aupro_30": 89.86
+      },
+      "+Homo_StructureTensor": {
+        "image_auroc": 94.41,
+        "pixel_auroc": 96.67,
+        "pixel_ap": 51.84,
+        "aupro_30": 89.49
+      },
+      "NoHomo_Full_Optical": {
+        "image_auroc": 94.93,
+        "pixel_auroc": 96.95,
+        "pixel_ap": 52.01,
+        "aupro_30": 90.03
+      },
+      "Full_RI_SpecAD": {
+        "image_auroc": 95.56,
+        "pixel_auroc": 96.93,
+        "pixel_ap": 52.45,
+        "aupro_30": 90.26
+      }
+    }
+  },
+  "alpha_sensitivity_mvtec": {
+    "MVTec_Textures_5": {
+      "0.00": {
+        "image_auroc": 96.14,
+        "pixel_auroc": 96.84,
+        "pixel_ap": 46.26,
+        "aupro_30": 91.12
+      },
+      "0.05": {
+        "image_auroc": 96.25,
+        "pixel_auroc": 97.02,
+        "pixel_ap": 47.0,
+        "aupro_30": 91.82
+      },
+      "0.10": {
+        "image_auroc": 96.27,
+        "pixel_auroc": 97.24,
+        "pixel_ap": 47.85,
+        "aupro_30": 92.19
+      },
+      "0.15": {
+        "image_auroc": 96.31,
+        "pixel_auroc": 97.2,
+        "pixel_ap": 48.49,
+        "aupro_30": 92.15
+      },
+      "0.25": {
+        "image_auroc": 97.38,
+        "pixel_auroc": 97.35,
+        "pixel_ap": 49.77,
+        "aupro_30": 92.63
+      },
+      "0.35": {
+        "image_auroc": 97.6,
+        "pixel_auroc": 97.35,
+        "pixel_ap": 50.3,
+        "aupro_30": 92.48
+      },
+      "0.50": {
+        "image_auroc": 97.91,
+        "pixel_auroc": 97.44,
+        "pixel_ap": 51.37,
+        "aupro_30": 92.98
+      },
+      "0.75": {
+        "image_auroc": 97.89,
+        "pixel_auroc": 97.45,
+        "pixel_ap": 52.38,
+        "aupro_30": 93.1
+      },
+      "1.00": {
+        "image_auroc": 97.56,
+        "pixel_auroc": 97.47,
+        "pixel_ap": 53.01,
+        "aupro_30": 93.14
+      }
+    },
+    "MVTec_All_15": {
+      "0.00": {
+        "image_auroc": 94.99,
+        "pixel_auroc": 96.86,
+        "pixel_ap": 51.44,
+        "aupro_30": 90.14
+      },
+      "0.05": {
+        "image_auroc": 95.25,
+        "pixel_auroc": 96.89,
+        "pixel_ap": 51.72,
+        "aupro_30": 90.13
+      },
+      "0.10": {
+        "image_auroc": 94.91,
+        "pixel_auroc": 96.98,
+        "pixel_ap": 51.9,
+        "aupro_30": 90.35
+      },
+      "0.15": {
+        "image_auroc": 95.17,
+        "pixel_auroc": 96.94,
+        "pixel_ap": 52.0,
+        "aupro_30": 90.15
+      },
+      "0.25": {
+        "image_auroc": 95.56,
+        "pixel_auroc": 96.93,
+        "pixel_ap": 52.45,
+        "aupro_30": 90.26
+      },
+      "0.35": {
+        "image_auroc": 95.35,
+        "pixel_auroc": 96.91,
+        "pixel_ap": 52.51,
+        "aupro_30": 89.88
+      },
+      "0.50": {
+        "image_auroc": 95.15,
+        "pixel_auroc": 96.93,
+        "pixel_ap": 52.87,
+        "aupro_30": 90.06
+      },
+      "0.75": {
+        "image_auroc": 95.26,
+        "pixel_auroc": 96.94,
+        "pixel_ap": 53.03,
+        "aupro_30": 89.99
+      },
+      "1.00": {
+        "image_auroc": 94.57,
+        "pixel_auroc": 96.79,
+        "pixel_ap": 53.09,
+        "aupro_30": 89.42
+      }
+    }
+  },
+  "per_category": {
+    "mvtec/carpet": {
+      "dataset": "mvtec",
+      "category": "carpet",
+      "fewshot": {
+        "1-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              95.22,
+              98.96,
+              60.97,
+              94.92
+            ],
+            [
+              92.22,
+              98.82,
+              61.17,
+              94.24
+            ],
+            [
+              95.35,
+              98.68,
+              58.49,
+              93.99
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              95.71,
+              99.03,
+              63.95,
+              95.13
+            ],
+            [
+              92.7,
+              98.89,
+              63.76,
+              94.51
+            ],
+            [
+              95.55,
+              98.78,
+              61.49,
+              94.26
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              97.51,
+              98.97,
+              61.26,
+              95.47
+            ],
+            [
+              94.06,
+              99.04,
+              61.57,
+              95.37
+            ],
+            [
+              97.11,
+              98.98,
+              60.61,
+              95.36
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              97.43,
+              99.02,
+              63.93,
+              95.63
+            ],
+            [
+              94.3,
+              99.1,
+              64.37,
+              95.63
+            ],
+            [
+              97.23,
+              99.04,
+              63.3,
+              95.53
+            ]
+          ]
+        },
+        "2-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              95.83,
+              98.95,
+              60.48,
+              95.08
+            ],
+            [
+              96.67,
+              98.91,
+              60.01,
+              94.95
+            ],
+            [
+              95.63,
+              98.88,
+              60.12,
+              94.62
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              96.27,
+              99.01,
+              63.16,
+              95.27
+            ],
+            [
+              96.99,
+              99.01,
+              63.54,
+              95.27
+            ],
+            [
+              95.91,
+              98.95,
+              63.06,
+              94.88
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              97.95,
+              99.0,
+              61.07,
+              95.62
+            ],
+            [
+              96.95,
+              99.01,
+              61.05,
+              95.36
+            ],
+            [
+              96.07,
+              99.05,
+              61.12,
+              95.52
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              97.59,
+              99.06,
+              63.79,
+              95.78
+            ],
+            [
+              97.03,
+              99.1,
+              64.25,
+              95.7
+            ],
+            [
+              96.31,
+              99.11,
+              63.91,
+              95.74
+            ]
+          ]
+        },
+        "4-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              97.55,
+              98.96,
+              60.56,
+              95.22
+            ],
+            [
+              96.35,
+              98.92,
+              59.5,
+              94.78
+            ],
+            [
+              96.75,
+              98.96,
+              60.02,
+              95.09
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              97.67,
+              99.03,
+              63.14,
+              95.44
+            ],
+            [
+              96.59,
+              99.0,
+              62.25,
+              95.13
+            ],
+            [
+              96.95,
+              99.04,
+              63.4,
+              95.37
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              97.91,
+              99.05,
+              61.41,
+              95.62
+            ],
+            [
+              96.63,
+              99.07,
+              60.51,
+              95.64
+            ],
+            [
+              97.43,
+              99.06,
+              60.46,
+              95.63
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              97.83,
+              99.1,
+              63.91,
+              95.84
+            ],
+            [
+              96.99,
+              99.12,
+              62.58,
+              95.88
+            ],
+            [
+              97.23,
+              99.13,
+              63.57,
+              95.85
+            ]
+          ]
+        }
+      },
+      "modular_ablation": {
+        "Base_Spatial": {
+          "image_auroc": 98.07,
+          "pixel_auroc": 99.0,
+          "pixel_ap": 59.44,
+          "aupro_30": 95.52
+        },
+        "Full_RI_SpecAD": {
+          "image_auroc": 97.95,
+          "pixel_auroc": 99.07,
+          "pixel_ap": 62.58,
+          "aupro_30": 95.75
+        },
+        "+Homomorphic_Only": {
+          "image_auroc": 97.91,
+          "pixel_auroc": 99.02,
+          "pixel_ap": 59.66,
+          "aupro_30": 95.7
+        },
+        "+Homo_AnnularFFT": {
+          "image_auroc": 98.11,
+          "pixel_auroc": 99.05,
+          "pixel_ap": 61.79,
+          "aupro_30": 95.79
+        },
+        "+Homo_PhaseOnly": {
+          "image_auroc": 97.91,
+          "pixel_auroc": 99.0,
+          "pixel_ap": 59.41,
+          "aupro_30": 95.65
+        },
+        "+Homo_StructureTensor": {
+          "image_auroc": 97.51,
+          "pixel_auroc": 99.06,
+          "pixel_ap": 62.24,
+          "aupro_30": 95.81
+        },
+        "NoHomo_Full_Optical": {
+          "image_auroc": 97.95,
+          "pixel_auroc": 99.02,
+          "pixel_ap": 63.6,
+          "aupro_30": 95.33
+        }
+      },
+      "alpha_sensitivity": {
+        "0.00": {
+          "image_auroc": 98.07,
+          "pixel_auroc": 99.0,
+          "pixel_ap": 59.44,
+          "aupro_30": 95.52
+        },
+        "0.05": {
+          "image_auroc": 97.91,
+          "pixel_auroc": 99.03,
+          "pixel_ap": 60.03,
+          "aupro_30": 95.7
+        },
+        "0.10": {
+          "image_auroc": 98.23,
+          "pixel_auroc": 99.03,
+          "pixel_ap": 60.78,
+          "aupro_30": 95.62
+        },
+        "0.15": {
+          "image_auroc": 97.79,
+          "pixel_auroc": 99.04,
+          "pixel_ap": 61.5,
+          "aupro_30": 95.29
+        },
+        "0.25": {
+          "image_auroc": 97.95,
+          "pixel_auroc": 99.07,
+          "pixel_ap": 62.58,
+          "aupro_30": 95.75
+        },
+        "0.35": {
+          "image_auroc": 97.87,
+          "pixel_auroc": 99.05,
+          "pixel_ap": 63.23,
+          "aupro_30": 95.44
+        },
+        "0.50": {
+          "image_auroc": 97.67,
+          "pixel_auroc": 99.1,
+          "pixel_ap": 63.83,
+          "aupro_30": 95.86
+        },
+        "0.75": {
+          "image_auroc": 97.67,
+          "pixel_auroc": 99.12,
+          "pixel_ap": 64.98,
+          "aupro_30": 95.98
+        },
+        "1.00": {
+          "image_auroc": 97.71,
+          "pixel_auroc": 99.14,
+          "pixel_ap": 66.27,
+          "aupro_30": 95.9
+        }
+      },
+      "elapsed_sec": 70.92
+    },
+    "mvtec/grid": {
+      "dataset": "mvtec",
+      "category": "grid",
+      "fewshot": {
+        "1-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              53.72,
+              62.57,
+              0.99,
+              24.73
+            ],
+            [
+              53.8,
+              64.67,
+              1.1,
+              27.43
+            ],
+            [
+              52.13,
+              64.73,
+              1.39,
+              34.81
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              54.64,
+              67.07,
+              1.17,
+              28.32
+            ],
+            [
+              54.64,
+              69.58,
+              1.38,
+              32.49
+            ],
+            [
+              51.96,
+              68.58,
+              1.68,
+              39.43
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              53.13,
+              63.89,
+              1.02,
+              25.78
+            ],
+            [
+              56.56,
+              63.38,
+              0.97,
+              19.77
+            ],
+            [
+              56.64,
+              69.14,
+              1.74,
+              33.83
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              54.22,
+              68.63,
+              1.23,
+              30.63
+            ],
+            [
+              57.39,
+              68.79,
+              1.25,
+              27.41
+            ],
+            [
+              58.81,
+              73.25,
+              2.47,
+              38.46
+            ]
+          ]
+        },
+        "2-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              55.89,
+              66.19,
+              1.12,
+              26.9
+            ],
+            [
+              43.44,
+              64.01,
+              2.0,
+              32.25
+            ],
+            [
+              59.73,
+              67.54,
+              1.53,
+              33.09
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              56.98,
+              71.26,
+              1.41,
+              31.66
+            ],
+            [
+              44.36,
+              68.03,
+              2.67,
+              35.76
+            ],
+            [
+              60.23,
+              71.53,
+              2.49,
+              39.58
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              57.39,
+              66.01,
+              1.16,
+              28.22
+            ],
+            [
+              42.19,
+              65.31,
+              2.6,
+              30.67
+            ],
+            [
+              66.75,
+              74.64,
+              3.72,
+              35.35
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              58.15,
+              71.23,
+              1.46,
+              33.71
+            ],
+            [
+              45.7,
+              69.03,
+              3.37,
+              34.41
+            ],
+            [
+              67.25,
+              78.63,
+              4.98,
+              42.17
+            ]
+          ]
+        },
+        "4-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              62.74,
+              71.11,
+              2.05,
+              35.34
+            ],
+            [
+              56.56,
+              68.1,
+              2.87,
+              39.83
+            ],
+            [
+              62.66,
+              74.43,
+              3.7,
+              45.37
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              65.08,
+              76.29,
+              3.28,
+              43.81
+            ],
+            [
+              59.31,
+              73.69,
+              3.69,
+              46.51
+            ],
+            [
+              64.66,
+              79.18,
+              6.18,
+              53.91
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              64.49,
+              73.05,
+              3.5,
+              31.98
+            ],
+            [
+              66.67,
+              77.42,
+              3.31,
+              40.43
+            ],
+            [
+              67.59,
+              82.06,
+              6.2,
+              53.69
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              70.43,
+              78.12,
+              6.28,
+              41.6
+            ],
+            [
+              70.93,
+              81.9,
+              4.64,
+              49.09
+            ],
+            [
+              72.51,
+              86.88,
+              9.2,
+              63.67
+            ]
+          ]
+        }
+      },
+      "modular_ablation": {
+        "Base_Spatial": {
+          "image_auroc": 84.21,
+          "pixel_auroc": 96.17,
+          "pixel_ap": 28.2,
+          "aupro_30": 87.37
+        },
+        "Full_RI_SpecAD": {
+          "image_auroc": 90.64,
+          "pixel_auroc": 98.11,
+          "pixel_ap": 35.04,
+          "aupro_30": 93.33
+        },
+        "+Homomorphic_Only": {
+          "image_auroc": 80.79,
+          "pixel_auroc": 97.17,
+          "pixel_ap": 28.34,
+          "aupro_30": 89.98
+        },
+        "+Homo_AnnularFFT": {
+          "image_auroc": 84.29,
+          "pixel_auroc": 96.39,
+          "pixel_ap": 28.03,
+          "aupro_30": 88.38
+        },
+        "+Homo_PhaseOnly": {
+          "image_auroc": 82.87,
+          "pixel_auroc": 96.42,
+          "pixel_ap": 27.77,
+          "aupro_30": 88.9
+        },
+        "+Homo_StructureTensor": {
+          "image_auroc": 80.95,
+          "pixel_auroc": 96.31,
+          "pixel_ap": 28.77,
+          "aupro_30": 88.82
+        },
+        "NoHomo_Full_Optical": {
+          "image_auroc": 87.89,
+          "pixel_auroc": 97.98,
+          "pixel_ap": 33.63,
+          "aupro_30": 91.28
+        }
+      },
+      "alpha_sensitivity": {
+        "0.00": {
+          "image_auroc": 84.21,
+          "pixel_auroc": 96.17,
+          "pixel_ap": 28.2,
+          "aupro_30": 87.37
+        },
+        "0.05": {
+          "image_auroc": 85.21,
+          "pixel_auroc": 96.8,
+          "pixel_ap": 30.02,
+          "aupro_30": 90.23
+        },
+        "0.10": {
+          "image_auroc": 84.88,
+          "pixel_auroc": 97.71,
+          "pixel_ap": 31.14,
+          "aupro_30": 91.91
+        },
+        "0.15": {
+          "image_auroc": 85.55,
+          "pixel_auroc": 97.58,
+          "pixel_ap": 32.58,
+          "aupro_30": 91.91
+        },
+        "0.25": {
+          "image_auroc": 90.64,
+          "pixel_auroc": 98.11,
+          "pixel_ap": 35.04,
+          "aupro_30": 93.33
+        },
+        "0.35": {
+          "image_auroc": 91.81,
+          "pixel_auroc": 98.16,
+          "pixel_ap": 34.95,
+          "aupro_30": 92.8
+        },
+        "0.50": {
+          "image_auroc": 93.4,
+          "pixel_auroc": 98.56,
+          "pixel_ap": 37.56,
+          "aupro_30": 94.77
+        },
+        "0.75": {
+          "image_auroc": 93.57,
+          "pixel_auroc": 98.63,
+          "pixel_ap": 39.29,
+          "aupro_30": 94.85
+        },
+        "1.00": {
+          "image_auroc": 91.81,
+          "pixel_auroc": 98.66,
+          "pixel_ap": 39.5,
+          "aupro_30": 95.15
+        }
+      },
+      "elapsed_sec": 59.83
+    },
+    "mvtec/leather": {
+      "dataset": "mvtec",
+      "category": "leather",
+      "fewshot": {
+        "1-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              99.49,
+              99.4,
+              51.39,
+              97.76
+            ],
+            [
+              99.69,
+              99.4,
+              50.59,
+              97.93
+            ],
+            [
+              99.73,
+              99.39,
+              50.5,
+              97.92
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              99.73,
+              99.42,
+              52.66,
+              97.97
+            ],
+            [
+              99.83,
+              99.43,
+              51.99,
+              98.08
+            ],
+            [
+              99.69,
+              99.41,
+              52.0,
+              98.04
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              99.56,
+              99.39,
+              51.17,
+              97.78
+            ],
+            [
+              99.86,
+              99.4,
+              50.35,
+              97.95
+            ],
+            [
+              99.76,
+              99.39,
+              50.44,
+              97.94
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              99.73,
+              99.42,
+              52.51,
+              97.99
+            ],
+            [
+              99.9,
+              99.43,
+              51.81,
+              98.1
+            ],
+            [
+              99.73,
+              99.41,
+              51.89,
+              98.06
+            ]
+          ]
+        },
+        "2-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              99.69,
+              99.4,
+              51.04,
+              97.84
+            ],
+            [
+              99.8,
+              99.41,
+              50.66,
+              97.97
+            ],
+            [
+              99.56,
+              99.39,
+              50.5,
+              97.94
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              99.83,
+              99.43,
+              52.3,
+              98.03
+            ],
+            [
+              99.9,
+              99.44,
+              52.28,
+              98.13
+            ],
+            [
+              99.66,
+              99.42,
+              51.78,
+              98.1
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              99.76,
+              99.4,
+              50.68,
+              97.86
+            ],
+            [
+              99.93,
+              99.41,
+              50.15,
+              98.0
+            ],
+            [
+              99.59,
+              99.4,
+              50.48,
+              97.97
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              99.83,
+              99.43,
+              52.02,
+              98.04
+            ],
+            [
+              99.93,
+              99.43,
+              51.78,
+              98.15
+            ],
+            [
+              99.73,
+              99.43,
+              51.9,
+              98.12
+            ]
+          ]
+        },
+        "4-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              99.63,
+              99.38,
+              50.65,
+              97.64
+            ],
+            [
+              99.93,
+              99.42,
+              50.89,
+              98.03
+            ],
+            [
+              99.66,
+              99.39,
+              50.2,
+              97.91
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              99.63,
+              99.41,
+              51.67,
+              97.82
+            ],
+            [
+              99.9,
+              99.44,
+              52.09,
+              98.17
+            ],
+            [
+              99.66,
+              99.41,
+              51.59,
+              98.03
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              99.59,
+              99.38,
+              50.35,
+              97.67
+            ],
+            [
+              99.9,
+              99.41,
+              50.64,
+              98.03
+            ],
+            [
+              99.66,
+              99.39,
+              50.1,
+              97.94
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              99.73,
+              99.41,
+              51.17,
+              97.84
+            ],
+            [
+              99.9,
+              99.44,
+              51.95,
+              98.19
+            ],
+            [
+              99.73,
+              99.41,
+              51.6,
+              98.07
+            ]
+          ]
+        }
+      },
+      "modular_ablation": {
+        "Base_Spatial": {
+          "image_auroc": 99.93,
+          "pixel_auroc": 99.4,
+          "pixel_ap": 49.98,
+          "aupro_30": 97.91
+        },
+        "Full_RI_SpecAD": {
+          "image_auroc": 99.97,
+          "pixel_auroc": 99.42,
+          "pixel_ap": 50.86,
+          "aupro_30": 98.04
+        },
+        "+Homomorphic_Only": {
+          "image_auroc": 99.97,
+          "pixel_auroc": 99.4,
+          "pixel_ap": 50.14,
+          "aupro_30": 97.91
+        },
+        "+Homo_AnnularFFT": {
+          "image_auroc": 99.97,
+          "pixel_auroc": 99.43,
+          "pixel_ap": 51.13,
+          "aupro_30": 98.11
+        },
+        "+Homo_PhaseOnly": {
+          "image_auroc": 99.93,
+          "pixel_auroc": 99.4,
+          "pixel_ap": 49.94,
+          "aupro_30": 97.91
+        },
+        "+Homo_StructureTensor": {
+          "image_auroc": 99.9,
+          "pixel_auroc": 99.4,
+          "pixel_ap": 50.15,
+          "aupro_30": 97.9
+        },
+        "NoHomo_Full_Optical": {
+          "image_auroc": 99.97,
+          "pixel_auroc": 99.41,
+          "pixel_ap": 50.13,
+          "aupro_30": 97.99
+        }
+      },
+      "alpha_sensitivity": {
+        "0.00": {
+          "image_auroc": 99.93,
+          "pixel_auroc": 99.4,
+          "pixel_ap": 49.98,
+          "aupro_30": 97.91
+        },
+        "0.05": {
+          "image_auroc": 99.93,
+          "pixel_auroc": 99.4,
+          "pixel_ap": 50.09,
+          "aupro_30": 97.95
+        },
+        "0.10": {
+          "image_auroc": 99.9,
+          "pixel_auroc": 99.41,
+          "pixel_ap": 50.47,
+          "aupro_30": 97.95
+        },
+        "0.15": {
+          "image_auroc": 99.97,
+          "pixel_auroc": 99.41,
+          "pixel_ap": 50.65,
+          "aupro_30": 97.98
+        },
+        "0.25": {
+          "image_auroc": 99.97,
+          "pixel_auroc": 99.42,
+          "pixel_ap": 50.86,
+          "aupro_30": 98.04
+        },
+        "0.35": {
+          "image_auroc": 99.97,
+          "pixel_auroc": 99.43,
+          "pixel_ap": 51.51,
+          "aupro_30": 98.11
+        },
+        "0.50": {
+          "image_auroc": 99.97,
+          "pixel_auroc": 99.43,
+          "pixel_ap": 51.79,
+          "aupro_30": 98.12
+        },
+        "0.75": {
+          "image_auroc": 99.97,
+          "pixel_auroc": 99.44,
+          "pixel_ap": 52.48,
+          "aupro_30": 98.16
+        },
+        "1.00": {
+          "image_auroc": 99.97,
+          "pixel_auroc": 99.44,
+          "pixel_ap": 52.94,
+          "aupro_30": 98.2
+        }
+      },
+      "elapsed_sec": 73.04
+    },
+    "mvtec/tile": {
+      "dataset": "mvtec",
+      "category": "tile",
+      "fewshot": {
+        "1-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              99.82,
+              95.09,
+              46.86,
+              86.38
+            ],
+            [
+              96.57,
+              94.24,
+              44.15,
+              83.87
+            ],
+            [
+              99.6,
+              94.75,
+              46.29,
+              84.99
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              99.93,
+              95.51,
+              51.73,
+              87.25
+            ],
+            [
+              96.65,
+              94.86,
+              49.61,
+              85.36
+            ],
+            [
+              99.86,
+              95.27,
+              52.05,
+              86.26
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              99.6,
+              95.23,
+              47.62,
+              86.5
+            ],
+            [
+              98.23,
+              94.64,
+              45.59,
+              85.06
+            ],
+            [
+              100.0,
+              95.22,
+              47.31,
+              86.35
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              99.78,
+              95.69,
+              52.74,
+              87.45
+            ],
+            [
+              98.41,
+              95.21,
+              51.26,
+              86.27
+            ],
+            [
+              100.0,
+              95.64,
+              52.8,
+              87.29
+            ]
+          ]
+        },
+        "2-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              99.82,
+              95.15,
+              47.03,
+              86.14
+            ],
+            [
+              97.37,
+              94.49,
+              44.34,
+              84.8
+            ],
+            [
+              99.6,
+              94.78,
+              46.27,
+              85.48
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              99.86,
+              95.62,
+              52.4,
+              87.11
+            ],
+            [
+              97.87,
+              95.1,
+              49.93,
+              85.97
+            ],
+            [
+              99.68,
+              95.35,
+              52.35,
+              86.73
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              99.93,
+              95.23,
+              47.21,
+              86.27
+            ],
+            [
+              99.35,
+              94.82,
+              45.15,
+              85.18
+            ],
+            [
+              99.64,
+              95.08,
+              46.73,
+              85.92
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              100.0,
+              95.67,
+              52.52,
+              87.18
+            ],
+            [
+              99.49,
+              95.37,
+              50.32,
+              86.28
+            ],
+            [
+              99.6,
+              95.57,
+              52.56,
+              86.97
+            ]
+          ]
+        },
+        "4-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              99.17,
+              94.78,
+              45.4,
+              85.13
+            ],
+            [
+              99.39,
+              94.68,
+              45.26,
+              85.29
+            ],
+            [
+              98.99,
+              94.51,
+              44.57,
+              85.08
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              99.28,
+              95.41,
+              51.18,
+              86.45
+            ],
+            [
+              99.46,
+              95.47,
+              52.04,
+              86.89
+            ],
+            [
+              99.31,
+              95.23,
+              51.2,
+              86.55
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              99.46,
+              94.88,
+              46.23,
+              85.64
+            ],
+            [
+              99.82,
+              94.64,
+              44.88,
+              85.18
+            ],
+            [
+              98.99,
+              94.7,
+              44.59,
+              85.23
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              99.78,
+              95.47,
+              52.57,
+              86.82
+            ],
+            [
+              99.78,
+              95.45,
+              51.59,
+              86.6
+            ],
+            [
+              99.31,
+              95.38,
+              51.08,
+              86.7
+            ]
+          ]
+        }
+      },
+      "modular_ablation": {
+        "Base_Spatial": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 95.07,
+          "pixel_ap": 45.82,
+          "aupro_30": 85.66
+        },
+        "Full_RI_SpecAD": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 95.61,
+          "pixel_ap": 51.61,
+          "aupro_30": 86.82
+        },
+        "+Homomorphic_Only": {
+          "image_auroc": 99.82,
+          "pixel_auroc": 95.45,
+          "pixel_ap": 55.16,
+          "aupro_30": 86.51
+        },
+        "+Homo_AnnularFFT": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 95.49,
+          "pixel_ap": 51.4,
+          "aupro_30": 86.6
+        },
+        "+Homo_PhaseOnly": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 95.06,
+          "pixel_ap": 45.96,
+          "aupro_30": 85.74
+        },
+        "+Homo_StructureTensor": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 95.65,
+          "pixel_ap": 55.13,
+          "aupro_30": 86.97
+        },
+        "NoHomo_Full_Optical": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 95.44,
+          "pixel_ap": 48.51,
+          "aupro_30": 86.53
+        }
+      },
+      "alpha_sensitivity": {
+        "0.00": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 95.07,
+          "pixel_ap": 45.82,
+          "aupro_30": 85.66
+        },
+        "0.05": {
+          "image_auroc": 99.93,
+          "pixel_auroc": 95.19,
+          "pixel_ap": 46.61,
+          "aupro_30": 85.93
+        },
+        "0.10": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 95.38,
+          "pixel_ap": 48.34,
+          "aupro_30": 86.19
+        },
+        "0.15": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 95.47,
+          "pixel_ap": 49.4,
+          "aupro_30": 86.35
+        },
+        "0.25": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 95.61,
+          "pixel_ap": 51.61,
+          "aupro_30": 86.82
+        },
+        "0.35": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 95.65,
+          "pixel_ap": 53.24,
+          "aupro_30": 86.96
+        },
+        "0.50": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 95.79,
+          "pixel_ap": 55.12,
+          "aupro_30": 87.0
+        },
+        "0.75": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 95.86,
+          "pixel_ap": 56.4,
+          "aupro_30": 87.21
+        },
+        "1.00": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 95.84,
+          "pixel_ap": 57.27,
+          "aupro_30": 87.38
+        }
+      },
+      "elapsed_sec": 76.71
+    },
+    "mvtec/wood": {
+      "dataset": "mvtec",
+      "category": "wood",
+      "fewshot": {
+        "1-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              99.39,
+              93.14,
+              46.84,
+              87.83
+            ],
+            [
+              98.68,
+              92.68,
+              45.31,
+              88.51
+            ],
+            [
+              98.6,
+              93.59,
+              47.04,
+              90.08
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              99.12,
+              92.75,
+              47.33,
+              87.61
+            ],
+            [
+              99.12,
+              92.72,
+              46.17,
+              88.63
+            ],
+            [
+              98.77,
+              93.68,
+              48.07,
+              90.27
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              99.21,
+              93.35,
+              45.9,
+              87.89
+            ],
+            [
+              98.68,
+              92.81,
+              44.36,
+              88.86
+            ],
+            [
+              99.04,
+              93.66,
+              47.26,
+              90.04
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              99.21,
+              92.98,
+              46.81,
+              87.74
+            ],
+            [
+              98.68,
+              92.88,
+              45.39,
+              88.91
+            ],
+            [
+              98.95,
+              93.79,
+              48.41,
+              90.24
+            ]
+          ]
+        },
+        "2-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              98.42,
+              93.62,
+              46.28,
+              89.15
+            ],
+            [
+              98.25,
+              93.15,
+              46.16,
+              89.55
+            ],
+            [
+              98.07,
+              93.61,
+              45.73,
+              89.03
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              97.98,
+              93.42,
+              47.11,
+              88.96
+            ],
+            [
+              98.25,
+              93.05,
+              47.09,
+              89.64
+            ],
+            [
+              98.25,
+              93.59,
+              46.9,
+              89.15
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              98.42,
+              93.78,
+              46.48,
+              89.3
+            ],
+            [
+              98.68,
+              93.21,
+              45.17,
+              89.69
+            ],
+            [
+              98.68,
+              93.74,
+              45.0,
+              89.62
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              98.77,
+              93.66,
+              47.49,
+              89.19
+            ],
+            [
+              98.86,
+              93.14,
+              46.4,
+              89.82
+            ],
+            [
+              98.68,
+              93.67,
+              46.13,
+              89.76
+            ]
+          ]
+        },
+        "4-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              98.95,
+              93.51,
+              46.69,
+              88.73
+            ],
+            [
+              98.25,
+              93.31,
+              45.34,
+              88.82
+            ],
+            [
+              98.16,
+              93.9,
+              45.89,
+              89.93
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              99.21,
+              93.38,
+              47.55,
+              88.53
+            ],
+            [
+              98.6,
+              93.28,
+              46.38,
+              89.16
+            ],
+            [
+              98.25,
+              93.82,
+              46.99,
+              89.97
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              99.04,
+              93.64,
+              46.74,
+              88.98
+            ],
+            [
+              98.6,
+              93.54,
+              45.17,
+              88.77
+            ],
+            [
+              98.51,
+              93.86,
+              44.78,
+              89.9
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              99.12,
+              93.51,
+              47.52,
+              88.89
+            ],
+            [
+              98.42,
+              93.47,
+              46.12,
+              89.02
+            ],
+            [
+              98.51,
+              93.68,
+              45.83,
+              90.0
+            ]
+          ]
+        }
+      },
+      "modular_ablation": {
+        "Base_Spatial": {
+          "image_auroc": 98.51,
+          "pixel_auroc": 94.54,
+          "pixel_ap": 47.85,
+          "aupro_30": 89.16
+        },
+        "Full_RI_SpecAD": {
+          "image_auroc": 98.33,
+          "pixel_auroc": 94.54,
+          "pixel_ap": 48.78,
+          "aupro_30": 89.23
+        },
+        "+Homomorphic_Only": {
+          "image_auroc": 98.51,
+          "pixel_auroc": 94.78,
+          "pixel_ap": 48.55,
+          "aupro_30": 89.59
+        },
+        "+Homo_AnnularFFT": {
+          "image_auroc": 98.51,
+          "pixel_auroc": 94.46,
+          "pixel_ap": 48.39,
+          "aupro_30": 89.34
+        },
+        "+Homo_PhaseOnly": {
+          "image_auroc": 98.16,
+          "pixel_auroc": 94.58,
+          "pixel_ap": 48.16,
+          "aupro_30": 89.02
+        },
+        "+Homo_StructureTensor": {
+          "image_auroc": 98.07,
+          "pixel_auroc": 94.32,
+          "pixel_ap": 48.47,
+          "aupro_30": 88.75
+        },
+        "NoHomo_Full_Optical": {
+          "image_auroc": 98.6,
+          "pixel_auroc": 94.59,
+          "pixel_ap": 48.83,
+          "aupro_30": 89.57
+        }
+      },
+      "alpha_sensitivity": {
+        "0.00": {
+          "image_auroc": 98.51,
+          "pixel_auroc": 94.54,
+          "pixel_ap": 47.85,
+          "aupro_30": 89.16
+        },
+        "0.05": {
+          "image_auroc": 98.25,
+          "pixel_auroc": 94.7,
+          "pixel_ap": 48.23,
+          "aupro_30": 89.29
+        },
+        "0.10": {
+          "image_auroc": 98.33,
+          "pixel_auroc": 94.68,
+          "pixel_ap": 48.51,
+          "aupro_30": 89.3
+        },
+        "0.15": {
+          "image_auroc": 98.25,
+          "pixel_auroc": 94.52,
+          "pixel_ap": 48.3,
+          "aupro_30": 89.21
+        },
+        "0.25": {
+          "image_auroc": 98.33,
+          "pixel_auroc": 94.54,
+          "pixel_ap": 48.78,
+          "aupro_30": 89.23
+        },
+        "0.35": {
+          "image_auroc": 98.33,
+          "pixel_auroc": 94.47,
+          "pixel_ap": 48.59,
+          "aupro_30": 89.11
+        },
+        "0.50": {
+          "image_auroc": 98.51,
+          "pixel_auroc": 94.33,
+          "pixel_ap": 48.54,
+          "aupro_30": 89.17
+        },
+        "0.75": {
+          "image_auroc": 98.25,
+          "pixel_auroc": 94.22,
+          "pixel_ap": 48.77,
+          "aupro_30": 89.28
+        },
+        "1.00": {
+          "image_auroc": 98.33,
+          "pixel_auroc": 94.26,
+          "pixel_ap": 49.06,
+          "aupro_30": 89.06
+        }
+      },
+      "elapsed_sec": 70.41
+    },
+    "mvtec/bottle": {
+      "dataset": "mvtec",
+      "category": "bottle",
+      "fewshot": {
+        "1-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              99.37,
+              98.22,
+              73.3,
+              93.47
+            ],
+            [
+              99.21,
+              98.14,
+              71.34,
+              93.19
+            ],
+            [
+              98.97,
+              98.21,
+              72.8,
+              93.35
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              99.21,
+              98.2,
+              71.92,
+              93.3
+            ],
+            [
+              99.05,
+              98.13,
+              70.1,
+              93.02
+            ],
+            [
+              98.81,
+              98.23,
+              71.91,
+              93.26
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              99.29,
+              98.23,
+              72.49,
+              93.62
+            ],
+            [
+              99.13,
+              98.18,
+              70.68,
+              93.22
+            ],
+            [
+              99.13,
+              98.24,
+              72.01,
+              92.72
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              99.21,
+              98.21,
+              71.13,
+              93.44
+            ],
+            [
+              98.89,
+              98.17,
+              69.55,
+              93.05
+            ],
+            [
+              98.97,
+              98.26,
+              71.29,
+              92.55
+            ]
+          ]
+        },
+        "2-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              99.52,
+              98.23,
+              72.89,
+              93.3
+            ],
+            [
+              99.29,
+              98.25,
+              72.7,
+              93.32
+            ],
+            [
+              99.6,
+              98.18,
+              71.9,
+              93.16
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              99.44,
+              98.22,
+              71.86,
+              93.02
+            ],
+            [
+              99.05,
+              98.26,
+              71.79,
+              93.22
+            ],
+            [
+              99.6,
+              98.18,
+              71.11,
+              93.06
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              99.6,
+              98.28,
+              72.47,
+              93.49
+            ],
+            [
+              99.21,
+              98.23,
+              71.25,
+              93.36
+            ],
+            [
+              99.52,
+              98.23,
+              71.57,
+              93.47
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              99.52,
+              98.27,
+              71.75,
+              93.23
+            ],
+            [
+              99.21,
+              98.25,
+              70.43,
+              93.25
+            ],
+            [
+              99.44,
+              98.23,
+              71.05,
+              93.3
+            ]
+          ]
+        },
+        "4-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              99.05,
+              98.23,
+              71.84,
+              93.49
+            ],
+            [
+              99.52,
+              98.19,
+              71.61,
+              93.13
+            ],
+            [
+              100.0,
+              98.18,
+              71.51,
+              93.59
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              98.97,
+              98.24,
+              70.97,
+              93.34
+            ],
+            [
+              99.44,
+              98.2,
+              71.0,
+              92.94
+            ],
+            [
+              100.0,
+              98.2,
+              70.97,
+              93.46
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              99.13,
+              98.22,
+              70.59,
+              93.26
+            ],
+            [
+              99.68,
+              98.22,
+              70.93,
+              93.41
+            ],
+            [
+              100.0,
+              98.18,
+              70.1,
+              93.42
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              98.65,
+              98.22,
+              69.83,
+              92.99
+            ],
+            [
+              99.6,
+              98.23,
+              70.49,
+              93.24
+            ],
+            [
+              100.0,
+              98.19,
+              69.84,
+              93.29
+            ]
+          ]
+        }
+      },
+      "modular_ablation": {
+        "Base_Spatial": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.26,
+          "pixel_ap": 70.3,
+          "aupro_30": 93.51
+        },
+        "Full_RI_SpecAD": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.26,
+          "pixel_ap": 69.96,
+          "aupro_30": 93.17
+        },
+        "+Homomorphic_Only": {
+          "image_auroc": 99.84,
+          "pixel_auroc": 98.19,
+          "pixel_ap": 69.5,
+          "aupro_30": 93.06
+        },
+        "+Homo_AnnularFFT": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.28,
+          "pixel_ap": 70.35,
+          "aupro_30": 93.46
+        },
+        "+Homo_PhaseOnly": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.26,
+          "pixel_ap": 70.3,
+          "aupro_30": 93.44
+        },
+        "+Homo_StructureTensor": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.21,
+          "pixel_ap": 69.39,
+          "aupro_30": 92.99
+        },
+        "NoHomo_Full_Optical": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.14,
+          "pixel_ap": 69.0,
+          "aupro_30": 92.81
+        }
+      },
+      "alpha_sensitivity": {
+        "0.00": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.26,
+          "pixel_ap": 70.3,
+          "aupro_30": 93.51
+        },
+        "0.05": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.24,
+          "pixel_ap": 70.01,
+          "aupro_30": 93.36
+        },
+        "0.10": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.25,
+          "pixel_ap": 70.02,
+          "aupro_30": 93.35
+        },
+        "0.15": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.26,
+          "pixel_ap": 70.06,
+          "aupro_30": 93.32
+        },
+        "0.25": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.26,
+          "pixel_ap": 69.96,
+          "aupro_30": 93.17
+        },
+        "0.35": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.26,
+          "pixel_ap": 70.03,
+          "aupro_30": 93.28
+        },
+        "0.50": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.26,
+          "pixel_ap": 69.93,
+          "aupro_30": 93.09
+        },
+        "0.75": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.27,
+          "pixel_ap": 69.85,
+          "aupro_30": 92.95
+        },
+        "1.00": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.25,
+          "pixel_ap": 69.75,
+          "aupro_30": 92.8
+        }
+      },
+      "elapsed_sec": 63.85
+    },
+    "mvtec/cable": {
+      "dataset": "mvtec",
+      "category": "cable",
+      "fewshot": {
+        "1-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              88.08,
+              95.24,
+              56.47,
+              83.34
+            ],
+            [
+              91.72,
+              94.46,
+              57.44,
+              84.84
+            ],
+            [
+              89.34,
+              94.83,
+              57.79,
+              84.91
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              86.49,
+              94.81,
+              55.79,
+              83.29
+            ],
+            [
+              88.32,
+              93.85,
+              56.91,
+              84.22
+            ],
+            [
+              83.23,
+              94.34,
+              56.6,
+              84.28
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              92.67,
+              94.34,
+              55.54,
+              86.13
+            ],
+            [
+              90.99,
+              93.17,
+              56.63,
+              86.49
+            ],
+            [
+              90.84,
+              93.23,
+              56.51,
+              86.57
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              91.72,
+              94.13,
+              56.51,
+              86.5
+            ],
+            [
+              89.99,
+              92.68,
+              56.48,
+              85.76
+            ],
+            [
+              88.96,
+              92.83,
+              56.9,
+              86.45
+            ]
+          ]
+        },
+        "2-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              91.62,
+              95.09,
+              58.52,
+              86.16
+            ],
+            [
+              91.36,
+              95.02,
+              58.38,
+              87.53
+            ],
+            [
+              92.65,
+              95.82,
+              60.33,
+              86.68
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              89.92,
+              94.63,
+              58.39,
+              86.17
+            ],
+            [
+              88.79,
+              94.48,
+              58.1,
+              86.8
+            ],
+            [
+              91.19,
+              95.42,
+              59.64,
+              86.57
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              94.88,
+              94.12,
+              57.64,
+              88.06
+            ],
+            [
+              92.56,
+              93.48,
+              57.28,
+              87.9
+            ],
+            [
+              92.56,
+              94.8,
+              59.27,
+              87.54
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              94.38,
+              93.8,
+              58.74,
+              88.02
+            ],
+            [
+              92.07,
+              92.92,
+              57.1,
+              87.33
+            ],
+            [
+              91.74,
+              94.45,
+              59.18,
+              87.66
+            ]
+          ]
+        },
+        "4-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              93.61,
+              96.05,
+              59.95,
+              88.61
+            ],
+            [
+              96.35,
+              96.66,
+              63.35,
+              90.97
+            ],
+            [
+              94.81,
+              96.26,
+              60.9,
+              89.43
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              91.12,
+              95.74,
+              60.23,
+              88.37
+            ],
+            [
+              96.25,
+              96.44,
+              63.48,
+              91.16
+            ],
+            [
+              94.1,
+              96.01,
+              61.58,
+              89.62
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              94.53,
+              94.14,
+              58.63,
+              88.58
+            ],
+            [
+              97.51,
+              94.91,
+              60.46,
+              89.47
+            ],
+            [
+              95.67,
+              94.48,
+              58.96,
+              89.03
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              93.52,
+              93.75,
+              59.17,
+              88.17
+            ],
+            [
+              96.83,
+              94.58,
+              60.84,
+              89.57
+            ],
+            [
+              95.69,
+              94.09,
+              59.65,
+              89.01
+            ]
+          ]
+        }
+      },
+      "modular_ablation": {
+        "Base_Spatial": {
+          "image_auroc": 97.94,
+          "pixel_auroc": 97.67,
+          "pixel_ap": 65.64,
+          "aupro_30": 92.29
+        },
+        "Full_RI_SpecAD": {
+          "image_auroc": 98.18,
+          "pixel_auroc": 97.62,
+          "pixel_ap": 65.87,
+          "aupro_30": 93.32
+        },
+        "+Homomorphic_Only": {
+          "image_auroc": 95.13,
+          "pixel_auroc": 97.5,
+          "pixel_ap": 65.71,
+          "aupro_30": 92.37
+        },
+        "+Homo_AnnularFFT": {
+          "image_auroc": 97.99,
+          "pixel_auroc": 97.5,
+          "pixel_ap": 66.47,
+          "aupro_30": 92.58
+        },
+        "+Homo_PhaseOnly": {
+          "image_auroc": 98.26,
+          "pixel_auroc": 97.69,
+          "pixel_ap": 66.14,
+          "aupro_30": 92.62
+        },
+        "+Homo_StructureTensor": {
+          "image_auroc": 97.86,
+          "pixel_auroc": 97.29,
+          "pixel_ap": 65.34,
+          "aupro_30": 92.27
+        },
+        "NoHomo_Full_Optical": {
+          "image_auroc": 98.05,
+          "pixel_auroc": 97.56,
+          "pixel_ap": 68.66,
+          "aupro_30": 92.44
+        }
+      },
+      "alpha_sensitivity": {
+        "0.00": {
+          "image_auroc": 97.94,
+          "pixel_auroc": 97.67,
+          "pixel_ap": 65.64,
+          "aupro_30": 92.29
+        },
+        "0.05": {
+          "image_auroc": 98.29,
+          "pixel_auroc": 97.62,
+          "pixel_ap": 66.19,
+          "aupro_30": 92.78
+        },
+        "0.10": {
+          "image_auroc": 98.2,
+          "pixel_auroc": 97.68,
+          "pixel_ap": 66.73,
+          "aupro_30": 93.04
+        },
+        "0.15": {
+          "image_auroc": 98.41,
+          "pixel_auroc": 97.54,
+          "pixel_ap": 65.81,
+          "aupro_30": 92.68
+        },
+        "0.25": {
+          "image_auroc": 98.18,
+          "pixel_auroc": 97.62,
+          "pixel_ap": 65.87,
+          "aupro_30": 93.32
+        },
+        "0.35": {
+          "image_auroc": 97.26,
+          "pixel_auroc": 97.51,
+          "pixel_ap": 65.94,
+          "aupro_30": 92.59
+        },
+        "0.50": {
+          "image_auroc": 97.26,
+          "pixel_auroc": 97.27,
+          "pixel_ap": 65.74,
+          "aupro_30": 92.22
+        },
+        "0.75": {
+          "image_auroc": 96.74,
+          "pixel_auroc": 97.1,
+          "pixel_ap": 65.23,
+          "aupro_30": 92.21
+        },
+        "1.00": {
+          "image_auroc": 96.63,
+          "pixel_auroc": 97.07,
+          "pixel_ap": 64.28,
+          "aupro_30": 91.67
+        }
+      },
+      "elapsed_sec": 80.73
+    },
+    "mvtec/capsule": {
+      "dataset": "mvtec",
+      "category": "capsule",
+      "fewshot": {
+        "1-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              63.82,
+              95.83,
+              16.09,
+              78.16
+            ],
+            [
+              69.25,
+              95.83,
+              18.09,
+              78.9
+            ],
+            [
+              67.01,
+              95.99,
+              18.02,
+              79.26
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              64.14,
+              95.81,
+              15.55,
+              78.24
+            ],
+            [
+              69.17,
+              95.87,
+              17.61,
+              79.11
+            ],
+            [
+              66.69,
+              96.02,
+              17.51,
+              79.47
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              66.97,
+              95.95,
+              18.44,
+              78.53
+            ],
+            [
+              71.12,
+              95.96,
+              19.7,
+              79.3
+            ],
+            [
+              69.88,
+              96.07,
+              18.74,
+              79.59
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              66.81,
+              95.92,
+              18.09,
+              78.6
+            ],
+            [
+              70.52,
+              95.98,
+              19.49,
+              79.46
+            ],
+            [
+              69.05,
+              96.1,
+              18.49,
+              79.79
+            ]
+          ]
+        },
+        "2-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              65.62,
+              96.34,
+              17.18,
+              80.55
+            ],
+            [
+              67.73,
+              96.19,
+              17.99,
+              80.5
+            ],
+            [
+              76.03,
+              96.75,
+              29.67,
+              81.39
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              65.34,
+              96.35,
+              16.59,
+              80.69
+            ],
+            [
+              66.89,
+              96.24,
+              17.62,
+              80.83
+            ],
+            [
+              76.31,
+              96.87,
+              29.37,
+              82.15
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              67.77,
+              96.37,
+              19.4,
+              80.4
+            ],
+            [
+              70.36,
+              96.28,
+              19.23,
+              80.6
+            ],
+            [
+              79.46,
+              96.79,
+              30.78,
+              81.37
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              67.09,
+              96.4,
+              18.98,
+              80.66
+            ],
+            [
+              69.57,
+              96.35,
+              19.01,
+              81.07
+            ],
+            [
+              78.26,
+              96.9,
+              30.91,
+              82.16
+            ]
+          ]
+        },
+        "4-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              67.41,
+              96.23,
+              18.45,
+              80.08
+            ],
+            [
+              66.61,
+              95.91,
+              16.44,
+              79.11
+            ],
+            [
+              78.9,
+              97.26,
+              31.77,
+              83.25
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              67.49,
+              96.28,
+              18.24,
+              80.36
+            ],
+            [
+              65.98,
+              95.96,
+              15.93,
+              79.34
+            ],
+            [
+              78.54,
+              97.33,
+              31.22,
+              83.86
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              69.8,
+              96.14,
+              19.62,
+              79.53
+            ],
+            [
+              69.37,
+              95.88,
+              17.79,
+              78.35
+            ],
+            [
+              79.22,
+              97.16,
+              32.94,
+              83.0
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              69.96,
+              96.27,
+              19.73,
+              79.88
+            ],
+            [
+              69.09,
+              95.97,
+              17.57,
+              79.02
+            ],
+            [
+              79.46,
+              97.25,
+              32.73,
+              83.46
+            ]
+          ]
+        }
+      },
+      "modular_ablation": {
+        "Base_Spatial": {
+          "image_auroc": 94.93,
+          "pixel_auroc": 98.19,
+          "pixel_ap": 38.66,
+          "aupro_30": 89.46
+        },
+        "Full_RI_SpecAD": {
+          "image_auroc": 95.45,
+          "pixel_auroc": 98.08,
+          "pixel_ap": 38.12,
+          "aupro_30": 87.53
+        },
+        "+Homomorphic_Only": {
+          "image_auroc": 95.41,
+          "pixel_auroc": 98.01,
+          "pixel_ap": 38.49,
+          "aupro_30": 87.3
+        },
+        "+Homo_AnnularFFT": {
+          "image_auroc": 95.53,
+          "pixel_auroc": 98.14,
+          "pixel_ap": 37.61,
+          "aupro_30": 87.94
+        },
+        "+Homo_PhaseOnly": {
+          "image_auroc": 95.25,
+          "pixel_auroc": 98.17,
+          "pixel_ap": 38.73,
+          "aupro_30": 88.39
+        },
+        "+Homo_StructureTensor": {
+          "image_auroc": 95.17,
+          "pixel_auroc": 98.16,
+          "pixel_ap": 37.95,
+          "aupro_30": 88.94
+        },
+        "NoHomo_Full_Optical": {
+          "image_auroc": 94.81,
+          "pixel_auroc": 98.18,
+          "pixel_ap": 38.45,
+          "aupro_30": 88.52
+        }
+      },
+      "alpha_sensitivity": {
+        "0.00": {
+          "image_auroc": 94.93,
+          "pixel_auroc": 98.19,
+          "pixel_ap": 38.66,
+          "aupro_30": 89.46
+        },
+        "0.05": {
+          "image_auroc": 95.41,
+          "pixel_auroc": 98.09,
+          "pixel_ap": 38.53,
+          "aupro_30": 88.5
+        },
+        "0.10": {
+          "image_auroc": 95.49,
+          "pixel_auroc": 98.15,
+          "pixel_ap": 38.4,
+          "aupro_30": 88.23
+        },
+        "0.15": {
+          "image_auroc": 95.25,
+          "pixel_auroc": 98.17,
+          "pixel_ap": 38.12,
+          "aupro_30": 88.45
+        },
+        "0.25": {
+          "image_auroc": 95.45,
+          "pixel_auroc": 98.08,
+          "pixel_ap": 38.12,
+          "aupro_30": 87.53
+        },
+        "0.35": {
+          "image_auroc": 95.81,
+          "pixel_auroc": 98.13,
+          "pixel_ap": 37.91,
+          "aupro_30": 87.87
+        },
+        "0.50": {
+          "image_auroc": 95.73,
+          "pixel_auroc": 98.18,
+          "pixel_ap": 37.99,
+          "aupro_30": 88.42
+        },
+        "0.75": {
+          "image_auroc": 95.61,
+          "pixel_auroc": 98.06,
+          "pixel_ap": 37.91,
+          "aupro_30": 88.2
+        },
+        "1.00": {
+          "image_auroc": 96.57,
+          "pixel_auroc": 98.04,
+          "pixel_ap": 37.53,
+          "aupro_30": 87.77
+        }
+      },
+      "elapsed_sec": 75.12
+    },
+    "mvtec/hazelnut": {
+      "dataset": "mvtec",
+      "category": "hazelnut",
+      "fewshot": {
+        "1-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              93.25,
+              94.73,
+              29.65,
+              86.77
+            ],
+            [
+              94.07,
+              94.79,
+              27.31,
+              85.88
+            ],
+            [
+              93.75,
+              94.65,
+              30.66,
+              86.56
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              91.64,
+              94.37,
+              27.1,
+              86.12
+            ],
+            [
+              93.32,
+              94.53,
+              25.17,
+              85.44
+            ],
+            [
+              92.29,
+              94.34,
+              27.93,
+              85.76
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              98.96,
+              96.95,
+              41.82,
+              91.0
+            ],
+            [
+              96.61,
+              96.25,
+              35.38,
+              90.36
+            ],
+            [
+              97.75,
+              96.77,
+              41.44,
+              90.27
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              98.39,
+              96.77,
+              39.87,
+              90.74
+            ],
+            [
+              96.75,
+              96.11,
+              33.92,
+              90.24
+            ],
+            [
+              97.75,
+              96.55,
+              39.91,
+              89.86
+            ]
+          ]
+        },
+        "2-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              95.25,
+              95.23,
+              35.79,
+              89.39
+            ],
+            [
+              93.79,
+              95.78,
+              33.96,
+              87.23
+            ],
+            [
+              96.21,
+              96.41,
+              40.06,
+              86.79
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              95.29,
+              95.06,
+              34.76,
+              89.22
+            ],
+            [
+              93.21,
+              95.6,
+              32.42,
+              87.11
+            ],
+            [
+              96.61,
+              96.38,
+              39.42,
+              87.05
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              97.93,
+              97.05,
+              44.09,
+              91.22
+            ],
+            [
+              98.79,
+              97.56,
+              46.22,
+              91.77
+            ],
+            [
+              98.57,
+              97.31,
+              48.48,
+              91.05
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              97.64,
+              96.93,
+              42.48,
+              91.14
+            ],
+            [
+              99.0,
+              97.48,
+              45.38,
+              91.67
+            ],
+            [
+              98.79,
+              97.25,
+              47.39,
+              91.08
+            ]
+          ]
+        },
+        "4-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              96.36,
+              96.99,
+              39.99,
+              88.97
+            ],
+            [
+              93.5,
+              95.92,
+              32.01,
+              87.63
+            ],
+            [
+              93.39,
+              96.37,
+              41.43,
+              88.79
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              96.68,
+              96.9,
+              38.78,
+              88.79
+            ],
+            [
+              93.5,
+              95.74,
+              30.51,
+              87.38
+            ],
+            [
+              93.75,
+              96.32,
+              41.06,
+              88.9
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              99.86,
+              98.28,
+              51.87,
+              93.09
+            ],
+            [
+              99.71,
+              98.21,
+              52.12,
+              92.39
+            ],
+            [
+              99.32,
+              97.74,
+              51.79,
+              91.74
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              99.86,
+              98.2,
+              50.65,
+              92.83
+            ],
+            [
+              99.64,
+              98.11,
+              49.98,
+              92.13
+            ],
+            [
+              99.39,
+              97.71,
+              50.99,
+              91.8
+            ]
+          ]
+        }
+      },
+      "modular_ablation": {
+        "Base_Spatial": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.57,
+          "pixel_ap": 53.88,
+          "aupro_30": 94.37
+        },
+        "Full_RI_SpecAD": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.54,
+          "pixel_ap": 52.92,
+          "aupro_30": 94.36
+        },
+        "+Homomorphic_Only": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.57,
+          "pixel_ap": 53.74,
+          "aupro_30": 94.27
+        },
+        "+Homo_AnnularFFT": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.55,
+          "pixel_ap": 52.84,
+          "aupro_30": 94.73
+        },
+        "+Homo_PhaseOnly": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.58,
+          "pixel_ap": 53.71,
+          "aupro_30": 94.22
+        },
+        "+Homo_StructureTensor": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.52,
+          "pixel_ap": 52.52,
+          "aupro_30": 94.4
+        },
+        "NoHomo_Full_Optical": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.55,
+          "pixel_ap": 53.56,
+          "aupro_30": 94.52
+        }
+      },
+      "alpha_sensitivity": {
+        "0.00": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.57,
+          "pixel_ap": 53.88,
+          "aupro_30": 94.37
+        },
+        "0.05": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.6,
+          "pixel_ap": 53.61,
+          "aupro_30": 94.13
+        },
+        "0.10": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.51,
+          "pixel_ap": 53.03,
+          "aupro_30": 94.33
+        },
+        "0.15": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.57,
+          "pixel_ap": 53.6,
+          "aupro_30": 94.54
+        },
+        "0.25": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.54,
+          "pixel_ap": 52.92,
+          "aupro_30": 94.36
+        },
+        "0.35": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.51,
+          "pixel_ap": 52.58,
+          "aupro_30": 94.08
+        },
+        "0.50": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.52,
+          "pixel_ap": 52.34,
+          "aupro_30": 94.1
+        },
+        "0.75": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.45,
+          "pixel_ap": 51.53,
+          "aupro_30": 94.38
+        },
+        "1.00": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.47,
+          "pixel_ap": 51.55,
+          "aupro_30": 94.38
+        }
+      },
+      "elapsed_sec": 83.55
+    },
+    "mvtec/metal_nut": {
+      "dataset": "mvtec",
+      "category": "metal_nut",
+      "fewshot": {
+        "1-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              83.04,
+              85.17,
+              44.31,
+              67.83
+            ],
+            [
+              76.22,
+              86.39,
+              47.64,
+              66.4
+            ],
+            [
+              86.51,
+              85.53,
+              48.01,
+              69.45
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              85.09,
+              86.55,
+              49.92,
+              68.92
+            ],
+            [
+              77.52,
+              87.58,
+              52.61,
+              67.64
+            ],
+            [
+              87.63,
+              86.6,
+              53.51,
+              70.0
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              82.16,
+              82.24,
+              37.44,
+              65.63
+            ],
+            [
+              81.38,
+              84.89,
+              43.21,
+              66.36
+            ],
+            [
+              86.07,
+              84.64,
+              43.47,
+              68.97
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              84.41,
+              83.67,
+              41.82,
+              66.75
+            ],
+            [
+              82.06,
+              86.02,
+              47.69,
+              67.18
+            ],
+            [
+              87.44,
+              85.71,
+              48.41,
+              69.41
+            ]
+          ]
+        },
+        "2-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              96.68,
+              92.26,
+              68.86,
+              83.78
+            ],
+            [
+              86.31,
+              88.45,
+              55.53,
+              74.68
+            ],
+            [
+              82.01,
+              85.01,
+              42.86,
+              67.72
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              96.19,
+              92.75,
+              71.73,
+              83.85
+            ],
+            [
+              86.71,
+              89.31,
+              60.35,
+              75.01
+            ],
+            [
+              83.48,
+              86.48,
+              47.61,
+              68.62
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              97.95,
+              91.55,
+              65.73,
+              84.06
+            ],
+            [
+              87.73,
+              87.81,
+              52.08,
+              74.67
+            ],
+            [
+              81.38,
+              82.56,
+              37.12,
+              65.78
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              98.14,
+              92.08,
+              68.96,
+              84.3
+            ],
+            [
+              88.86,
+              88.69,
+              57.03,
+              74.87
+            ],
+            [
+              82.75,
+              84.05,
+              41.29,
+              66.86
+            ]
+          ]
+        },
+        "4-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              97.41,
+              92.69,
+              69.9,
+              83.66
+            ],
+            [
+              97.02,
+              93.07,
+              70.42,
+              83.96
+            ],
+            [
+              96.48,
+              93.29,
+              72.27,
+              85.49
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              97.61,
+              93.14,
+              72.77,
+              83.93
+            ],
+            [
+              97.31,
+              93.47,
+              72.81,
+              83.91
+            ],
+            [
+              96.38,
+              93.71,
+              74.19,
+              85.45
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              98.09,
+              91.85,
+              66.61,
+              84.58
+            ],
+            [
+              98.53,
+              93.34,
+              70.03,
+              85.12
+            ],
+            [
+              97.61,
+              93.59,
+              71.07,
+              87.22
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              98.19,
+              92.45,
+              69.52,
+              84.81
+            ],
+            [
+              98.29,
+              93.59,
+              72.16,
+              84.69
+            ],
+            [
+              97.61,
+              93.98,
+              72.88,
+              86.98
+            ]
+          ]
+        }
+      },
+      "modular_ablation": {
+        "Base_Spatial": {
+          "image_auroc": 99.76,
+          "pixel_auroc": 96.2,
+          "pixel_ap": 76.67,
+          "aupro_30": 90.72
+        },
+        "Full_RI_SpecAD": {
+          "image_auroc": 99.61,
+          "pixel_auroc": 96.06,
+          "pixel_ap": 77.42,
+          "aupro_30": 89.76
+        },
+        "+Homomorphic_Only": {
+          "image_auroc": 99.71,
+          "pixel_auroc": 95.4,
+          "pixel_ap": 75.58,
+          "aupro_30": 90.31
+        },
+        "+Homo_AnnularFFT": {
+          "image_auroc": 99.85,
+          "pixel_auroc": 96.01,
+          "pixel_ap": 78.43,
+          "aupro_30": 90.05
+        },
+        "+Homo_PhaseOnly": {
+          "image_auroc": 99.8,
+          "pixel_auroc": 96.02,
+          "pixel_ap": 76.98,
+          "aupro_30": 90.59
+        },
+        "+Homo_StructureTensor": {
+          "image_auroc": 99.8,
+          "pixel_auroc": 95.71,
+          "pixel_ap": 76.03,
+          "aupro_30": 88.63
+        },
+        "NoHomo_Full_Optical": {
+          "image_auroc": 99.41,
+          "pixel_auroc": 96.18,
+          "pixel_ap": 75.1,
+          "aupro_30": 89.67
+        }
+      },
+      "alpha_sensitivity": {
+        "0.00": {
+          "image_auroc": 99.76,
+          "pixel_auroc": 96.2,
+          "pixel_ap": 76.67,
+          "aupro_30": 90.72
+        },
+        "0.05": {
+          "image_auroc": 99.66,
+          "pixel_auroc": 96.13,
+          "pixel_ap": 76.89,
+          "aupro_30": 90.53
+        },
+        "0.10": {
+          "image_auroc": 99.76,
+          "pixel_auroc": 96.05,
+          "pixel_ap": 76.57,
+          "aupro_30": 90.33
+        },
+        "0.15": {
+          "image_auroc": 99.85,
+          "pixel_auroc": 96.18,
+          "pixel_ap": 76.94,
+          "aupro_30": 90.14
+        },
+        "0.25": {
+          "image_auroc": 99.61,
+          "pixel_auroc": 96.06,
+          "pixel_ap": 77.42,
+          "aupro_30": 89.76
+        },
+        "0.35": {
+          "image_auroc": 99.8,
+          "pixel_auroc": 96.35,
+          "pixel_ap": 77.99,
+          "aupro_30": 89.99
+        },
+        "0.50": {
+          "image_auroc": 99.66,
+          "pixel_auroc": 96.19,
+          "pixel_ap": 78.6,
+          "aupro_30": 89.41
+        },
+        "0.75": {
+          "image_auroc": 99.61,
+          "pixel_auroc": 96.55,
+          "pixel_ap": 80.22,
+          "aupro_30": 89.56
+        },
+        "1.00": {
+          "image_auroc": 99.46,
+          "pixel_auroc": 96.63,
+          "pixel_ap": 81.38,
+          "aupro_30": 88.97
+        }
+      },
+      "elapsed_sec": 76.89
+    },
+    "mvtec/pill": {
+      "dataset": "mvtec",
+      "category": "pill",
+      "fewshot": {
+        "1-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              81.45,
+              93.06,
+              58.35,
+              82.8
+            ],
+            [
+              88.82,
+              94.38,
+              62.08,
+              84.46
+            ],
+            [
+              82.08,
+              93.42,
+              59.55,
+              83.13
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              81.37,
+              92.64,
+              59.77,
+              81.66
+            ],
+            [
+              87.97,
+              93.84,
+              61.29,
+              82.27
+            ],
+            [
+              76.95,
+              93.0,
+              59.79,
+              82.21
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              82.32,
+              93.54,
+              61.41,
+              83.26
+            ],
+            [
+              89.61,
+              94.48,
+              62.64,
+              84.67
+            ],
+            [
+              87.32,
+              93.77,
+              63.13,
+              83.07
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              85.54,
+              93.21,
+              63.24,
+              82.48
+            ],
+            [
+              89.8,
+              93.96,
+              62.19,
+              82.37
+            ],
+            [
+              85.54,
+              93.39,
+              64.57,
+              82.84
+            ]
+          ]
+        },
+        "2-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              84.78,
+              94.51,
+              63.14,
+              86.58
+            ],
+            [
+              92.01,
+              94.09,
+              63.09,
+              86.11
+            ],
+            [
+              88.46,
+              94.17,
+              61.57,
+              86.93
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              87.62,
+              94.07,
+              64.38,
+              85.29
+            ],
+            [
+              90.32,
+              93.64,
+              63.34,
+              84.63
+            ],
+            [
+              89.39,
+              93.65,
+              61.23,
+              86.03
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              86.77,
+              94.69,
+              63.99,
+              86.72
+            ],
+            [
+              95.55,
+              94.4,
+              63.92,
+              86.52
+            ],
+            [
+              90.32,
+              94.49,
+              62.88,
+              87.06
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              89.39,
+              94.29,
+              65.58,
+              85.4
+            ],
+            [
+              93.59,
+              93.96,
+              64.65,
+              85.17
+            ],
+            [
+              90.51,
+              94.09,
+              62.53,
+              86.27
+            ]
+          ]
+        },
+        "4-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              88.3,
+              95.05,
+              64.91,
+              87.84
+            ],
+            [
+              91.9,
+              95.13,
+              66.0,
+              85.84
+            ],
+            [
+              90.37,
+              94.84,
+              64.85,
+              87.65
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              89.99,
+              94.56,
+              65.08,
+              86.43
+            ],
+            [
+              92.17,
+              94.55,
+              65.81,
+              84.93
+            ],
+            [
+              89.91,
+              94.42,
+              65.96,
+              86.38
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              88.52,
+              95.18,
+              65.47,
+              87.6
+            ],
+            [
+              92.03,
+              95.29,
+              66.7,
+              86.46
+            ],
+            [
+              90.51,
+              95.08,
+              65.72,
+              88.08
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              90.7,
+              94.8,
+              66.24,
+              86.69
+            ],
+            [
+              93.75,
+              94.76,
+              66.7,
+              85.56
+            ],
+            [
+              90.21,
+              94.69,
+              66.36,
+              86.87
+            ]
+          ]
+        }
+      },
+      "modular_ablation": {
+        "Base_Spatial": {
+          "image_auroc": 95.06,
+          "pixel_auroc": 96.88,
+          "pixel_ap": 73.55,
+          "aupro_30": 92.55
+        },
+        "Full_RI_SpecAD": {
+          "image_auroc": 94.57,
+          "pixel_auroc": 96.23,
+          "pixel_ap": 73.99,
+          "aupro_30": 90.35
+        },
+        "+Homomorphic_Only": {
+          "image_auroc": 94.19,
+          "pixel_auroc": 96.42,
+          "pixel_ap": 73.57,
+          "aupro_30": 90.68
+        },
+        "+Homo_AnnularFFT": {
+          "image_auroc": 94.08,
+          "pixel_auroc": 96.36,
+          "pixel_ap": 74.16,
+          "aupro_30": 90.72
+        },
+        "+Homo_PhaseOnly": {
+          "image_auroc": 95.2,
+          "pixel_auroc": 96.98,
+          "pixel_ap": 74.16,
+          "aupro_30": 92.16
+        },
+        "+Homo_StructureTensor": {
+          "image_auroc": 94.71,
+          "pixel_auroc": 96.38,
+          "pixel_ap": 73.47,
+          "aupro_30": 90.94
+        },
+        "NoHomo_Full_Optical": {
+          "image_auroc": 95.04,
+          "pixel_auroc": 96.71,
+          "pixel_ap": 73.83,
+          "aupro_30": 91.8
+        }
+      },
+      "alpha_sensitivity": {
+        "0.00": {
+          "image_auroc": 95.06,
+          "pixel_auroc": 96.88,
+          "pixel_ap": 73.55,
+          "aupro_30": 92.55
+        },
+        "0.05": {
+          "image_auroc": 94.76,
+          "pixel_auroc": 96.7,
+          "pixel_ap": 73.87,
+          "aupro_30": 91.95
+        },
+        "0.10": {
+          "image_auroc": 95.01,
+          "pixel_auroc": 96.71,
+          "pixel_ap": 74.41,
+          "aupro_30": 91.72
+        },
+        "0.15": {
+          "image_auroc": 95.39,
+          "pixel_auroc": 96.58,
+          "pixel_ap": 73.88,
+          "aupro_30": 91.71
+        },
+        "0.25": {
+          "image_auroc": 94.57,
+          "pixel_auroc": 96.23,
+          "pixel_ap": 73.99,
+          "aupro_30": 90.35
+        },
+        "0.35": {
+          "image_auroc": 95.31,
+          "pixel_auroc": 96.36,
+          "pixel_ap": 73.76,
+          "aupro_30": 90.84
+        },
+        "0.50": {
+          "image_auroc": 94.74,
+          "pixel_auroc": 96.34,
+          "pixel_ap": 73.63,
+          "aupro_30": 90.61
+        },
+        "0.75": {
+          "image_auroc": 94.68,
+          "pixel_auroc": 95.9,
+          "pixel_ap": 73.15,
+          "aupro_30": 90.08
+        },
+        "1.00": {
+          "image_auroc": 94.57,
+          "pixel_auroc": 95.79,
+          "pixel_ap": 72.66,
+          "aupro_30": 89.65
+        }
+      },
+      "elapsed_sec": 83.44
+    },
+    "mvtec/screw": {
+      "dataset": "mvtec",
+      "category": "screw",
+      "fewshot": {
+        "1-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              43.12,
+              84.97,
+              1.1,
+              58.42
+            ],
+            [
+              44.91,
+              83.53,
+              0.93,
+              54.57
+            ],
+            [
+              45.46,
+              85.47,
+              0.94,
+              55.08
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              43.45,
+              84.42,
+              1.05,
+              57.39
+            ],
+            [
+              44.33,
+              82.92,
+              0.88,
+              53.5
+            ],
+            [
+              45.34,
+              84.97,
+              0.9,
+              53.9
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              45.73,
+              85.63,
+              1.02,
+              56.65
+            ],
+            [
+              44.56,
+              88.09,
+              1.32,
+              60.85
+            ],
+            [
+              57.18,
+              89.33,
+              1.52,
+              62.43
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              45.79,
+              84.92,
+              0.98,
+              55.48
+            ],
+            [
+              44.48,
+              87.56,
+              1.28,
+              59.73
+            ],
+            [
+              57.41,
+              88.79,
+              1.46,
+              60.81
+            ]
+          ]
+        },
+        "2-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              52.0,
+              86.92,
+              1.29,
+              61.64
+            ],
+            [
+              53.15,
+              86.68,
+              1.22,
+              61.05
+            ],
+            [
+              41.75,
+              84.92,
+              1.02,
+              56.2
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              52.04,
+              86.42,
+              1.24,
+              60.82
+            ],
+            [
+              52.96,
+              86.24,
+              1.18,
+              60.34
+            ],
+            [
+              41.73,
+              84.39,
+              0.99,
+              55.26
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              58.35,
+              88.99,
+              2.51,
+              64.66
+            ],
+            [
+              53.88,
+              86.21,
+              1.16,
+              57.73
+            ],
+            [
+              45.34,
+              87.3,
+              1.23,
+              59.18
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              58.29,
+              88.31,
+              2.44,
+              63.4
+            ],
+            [
+              53.68,
+              85.57,
+              1.12,
+              56.54
+            ],
+            [
+              43.94,
+              86.57,
+              1.18,
+              57.76
+            ]
+          ]
+        },
+        "4-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              46.57,
+              86.11,
+              1.36,
+              57.17
+            ],
+            [
+              49.99,
+              85.16,
+              1.03,
+              53.49
+            ],
+            [
+              51.01,
+              86.82,
+              1.12,
+              57.78
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              46.36,
+              85.57,
+              1.31,
+              56.11
+            ],
+            [
+              49.4,
+              84.58,
+              0.99,
+              52.28
+            ],
+            [
+              51.1,
+              86.36,
+              1.09,
+              56.73
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              49.09,
+              89.92,
+              2.46,
+              66.59
+            ],
+            [
+              74.95,
+              94.49,
+              9.6,
+              81.5
+            ],
+            [
+              65.79,
+              93.44,
+              5.41,
+              76.77
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              48.6,
+              89.46,
+              2.4,
+              65.55
+            ],
+            [
+              73.87,
+              93.96,
+              8.94,
+              80.2
+            ],
+            [
+              65.32,
+              93.08,
+              5.24,
+              75.82
+            ]
+          ]
+        }
+      },
+      "modular_ablation": {
+        "Base_Spatial": {
+          "image_auroc": 75.88,
+          "pixel_auroc": 93.68,
+          "pixel_ap": 15.52,
+          "aupro_30": 78.95
+        },
+        "Full_RI_SpecAD": {
+          "image_auroc": 78.91,
+          "pixel_auroc": 93.57,
+          "pixel_ap": 14.6,
+          "aupro_30": 79.12
+        },
+        "+Homomorphic_Only": {
+          "image_auroc": 79.93,
+          "pixel_auroc": 94.24,
+          "pixel_ap": 15.7,
+          "aupro_30": 79.89
+        },
+        "+Homo_AnnularFFT": {
+          "image_auroc": 75.02,
+          "pixel_auroc": 93.53,
+          "pixel_ap": 14.91,
+          "aupro_30": 78.11
+        },
+        "+Homo_PhaseOnly": {
+          "image_auroc": 77.5,
+          "pixel_auroc": 92.92,
+          "pixel_ap": 15.77,
+          "aupro_30": 77.56
+        },
+        "+Homo_StructureTensor": {
+          "image_auroc": 73.42,
+          "pixel_auroc": 92.42,
+          "pixel_ap": 14.66,
+          "aupro_30": 75.64
+        },
+        "NoHomo_Full_Optical": {
+          "image_auroc": 72.17,
+          "pixel_auroc": 93.02,
+          "pixel_ap": 14.03,
+          "aupro_30": 78.14
+        }
+      },
+      "alpha_sensitivity": {
+        "0.00": {
+          "image_auroc": 75.88,
+          "pixel_auroc": 93.68,
+          "pixel_ap": 15.52,
+          "aupro_30": 78.95
+        },
+        "0.05": {
+          "image_auroc": 79.09,
+          "pixel_auroc": 94.0,
+          "pixel_ap": 16.21,
+          "aupro_30": 79.17
+        },
+        "0.10": {
+          "image_auroc": 73.74,
+          "pixel_auroc": 93.8,
+          "pixel_ap": 14.56,
+          "aupro_30": 79.61
+        },
+        "0.15": {
+          "image_auroc": 77.04,
+          "pixel_auroc": 94.01,
+          "pixel_ap": 14.38,
+          "aupro_30": 77.89
+        },
+        "0.25": {
+          "image_auroc": 78.91,
+          "pixel_auroc": 93.57,
+          "pixel_ap": 14.6,
+          "aupro_30": 79.12
+        },
+        "0.35": {
+          "image_auroc": 74.15,
+          "pixel_auroc": 92.17,
+          "pixel_ap": 13.59,
+          "aupro_30": 73.04
+        },
+        "0.50": {
+          "image_auroc": 71.49,
+          "pixel_auroc": 92.48,
+          "pixel_ap": 12.83,
+          "aupro_30": 76.16
+        },
+        "0.75": {
+          "image_auroc": 73.23,
+          "pixel_auroc": 92.74,
+          "pixel_ap": 11.86,
+          "aupro_30": 75.04
+        },
+        "1.00": {
+          "image_auroc": 64.11,
+          "pixel_auroc": 90.96,
+          "pixel_ap": 10.25,
+          "aupro_30": 69.21
+        }
+      },
+      "elapsed_sec": 76.97
+    },
+    "mvtec/toothbrush": {
+      "dataset": "mvtec",
+      "category": "toothbrush",
+      "fewshot": {
+        "1-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              70.83,
+              97.02,
+              47.5,
+              74.1
+            ],
+            [
+              79.44,
+              96.62,
+              45.71,
+              77.1
+            ],
+            [
+              80.56,
+              96.98,
+              44.51,
+              79.46
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              66.11,
+              97.03,
+              46.09,
+              73.96
+            ],
+            [
+              76.39,
+              96.78,
+              45.38,
+              77.05
+            ],
+            [
+              80.0,
+              97.18,
+              44.02,
+              79.55
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              70.0,
+              96.99,
+              46.9,
+              74.3
+            ],
+            [
+              78.33,
+              96.73,
+              46.02,
+              77.93
+            ],
+            [
+              79.17,
+              97.06,
+              45.13,
+              79.92
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              65.56,
+              97.01,
+              45.55,
+              74.18
+            ],
+            [
+              76.11,
+              96.89,
+              45.81,
+              77.9
+            ],
+            [
+              78.33,
+              97.27,
+              44.69,
+              80.0
+            ]
+          ]
+        },
+        "2-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              83.06,
+              97.26,
+              43.32,
+              79.55
+            ],
+            [
+              75.0,
+              96.96,
+              46.33,
+              79.37
+            ],
+            [
+              83.89,
+              97.43,
+              43.41,
+              81.26
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              81.94,
+              97.35,
+              42.89,
+              79.46
+            ],
+            [
+              73.89,
+              97.09,
+              45.89,
+              79.47
+            ],
+            [
+              83.89,
+              97.48,
+              42.99,
+              81.25
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              82.78,
+              97.22,
+              42.78,
+              79.44
+            ],
+            [
+              76.94,
+              97.0,
+              46.83,
+              79.61
+            ],
+            [
+              83.89,
+              97.39,
+              43.51,
+              81.12
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              81.94,
+              97.3,
+              42.3,
+              79.31
+            ],
+            [
+              76.39,
+              97.14,
+              46.66,
+              79.7
+            ],
+            [
+              83.61,
+              97.45,
+              43.31,
+              81.13
+            ]
+          ]
+        },
+        "4-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              86.11,
+              98.6,
+              47.03,
+              86.12
+            ],
+            [
+              87.5,
+              98.49,
+              45.53,
+              87.12
+            ],
+            [
+              85.0,
+              98.47,
+              46.25,
+              85.4
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              86.11,
+              98.61,
+              46.18,
+              86.23
+            ],
+            [
+              87.22,
+              98.49,
+              44.75,
+              87.19
+            ],
+            [
+              84.72,
+              98.47,
+              45.36,
+              85.39
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              86.11,
+              98.56,
+              47.09,
+              85.56
+            ],
+            [
+              87.22,
+              98.46,
+              45.79,
+              86.96
+            ],
+            [
+              83.89,
+              98.44,
+              46.38,
+              85.41
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              86.11,
+              98.57,
+              46.14,
+              85.71
+            ],
+            [
+              86.67,
+              98.49,
+              45.21,
+              87.36
+            ],
+            [
+              83.61,
+              98.45,
+              45.37,
+              85.31
+            ]
+          ]
+        }
+      },
+      "modular_ablation": {
+        "Base_Spatial": {
+          "image_auroc": 87.22,
+          "pixel_auroc": 98.53,
+          "pixel_ap": 43.44,
+          "aupro_30": 87.19
+        },
+        "Full_RI_SpecAD": {
+          "image_auroc": 87.5,
+          "pixel_auroc": 98.53,
+          "pixel_ap": 43.34,
+          "aupro_30": 87.2
+        },
+        "+Homomorphic_Only": {
+          "image_auroc": 86.94,
+          "pixel_auroc": 98.56,
+          "pixel_ap": 43.67,
+          "aupro_30": 87.0
+        },
+        "+Homo_AnnularFFT": {
+          "image_auroc": 86.94,
+          "pixel_auroc": 98.52,
+          "pixel_ap": 42.94,
+          "aupro_30": 87.2
+        },
+        "+Homo_PhaseOnly": {
+          "image_auroc": 86.67,
+          "pixel_auroc": 98.53,
+          "pixel_ap": 43.47,
+          "aupro_30": 87.26
+        },
+        "+Homo_StructureTensor": {
+          "image_auroc": 86.67,
+          "pixel_auroc": 98.54,
+          "pixel_ap": 43.61,
+          "aupro_30": 86.85
+        },
+        "NoHomo_Full_Optical": {
+          "image_auroc": 86.67,
+          "pixel_auroc": 98.45,
+          "pixel_ap": 40.58,
+          "aupro_30": 86.59
+        }
+      },
+      "alpha_sensitivity": {
+        "0.00": {
+          "image_auroc": 87.22,
+          "pixel_auroc": 98.53,
+          "pixel_ap": 43.44,
+          "aupro_30": 87.19
+        },
+        "0.05": {
+          "image_auroc": 86.94,
+          "pixel_auroc": 98.54,
+          "pixel_ap": 43.57,
+          "aupro_30": 87.27
+        },
+        "0.10": {
+          "image_auroc": 87.22,
+          "pixel_auroc": 98.52,
+          "pixel_ap": 43.32,
+          "aupro_30": 87.2
+        },
+        "0.15": {
+          "image_auroc": 87.22,
+          "pixel_auroc": 98.52,
+          "pixel_ap": 43.16,
+          "aupro_30": 87.25
+        },
+        "0.25": {
+          "image_auroc": 87.5,
+          "pixel_auroc": 98.53,
+          "pixel_ap": 43.34,
+          "aupro_30": 87.2
+        },
+        "0.35": {
+          "image_auroc": 87.22,
+          "pixel_auroc": 98.54,
+          "pixel_ap": 42.94,
+          "aupro_30": 86.86
+        },
+        "0.50": {
+          "image_auroc": 86.67,
+          "pixel_auroc": 98.57,
+          "pixel_ap": 43.48,
+          "aupro_30": 87.26
+        },
+        "0.75": {
+          "image_auroc": 87.22,
+          "pixel_auroc": 98.56,
+          "pixel_ap": 42.9,
+          "aupro_30": 87.35
+        },
+        "1.00": {
+          "image_auroc": 87.22,
+          "pixel_auroc": 98.55,
+          "pixel_ap": 43.16,
+          "aupro_30": 86.88
+        }
+      },
+      "elapsed_sec": 48.41
+    },
+    "mvtec/transistor": {
+      "dataset": "mvtec",
+      "category": "transistor",
+      "fewshot": {
+        "1-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              83.58,
+              83.11,
+              47.8,
+              69.38
+            ],
+            [
+              66.08,
+              82.75,
+              45.93,
+              65.66
+            ],
+            [
+              74.75,
+              82.42,
+              46.16,
+              66.22
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              77.88,
+              83.42,
+              46.19,
+              69.01
+            ],
+            [
+              66.04,
+              82.44,
+              42.98,
+              64.44
+            ],
+            [
+              71.83,
+              82.25,
+              43.31,
+              65.32
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              87.5,
+              83.25,
+              44.17,
+              69.86
+            ],
+            [
+              77.33,
+              82.52,
+              44.57,
+              67.58
+            ],
+            [
+              84.12,
+              81.74,
+              44.5,
+              67.58
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              83.62,
+              83.57,
+              42.74,
+              69.61
+            ],
+            [
+              73.83,
+              82.11,
+              42.19,
+              66.28
+            ],
+            [
+              83.83,
+              81.36,
+              43.08,
+              66.65
+            ]
+          ]
+        },
+        "2-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              92.58,
+              86.73,
+              51.19,
+              71.28
+            ],
+            [
+              75.58,
+              86.91,
+              49.27,
+              70.17
+            ],
+            [
+              85.5,
+              88.6,
+              53.86,
+              72.75
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              87.5,
+              86.54,
+              49.97,
+              70.92
+            ],
+            [
+              70.71,
+              86.78,
+              45.53,
+              68.77
+            ],
+            [
+              79.17,
+              88.62,
+              52.5,
+              72.25
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              91.67,
+              85.24,
+              45.7,
+              70.85
+            ],
+            [
+              86.58,
+              87.11,
+              49.1,
+              72.52
+            ],
+            [
+              86.67,
+              87.33,
+              47.96,
+              72.18
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              90.21,
+              85.13,
+              45.0,
+              70.43
+            ],
+            [
+              83.75,
+              86.53,
+              46.78,
+              70.92
+            ],
+            [
+              80.54,
+              87.31,
+              46.55,
+              71.3
+            ]
+          ]
+        },
+        "4-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              93.33,
+              88.6,
+              54.37,
+              73.77
+            ],
+            [
+              81.58,
+              89.01,
+              52.75,
+              74.38
+            ],
+            [
+              84.17,
+              87.74,
+              52.19,
+              72.59
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              89.54,
+              88.6,
+              53.67,
+              73.4
+            ],
+            [
+              74.25,
+              88.99,
+              51.18,
+              73.72
+            ],
+            [
+              79.62,
+              87.74,
+              49.49,
+              71.53
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              93.12,
+              88.46,
+              49.58,
+              74.0
+            ],
+            [
+              84.38,
+              87.62,
+              47.52,
+              73.22
+            ],
+            [
+              93.54,
+              87.78,
+              50.3,
+              74.77
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              92.33,
+              88.45,
+              49.23,
+              73.81
+            ],
+            [
+              75.0,
+              87.8,
+              46.11,
+              72.96
+            ],
+            [
+              89.88,
+              87.49,
+              47.93,
+              73.15
+            ]
+          ]
+        }
+      },
+      "modular_ablation": {
+        "Base_Spatial": {
+          "image_auroc": 98.71,
+          "pixel_auroc": 93.12,
+          "pixel_ap": 59.74,
+          "aupro_30": 85.19
+        },
+        "Full_RI_SpecAD": {
+          "image_auroc": 97.29,
+          "pixel_auroc": 92.54,
+          "pixel_ap": 59.07,
+          "aupro_30": 83.38
+        },
+        "+Homomorphic_Only": {
+          "image_auroc": 96.96,
+          "pixel_auroc": 92.72,
+          "pixel_ap": 58.37,
+          "aupro_30": 82.37
+        },
+        "+Homo_AnnularFFT": {
+          "image_auroc": 98.46,
+          "pixel_auroc": 92.6,
+          "pixel_ap": 58.8,
+          "aupro_30": 82.98
+        },
+        "+Homo_PhaseOnly": {
+          "image_auroc": 98.54,
+          "pixel_auroc": 92.71,
+          "pixel_ap": 59.17,
+          "aupro_30": 82.44
+        },
+        "+Homo_StructureTensor": {
+          "image_auroc": 97.83,
+          "pixel_auroc": 92.67,
+          "pixel_ap": 59.12,
+          "aupro_30": 81.9
+        },
+        "NoHomo_Full_Optical": {
+          "image_auroc": 98.58,
+          "pixel_auroc": 93.3,
+          "pixel_ap": 59.26,
+          "aupro_30": 82.67
+        }
+      },
+      "alpha_sensitivity": {
+        "0.00": {
+          "image_auroc": 98.71,
+          "pixel_auroc": 93.12,
+          "pixel_ap": 59.74,
+          "aupro_30": 85.19
+        },
+        "0.05": {
+          "image_auroc": 98.58,
+          "pixel_auroc": 92.78,
+          "pixel_ap": 59.29,
+          "aupro_30": 82.95
+        },
+        "0.10": {
+          "image_auroc": 98.25,
+          "pixel_auroc": 93.25,
+          "pixel_ap": 59.51,
+          "aupro_30": 84.29
+        },
+        "0.15": {
+          "image_auroc": 98.17,
+          "pixel_auroc": 92.62,
+          "pixel_ap": 59.01,
+          "aupro_30": 83.09
+        },
+        "0.25": {
+          "image_auroc": 97.29,
+          "pixel_auroc": 92.54,
+          "pixel_ap": 59.07,
+          "aupro_30": 83.38
+        },
+        "0.35": {
+          "image_auroc": 97.88,
+          "pixel_auroc": 93.4,
+          "pixel_ap": 59.29,
+          "aupro_30": 84.9
+        },
+        "0.50": {
+          "image_auroc": 97.58,
+          "pixel_auroc": 93.28,
+          "pixel_ap": 59.5,
+          "aupro_30": 82.23
+        },
+        "0.75": {
+          "image_auroc": 97.54,
+          "pixel_auroc": 93.49,
+          "pixel_ap": 59.05,
+          "aupro_30": 82.24
+        },
+        "1.00": {
+          "image_auroc": 97.33,
+          "pixel_auroc": 93.05,
+          "pixel_ap": 58.62,
+          "aupro_30": 81.58
+        }
+      },
+      "elapsed_sec": 75.99
+    },
+    "mvtec/zipper": {
+      "dataset": "mvtec",
+      "category": "zipper",
+      "fewshot": {
+        "1-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              91.96,
+              95.78,
+              36.65,
+              87.27
+            ],
+            [
+              88.68,
+              94.33,
+              32.77,
+              83.79
+            ],
+            [
+              85.14,
+              94.84,
+              32.41,
+              85.08
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              90.62,
+              95.21,
+              33.54,
+              85.66
+            ],
+            [
+              86.42,
+              92.88,
+              27.24,
+              79.85
+            ],
+            [
+              83.46,
+              94.07,
+              29.51,
+              82.93
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              93.49,
+              96.51,
+              39.12,
+              89.21
+            ],
+            [
+              91.65,
+              95.51,
+              36.14,
+              86.64
+            ],
+            [
+              85.87,
+              95.81,
+              35.4,
+              87.52
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              92.44,
+              96.39,
+              37.73,
+              88.89
+            ],
+            [
+              91.86,
+              95.43,
+              35.02,
+              86.43
+            ],
+            [
+              85.14,
+              95.72,
+              34.36,
+              87.33
+            ]
+          ]
+        },
+        "2-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              90.62,
+              95.82,
+              35.47,
+              87.18
+            ],
+            [
+              91.44,
+              95.35,
+              35.81,
+              86.31
+            ],
+            [
+              87.66,
+              96.31,
+              37.4,
+              88.76
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              90.44,
+              95.39,
+              32.95,
+              85.91
+            ],
+            [
+              91.2,
+              94.95,
+              33.12,
+              85.06
+            ],
+            [
+              86.69,
+              96.0,
+              35.16,
+              87.86
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              93.01,
+              96.53,
+              38.2,
+              89.12
+            ],
+            [
+              93.67,
+              95.92,
+              38.16,
+              87.8
+            ],
+            [
+              87.76,
+              96.61,
+              38.82,
+              89.6
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              92.99,
+              96.6,
+              37.66,
+              89.33
+            ],
+            [
+              92.67,
+              95.84,
+              36.53,
+              87.46
+            ],
+            [
+              87.68,
+              96.43,
+              36.89,
+              88.99
+            ]
+          ]
+        },
+        "4-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              93.25,
+              96.41,
+              37.84,
+              88.74
+            ],
+            [
+              92.2,
+              96.26,
+              37.4,
+              88.46
+            ],
+            [
+              90.49,
+              96.25,
+              37.63,
+              88.45
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              90.73,
+              96.36,
+              36.57,
+              88.61
+            ],
+            [
+              92.38,
+              96.27,
+              36.49,
+              88.46
+            ],
+            [
+              90.02,
+              96.21,
+              36.62,
+              88.29
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              94.64,
+              96.8,
+              39.48,
+              89.78
+            ],
+            [
+              93.01,
+              96.81,
+              39.07,
+              89.85
+            ],
+            [
+              92.94,
+              96.84,
+              40.11,
+              90.03
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              94.09,
+              96.79,
+              38.51,
+              89.84
+            ],
+            [
+              93.01,
+              96.78,
+              38.51,
+              89.92
+            ],
+            [
+              92.2,
+              96.82,
+              39.23,
+              89.9
+            ]
+          ]
+        }
+      },
+      "modular_ablation": {
+        "Base_Spatial": {
+          "image_auroc": 94.64,
+          "pixel_auroc": 97.66,
+          "pixel_ap": 42.93,
+          "aupro_30": 92.29
+        },
+        "Full_RI_SpecAD": {
+          "image_auroc": 94.96,
+          "pixel_auroc": 97.76,
+          "pixel_ap": 42.61,
+          "aupro_30": 92.55
+        },
+        "+Homomorphic_Only": {
+          "image_auroc": 94.8,
+          "pixel_auroc": 97.54,
+          "pixel_ap": 42.27,
+          "aupro_30": 92.08
+        },
+        "+Homo_AnnularFFT": {
+          "image_auroc": 94.43,
+          "pixel_auroc": 97.64,
+          "pixel_ap": 42.6,
+          "aupro_30": 92.28
+        },
+        "+Homo_PhaseOnly": {
+          "image_auroc": 95.01,
+          "pixel_auroc": 97.5,
+          "pixel_ap": 41.61,
+          "aupro_30": 92.02
+        },
+        "+Homo_StructureTensor": {
+          "image_auroc": 94.25,
+          "pixel_auroc": 97.34,
+          "pixel_ap": 40.76,
+          "aupro_30": 91.51
+        },
+        "NoHomo_Full_Optical": {
+          "image_auroc": 94.75,
+          "pixel_auroc": 97.79,
+          "pixel_ap": 42.93,
+          "aupro_30": 92.66
+        }
+      },
+      "alpha_sensitivity": {
+        "0.00": {
+          "image_auroc": 94.64,
+          "pixel_auroc": 97.66,
+          "pixel_ap": 42.93,
+          "aupro_30": 92.29
+        },
+        "0.05": {
+          "image_auroc": 94.83,
+          "pixel_auroc": 97.59,
+          "pixel_ap": 42.66,
+          "aupro_30": 92.19
+        },
+        "0.10": {
+          "image_auroc": 94.67,
+          "pixel_auroc": 97.64,
+          "pixel_ap": 42.66,
+          "aupro_30": 92.2
+        },
+        "0.15": {
+          "image_auroc": 94.62,
+          "pixel_auroc": 97.68,
+          "pixel_ap": 42.65,
+          "aupro_30": 92.4
+        },
+        "0.25": {
+          "image_auroc": 94.96,
+          "pixel_auroc": 97.76,
+          "pixel_ap": 42.61,
+          "aupro_30": 92.55
+        },
+        "0.35": {
+          "image_auroc": 94.85,
+          "pixel_auroc": 97.64,
+          "pixel_ap": 42.17,
+          "aupro_30": 92.37
+        },
+        "0.50": {
+          "image_auroc": 94.59,
+          "pixel_auroc": 97.72,
+          "pixel_ap": 42.12,
+          "aupro_30": 92.48
+        },
+        "0.75": {
+          "image_auroc": 94.75,
+          "pixel_auroc": 97.65,
+          "pixel_ap": 41.83,
+          "aupro_30": 92.35
+        },
+        "1.00": {
+          "image_auroc": 94.88,
+          "pixel_auroc": 97.73,
+          "pixel_ap": 42.19,
+          "aupro_30": 92.76
+        }
+      },
+      "elapsed_sec": 73.17
+    },
+    "btad/01": {
+      "dataset": "btad",
+      "category": "01",
+      "fewshot": {
+        "1-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              93.2,
+              94.35,
+              45.77,
+              62.47
+            ],
+            [
+              93.97,
+              91.85,
+              40.05,
+              54.37
+            ],
+            [
+              92.91,
+              94.86,
+              46.27,
+              61.27
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              93.78,
+              93.75,
+              44.29,
+              60.05
+            ],
+            [
+              92.91,
+              91.1,
+              38.7,
+              52.24
+            ],
+            [
+              93.59,
+              94.41,
+              45.1,
+              59.58
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              93.39,
+              94.59,
+              45.89,
+              62.46
+            ],
+            [
+              92.32,
+              92.18,
+              40.97,
+              55.32
+            ],
+            [
+              93.49,
+              95.0,
+              46.63,
+              61.77
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              93.88,
+              94.06,
+              44.52,
+              60.49
+            ],
+            [
+              91.45,
+              91.54,
+              39.62,
+              53.41
+            ],
+            [
+              94.46,
+              94.58,
+              45.58,
+              60.12
+            ]
+          ]
+        },
+        "2-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              94.46,
+              94.98,
+              47.33,
+              62.89
+            ],
+            [
+              92.81,
+              94.6,
+              45.74,
+              61.19
+            ],
+            [
+              94.66,
+              94.06,
+              43.5,
+              59.44
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              94.85,
+              94.49,
+              45.99,
+              60.9
+            ],
+            [
+              92.32,
+              93.98,
+              44.09,
+              58.61
+            ],
+            [
+              94.75,
+              93.36,
+              41.72,
+              56.74
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              94.95,
+              95.31,
+              47.71,
+              63.73
+            ],
+            [
+              93.68,
+              94.85,
+              46.84,
+              62.77
+            ],
+            [
+              94.85,
+              94.4,
+              44.45,
+              59.96
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              95.53,
+              94.86,
+              46.58,
+              61.76
+            ],
+            [
+              93.2,
+              94.29,
+              45.27,
+              60.2
+            ],
+            [
+              94.36,
+              93.75,
+              42.81,
+              57.39
+            ]
+          ]
+        },
+        "4-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              93.59,
+              95.18,
+              46.71,
+              62.17
+            ],
+            [
+              95.04,
+              95.18,
+              47.62,
+              62.7
+            ],
+            [
+              94.95,
+              95.01,
+              45.73,
+              61.37
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              94.27,
+              94.81,
+              45.84,
+              60.5
+            ],
+            [
+              95.34,
+              94.82,
+              46.75,
+              61.11
+            ],
+            [
+              96.21,
+              94.55,
+              44.6,
+              59.34
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              92.81,
+              95.48,
+              47.06,
+              63.29
+            ],
+            [
+              93.68,
+              95.4,
+              47.92,
+              64.15
+            ],
+            [
+              95.92,
+              95.17,
+              46.15,
+              62.12
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              93.78,
+              95.16,
+              46.46,
+              61.89
+            ],
+            [
+              95.53,
+              95.1,
+              47.15,
+              62.59
+            ],
+            [
+              96.7,
+              94.75,
+              45.11,
+              60.19
+            ]
+          ]
+        }
+      },
+      "modular_ablation": {},
+      "alpha_sensitivity": {},
+      "elapsed_sec": 48.11
+    },
+    "btad/02": {
+      "dataset": "btad",
+      "category": "02",
+      "fewshot": {
+        "1-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              79.87,
+              96.19,
+              62.78,
+              52.96
+            ],
+            [
+              78.0,
+              96.54,
+              66.55,
+              55.01
+            ],
+            [
+              81.22,
+              96.59,
+              67.0,
+              54.61
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              82.83,
+              96.43,
+              64.98,
+              53.22
+            ],
+            [
+              80.0,
+              96.84,
+              71.49,
+              55.19
+            ],
+            [
+              80.0,
+              96.57,
+              66.49,
+              54.21
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              79.5,
+              94.86,
+              45.93,
+              51.96
+            ],
+            [
+              77.48,
+              95.24,
+              49.42,
+              53.89
+            ],
+            [
+              80.62,
+              94.94,
+              45.81,
+              53.42
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              82.32,
+              94.55,
+              42.78,
+              51.5
+            ],
+            [
+              79.65,
+              95.11,
+              48.53,
+              53.39
+            ],
+            [
+              79.45,
+              94.72,
+              43.84,
+              52.74
+            ]
+          ]
+        },
+        "2-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              80.0,
+              96.56,
+              67.44,
+              54.46
+            ],
+            [
+              74.27,
+              96.65,
+              67.76,
+              55.53
+            ],
+            [
+              80.98,
+              96.49,
+              66.58,
+              54.16
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              81.0,
+              96.59,
+              67.85,
+              54.47
+            ],
+            [
+              76.55,
+              96.76,
+              69.37,
+              55.49
+            ],
+            [
+              79.47,
+              96.43,
+              65.78,
+              53.73
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              80.05,
+              95.25,
+              48.15,
+              53.41
+            ],
+            [
+              74.83,
+              95.38,
+              50.13,
+              54.4
+            ],
+            [
+              80.43,
+              94.92,
+              45.52,
+              53.15
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              80.53,
+              94.96,
+              45.65,
+              52.98
+            ],
+            [
+              76.38,
+              95.22,
+              49.04,
+              53.96
+            ],
+            [
+              79.0,
+              94.65,
+              43.34,
+              52.61
+            ]
+          ]
+        },
+        "4-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              76.08,
+              96.44,
+              65.43,
+              54.13
+            ],
+            [
+              82.48,
+              96.55,
+              66.17,
+              54.65
+            ],
+            [
+              81.8,
+              96.72,
+              68.47,
+              55.04
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              76.27,
+              96.54,
+              67.08,
+              54.14
+            ],
+            [
+              80.73,
+              96.61,
+              67.14,
+              54.6
+            ],
+            [
+              79.45,
+              96.79,
+              69.4,
+              55.02
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              76.35,
+              95.17,
+              47.77,
+              53.36
+            ],
+            [
+              83.45,
+              95.29,
+              48.35,
+              54.19
+            ],
+            [
+              81.35,
+              95.43,
+              49.34,
+              54.3
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              74.87,
+              95.13,
+              47.76,
+              53.15
+            ],
+            [
+              81.72,
+              95.14,
+              47.47,
+              53.8
+            ],
+            [
+              79.8,
+              95.35,
+              48.95,
+              53.93
+            ]
+          ]
+        }
+      },
+      "modular_ablation": {},
+      "alpha_sensitivity": {},
+      "elapsed_sec": 60.11
+    },
+    "btad/03": {
+      "dataset": "btad",
+      "category": "03",
+      "fewshot": {
+        "1-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              98.43,
+              97.98,
+              34.74,
+              92.33
+            ],
+            [
+              98.65,
+              98.33,
+              36.85,
+              94.04
+            ],
+            [
+              99.12,
+              98.29,
+              36.14,
+              93.64
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              97.88,
+              97.85,
+              35.12,
+              91.84
+            ],
+            [
+              98.6,
+              98.24,
+              37.64,
+              93.61
+            ],
+            [
+              98.99,
+              97.97,
+              35.78,
+              92.52
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              99.39,
+              98.8,
+              40.6,
+              95.48
+            ],
+            [
+              99.37,
+              98.87,
+              38.25,
+              95.81
+            ],
+            [
+              99.29,
+              98.84,
+              40.14,
+              95.68
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              98.8,
+              98.68,
+              40.19,
+              95.0
+            ],
+            [
+              99.36,
+              98.79,
+              38.73,
+              95.47
+            ],
+            [
+              99.3,
+              98.73,
+              40.25,
+              95.12
+            ]
+          ]
+        },
+        "2-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              98.15,
+              98.38,
+              41.31,
+              93.99
+            ],
+            [
+              98.99,
+              98.57,
+              40.11,
+              94.54
+            ],
+            [
+              98.82,
+              98.73,
+              40.46,
+              95.24
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              96.63,
+              98.2,
+              40.84,
+              93.33
+            ],
+            [
+              98.86,
+              98.46,
+              40.43,
+              94.03
+            ],
+            [
+              98.56,
+              98.56,
+              41.32,
+              94.6
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              98.6,
+              98.95,
+              45.81,
+              96.01
+            ],
+            [
+              99.16,
+              99.01,
+              43.82,
+              96.08
+            ],
+            [
+              99.37,
+              99.09,
+              44.57,
+              96.56
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              97.36,
+              98.86,
+              45.09,
+              95.59
+            ],
+            [
+              99.23,
+              98.9,
+              43.75,
+              95.68
+            ],
+            [
+              99.25,
+              99.01,
+              44.92,
+              96.17
+            ]
+          ]
+        },
+        "4-shot": {
+          "Edge_Base_ResNet18": [
+            [
+              99.06,
+              98.91,
+              40.52,
+              95.67
+            ],
+            [
+              98.95,
+              98.68,
+              40.94,
+              95.16
+            ],
+            [
+              98.36,
+              98.86,
+              44.06,
+              95.63
+            ]
+          ],
+          "RI_SpecAD_ResNet18": [
+            [
+              98.98,
+              98.84,
+              41.16,
+              95.3
+            ],
+            [
+              98.84,
+              98.59,
+              41.44,
+              94.82
+            ],
+            [
+              97.55,
+              98.76,
+              43.83,
+              95.19
+            ]
+          ],
+          "Edge_Base_ResNet18_RotAug": [
+            [
+              99.37,
+              99.28,
+              44.52,
+              97.08
+            ],
+            [
+              99.24,
+              99.1,
+              45.07,
+              96.51
+            ],
+            [
+              99.66,
+              99.3,
+              47.95,
+              97.27
+            ]
+          ],
+          "RI_SpecAD_ResNet18_RotAug": [
+            [
+              99.34,
+              99.22,
+              44.54,
+              96.79
+            ],
+            [
+              99.14,
+              99.03,
+              45.47,
+              96.26
+            ],
+            [
+              99.32,
+              99.25,
+              47.93,
+              97.05
+            ]
+          ]
+        }
+      },
+      "modular_ablation": {},
+      "alpha_sensitivity": {},
+      "elapsed_sec": 71.61
+    }
+  },
+  "peak_vram_mb": 1504.8,
+  "elapsed_sec": 1270.16
+}

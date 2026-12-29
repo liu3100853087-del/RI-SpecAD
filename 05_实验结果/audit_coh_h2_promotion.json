@@ -1,0 +1,3140 @@
+{
+  "experiment": "Coh_H2_full_promotion_audit",
+  "formula": "alpha_c = 0.60 * (S_sp * H_intra)^2, gamma = 4.0",
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "math_audits": {
+    "d4_invariance_and_equivariance": {
+      "h_intra_feature_grid_max_abs_diff": 0.0,
+      "s_sp_feature_grid_max_abs_diff": 1.895e-07,
+      "alpha_coh_h2_feature_grid_max_abs_diff": 7.51e-08,
+      "opt_worst_rel_l2_err": 7.341e-05,
+      "opt_worst_cos_sim": 1.0,
+      "passed_d4": true,
+      "per_d4": {
+        "rot_90": {
+          "opt_rel_l2_err": 7.341e-05,
+          "opt_cos_sim": 1.0,
+          "alpha_abs_diff": 7.51e-08
+        },
+        "rot_180": {
+          "opt_rel_l2_err": 3.009e-05,
+          "opt_cos_sim": 1.0,
+          "alpha_abs_diff": 0.0
+        },
+        "rot_270": {
+          "opt_rel_l2_err": 2.541e-05,
+          "opt_cos_sim": 1.0,
+          "alpha_abs_diff": 7.51e-08
+        },
+        "hflip": {
+          "opt_rel_l2_err": 1.641e-05,
+          "opt_cos_sim": 1.0,
+          "alpha_abs_diff": 0.0
+        },
+        "hflip_rot90": {
+          "opt_rel_l2_err": 3.508e-05,
+          "opt_cos_sim": 1.0,
+          "alpha_abs_diff": 7.51e-08
+        },
+        "hflip_rot180": {
+          "opt_rel_l2_err": 3.961e-05,
+          "opt_cos_sim": 1.0,
+          "alpha_abs_diff": 0.0
+        },
+        "hflip_rot270": {
+          "opt_rel_l2_err": 5.993e-05,
+          "opt_cos_sim": 1.0,
+          "alpha_abs_diff": 7.51e-08
+        }
+      }
+    },
+    "differential_leakage_probe": {
+      "max_diff_sigma_base": 0.0,
+      "max_diff_s_sp": 0.0,
+      "max_diff_h_intra": 0.0,
+      "max_diff_alpha_c": 0.0,
+      "max_diff_bank": 0.0,
+      "max_diff_other_test_scores": 0.0,
+      "max_diff_other_test_maps": 0.0,
+      "perturbed_sample0_score_delta": 0.128835,
+      "passed": true
+    }
+  },
+  "clean_macro": {
+    "Overall_24": {
+      "Edge_Base_ResNet18": {
+        "image_auroc": 93.31,
+        "pixel_auroc": 96.96,
+        "pixel_ap": 47.64,
+        "aupro_30": 87.39
+      },
+      "RI_SpecAD_v2_ResNet18": {
+        "image_auroc": 93.7,
+        "pixel_auroc": 96.96,
+        "pixel_ap": 48.32,
+        "aupro_30": 87.37
+      },
+      "Coh_H2_ResNet18": {
+        "image_auroc": 94.29,
+        "pixel_auroc": 97.0,
+        "pixel_ap": 48.43,
+        "aupro_30": 87.61
+      },
+      "Edge_Base_MobileNetV3": {
+        "image_auroc": 89.94,
+        "pixel_auroc": 96.29,
+        "pixel_ap": 48.98,
+        "aupro_30": 84.78
+      },
+      "RI_SpecAD_v2_MobileNetV3": {
+        "image_auroc": 90.81,
+        "pixel_auroc": 96.6,
+        "pixel_ap": 49.28,
+        "aupro_30": 85.4
+      },
+      "Coh_H2_MobileNetV3": {
+        "image_auroc": 90.1,
+        "pixel_auroc": 96.63,
+        "pixel_ap": 49.45,
+        "aupro_30": 85.6
+      }
+    },
+    "Overall_18": {
+      "Edge_Base_ResNet18": {
+        "image_auroc": 94.08,
+        "pixel_auroc": 96.99,
+        "pixel_ap": 52.03,
+        "aupro_30": 87.29
+      },
+      "RI_SpecAD_v2_ResNet18": {
+        "image_auroc": 94.65,
+        "pixel_auroc": 97.06,
+        "pixel_ap": 52.85,
+        "aupro_30": 87.43
+      },
+      "Coh_H2_ResNet18": {
+        "image_auroc": 94.93,
+        "pixel_auroc": 97.04,
+        "pixel_ap": 52.89,
+        "aupro_30": 87.58
+      },
+      "Edge_Base_MobileNetV3": {
+        "image_auroc": 91.4,
+        "pixel_auroc": 96.63,
+        "pixel_ap": 55.1,
+        "aupro_30": 85.12
+      },
+      "RI_SpecAD_v2_MobileNetV3": {
+        "image_auroc": 92.14,
+        "pixel_auroc": 97.02,
+        "pixel_ap": 55.68,
+        "aupro_30": 86.02
+      },
+      "Coh_H2_MobileNetV3": {
+        "image_auroc": 91.67,
+        "pixel_auroc": 97.06,
+        "pixel_ap": 55.68,
+        "aupro_30": 86.19
+      }
+    },
+    "MVTec_All_15": {
+      "Edge_Base_ResNet18": {
+        "image_auroc": 94.14,
+        "pixel_auroc": 96.92,
+        "pixel_ap": 51.22,
+        "aupro_30": 90.03
+      },
+      "RI_SpecAD_v2_ResNet18": {
+        "image_auroc": 94.83,
+        "pixel_auroc": 97.0,
+        "pixel_ap": 52.19,
+        "aupro_30": 90.25
+      },
+      "Coh_H2_ResNet18": {
+        "image_auroc": 95.33,
+        "pixel_auroc": 96.98,
+        "pixel_ap": 52.18,
+        "aupro_30": 90.44
+      },
+      "Edge_Base_MobileNetV3": {
+        "image_auroc": 91.34,
+        "pixel_auroc": 96.51,
+        "pixel_ap": 54.3,
+        "aupro_30": 87.77
+      },
+      "RI_SpecAD_v2_MobileNetV3": {
+        "image_auroc": 92.15,
+        "pixel_auroc": 96.98,
+        "pixel_ap": 55.0,
+        "aupro_30": 88.9
+      },
+      "Coh_H2_MobileNetV3": {
+        "image_auroc": 91.59,
+        "pixel_auroc": 97.02,
+        "pixel_ap": 54.99,
+        "aupro_30": 89.07
+      }
+    },
+    "MVTec_Textures_5": {
+      "Edge_Base_ResNet18": {
+        "image_auroc": 93.04,
+        "pixel_auroc": 96.96,
+        "pixel_ap": 46.23,
+        "aupro_30": 91.05
+      },
+      "RI_SpecAD_v2_ResNet18": {
+        "image_auroc": 95.66,
+        "pixel_auroc": 97.42,
+        "pixel_ap": 49.36,
+        "aupro_30": 92.63
+      },
+      "Coh_H2_ResNet18": {
+        "image_auroc": 95.58,
+        "pixel_auroc": 97.31,
+        "pixel_ap": 48.98,
+        "aupro_30": 92.61
+      },
+      "Edge_Base_MobileNetV3": {
+        "image_auroc": 87.2,
+        "pixel_auroc": 95.78,
+        "pixel_ap": 52.03,
+        "aupro_30": 85.1
+      },
+      "RI_SpecAD_v2_MobileNetV3": {
+        "image_auroc": 89.88,
+        "pixel_auroc": 97.19,
+        "pixel_ap": 54.15,
+        "aupro_30": 88.32
+      },
+      "Coh_H2_MobileNetV3": {
+        "image_auroc": 89.03,
+        "pixel_auroc": 97.17,
+        "pixel_ap": 53.87,
+        "aupro_30": 88.17
+      }
+    },
+    "MVTec_Objects_10": {
+      "Edge_Base_ResNet18": {
+        "image_auroc": 94.69,
+        "pixel_auroc": 96.9,
+        "pixel_ap": 53.71,
+        "aupro_30": 89.51
+      },
+      "RI_SpecAD_v2_ResNet18": {
+        "image_auroc": 94.41,
+        "pixel_auroc": 96.79,
+        "pixel_ap": 53.6,
+        "aupro_30": 89.06
+      },
+      "Coh_H2_ResNet18": {
+        "image_auroc": 95.21,
+        "pixel_auroc": 96.81,
+        "pixel_ap": 53.78,
+        "aupro_30": 89.35
+      },
+      "Edge_Base_MobileNetV3": {
+        "image_auroc": 93.42,
+        "pixel_auroc": 96.87,
+        "pixel_ap": 55.44,
+        "aupro_30": 89.11
+      },
+      "RI_SpecAD_v2_MobileNetV3": {
+        "image_auroc": 93.29,
+        "pixel_auroc": 96.87,
+        "pixel_ap": 55.42,
+        "aupro_30": 89.19
+      },
+      "Coh_H2_MobileNetV3": {
+        "image_auroc": 92.87,
+        "pixel_auroc": 96.94,
+        "pixel_ap": 55.56,
+        "aupro_30": 89.52
+      }
+    },
+    "BTAD_All_3": {
+      "Edge_Base_ResNet18": {
+        "image_auroc": 93.79,
+        "pixel_auroc": 97.36,
+        "pixel_ap": 56.11,
+        "aupro_30": 73.6
+      },
+      "RI_SpecAD_v2_ResNet18": {
+        "image_auroc": 93.79,
+        "pixel_auroc": 97.32,
+        "pixel_ap": 56.15,
+        "aupro_30": 73.3
+      },
+      "Coh_H2_ResNet18": {
+        "image_auroc": 92.92,
+        "pixel_auroc": 97.33,
+        "pixel_ap": 56.46,
+        "aupro_30": 73.32
+      },
+      "Edge_Base_MobileNetV3": {
+        "image_auroc": 91.66,
+        "pixel_auroc": 97.26,
+        "pixel_ap": 59.08,
+        "aupro_30": 71.84
+      },
+      "RI_SpecAD_v2_MobileNetV3": {
+        "image_auroc": 92.08,
+        "pixel_auroc": 97.22,
+        "pixel_ap": 59.09,
+        "aupro_30": 71.63
+      },
+      "Coh_H2_MobileNetV3": {
+        "image_auroc": 92.07,
+        "pixel_auroc": 97.26,
+        "pixel_ap": 59.13,
+        "aupro_30": 71.8
+      }
+    },
+    "MPDD_6": {
+      "Edge_Base_ResNet18": {
+        "image_auroc": 91.0,
+        "pixel_auroc": 96.88,
+        "pixel_ap": 34.45,
+        "aupro_30": 87.69
+      },
+      "RI_SpecAD_v2_ResNet18": {
+        "image_auroc": 90.84,
+        "pixel_auroc": 96.69,
+        "pixel_ap": 34.73,
+        "aupro_30": 87.2
+      },
+      "Coh_H2_ResNet18": {
+        "image_auroc": 92.36,
+        "pixel_auroc": 96.88,
+        "pixel_ap": 35.04,
+        "aupro_30": 87.69
+      },
+      "Edge_Base_MobileNetV3": {
+        "image_auroc": 85.58,
+        "pixel_auroc": 95.25,
+        "pixel_ap": 30.63,
+        "aupro_30": 83.75
+      },
+      "RI_SpecAD_v2_MobileNetV3": {
+        "image_auroc": 86.8,
+        "pixel_auroc": 95.35,
+        "pixel_ap": 30.09,
+        "aupro_30": 83.52
+      },
+      "Coh_H2_MobileNetV3": {
+        "image_auroc": 85.39,
+        "pixel_auroc": 95.37,
+        "pixel_ap": 30.77,
+        "aupro_30": 83.82
+      }
+    },
+    "Screw_1": {
+      "Edge_Base_ResNet18": {
+        "image_auroc": 79.32,
+        "pixel_auroc": 94.88,
+        "pixel_ap": 14.85,
+        "aupro_30": 82.27
+      },
+      "RI_SpecAD_v2_ResNet18": {
+        "image_auroc": 76.88,
+        "pixel_auroc": 93.9,
+        "pixel_ap": 12.24,
+        "aupro_30": 80.13
+      },
+      "Coh_H2_ResNet18": {
+        "image_auroc": 84.61,
+        "pixel_auroc": 94.42,
+        "pixel_ap": 15.22,
+        "aupro_30": 81.31
+      },
+      "Edge_Base_MobileNetV3": {
+        "image_auroc": 77.35,
+        "pixel_auroc": 97.11,
+        "pixel_ap": 18.84,
+        "aupro_30": 86.63
+      },
+      "RI_SpecAD_v2_MobileNetV3": {
+        "image_auroc": 77.62,
+        "pixel_auroc": 96.69,
+        "pixel_ap": 17.5,
+        "aupro_30": 84.93
+      },
+      "Coh_H2_MobileNetV3": {
+        "image_auroc": 74.4,
+        "pixel_auroc": 96.91,
+        "pixel_ap": 18.78,
+        "aupro_30": 87.49
+      }
+    }
+  },
+  "clean_wilcoxon": {
+    "Overall_24": {
+      "Coh_H2_ResNet18_vs_Edge_Base_ResNet18": {
+        "image_auroc": {
+          "mean_diff": 0.977,
+          "p_value": 0.23223,
+          "wins": 11,
+          "ties": 4,
+          "losses": 9
+        },
+        "pixel_auroc": {
+          "mean_diff": 0.033,
+          "p_value": 0.38059,
+          "wins": 9,
+          "ties": 2,
+          "losses": 13
+        },
+        "pixel_ap": {
+          "mean_diff": 0.792,
+          "p_value": 0.05741,
+          "wins": 15,
+          "ties": 0,
+          "losses": 9
+        },
+        "aupro_30": {
+          "mean_diff": 0.222,
+          "p_value": 0.44036,
+          "wins": 8,
+          "ties": 0,
+          "losses": 16
+        }
+      },
+      "Coh_H2_ResNet18_vs_RI_SpecAD_v2_ResNet18": {
+        "image_auroc": {
+          "mean_diff": 0.589,
+          "p_value": 0.49788,
+          "wins": 11,
+          "ties": 3,
+          "losses": 10
+        },
+        "pixel_auroc": {
+          "mean_diff": 0.033,
+          "p_value": 0.95533,
+          "wins": 9,
+          "ties": 4,
+          "losses": 11
+        },
+        "pixel_ap": {
+          "mean_diff": 0.109,
+          "p_value": 0.85518,
+          "wins": 10,
+          "ties": 1,
+          "losses": 13
+        },
+        "aupro_30": {
+          "mean_diff": 0.239,
+          "p_value": 0.36956,
+          "wins": 12,
+          "ties": 1,
+          "losses": 11
+        }
+      },
+      "Coh_H2_MobileNetV3_vs_Edge_Base_MobileNetV3": {
+        "image_auroc": {
+          "mean_diff": 0.158,
+          "p_value": 0.71514,
+          "wins": 8,
+          "ties": 3,
+          "losses": 13
+        },
+        "pixel_auroc": {
+          "mean_diff": 0.347,
+          "p_value": 0.06137,
+          "wins": 16,
+          "ties": 1,
+          "losses": 7
+        },
+        "pixel_ap": {
+          "mean_diff": 0.473,
+          "p_value": 0.00514,
+          "wins": 17,
+          "ties": 1,
+          "losses": 6
+        },
+        "aupro_30": {
+          "mean_diff": 0.822,
+          "p_value": 0.09436,
+          "wins": 17,
+          "ties": 1,
+          "losses": 6
+        }
+      },
+      "Coh_H2_MobileNetV3_vs_RI_SpecAD_v2_MobileNetV3": {
+        "image_auroc": {
+          "mean_diff": -0.705,
+          "p_value": 0.01171,
+          "wins": 5,
+          "ties": 3,
+          "losses": 16
+        },
+        "pixel_auroc": {
+          "mean_diff": 0.033,
+          "p_value": 0.37177,
+          "wins": 14,
+          "ties": 2,
+          "losses": 8
+        },
+        "pixel_ap": {
+          "mean_diff": 0.17,
+          "p_value": 0.83337,
+          "wins": 13,
+          "ties": 0,
+          "losses": 11
+        },
+        "aupro_30": {
+          "mean_diff": 0.2,
+          "p_value": 0.44698,
+          "wins": 11,
+          "ties": 1,
+          "losses": 12
+        }
+      }
+    },
+    "Overall_18": {
+      "Coh_H2_ResNet18_vs_Edge_Base_ResNet18": {
+        "image_auroc": {
+          "mean_diff": 0.847,
+          "p_value": 0.77643,
+          "wins": 7,
+          "ties": 3,
+          "losses": 8
+        },
+        "pixel_auroc": {
+          "mean_diff": 0.041,
+          "p_value": 0.26581,
+          "wins": 7,
+          "ties": 1,
+          "losses": 10
+        },
+        "pixel_ap": {
+          "mean_diff": 0.859,
+          "p_value": 0.01304,
+          "wins": 13,
+          "ties": 0,
+          "losses": 5
+        },
+        "aupro_30": {
+          "mean_diff": 0.296,
+          "p_value": 0.39553,
+          "wins": 6,
+          "ties": 0,
+          "losses": 12
+        }
+      },
+      "Coh_H2_ResNet18_vs_RI_SpecAD_v2_ResNet18": {
+        "image_auroc": {
+          "mean_diff": 0.277,
+          "p_value": 0.60509,
+          "wins": 7,
+          "ties": 2,
+          "losses": 9
+        },
+        "pixel_auroc": {
+          "mean_diff": -0.021,
+          "p_value": 0.1769,
+          "wins": 4,
+          "ties": 4,
+          "losses": 10
+        },
+        "pixel_ap": {
+          "mean_diff": 0.044,
+          "p_value": 0.52266,
+          "wins": 6,
+          "ties": 1,
+          "losses": 11
+        },
+        "aupro_30": {
+          "mean_diff": 0.155,
+          "p_value": 0.4776,
+          "wins": 9,
+          "ties": 1,
+          "losses": 8
+        }
+      },
+      "Coh_H2_MobileNetV3_vs_Edge_Base_MobileNetV3": {
+        "image_auroc": {
+          "mean_diff": 0.274,
+          "p_value": 0.56949,
+          "wins": 5,
+          "ties": 2,
+          "losses": 11
+        },
+        "pixel_auroc": {
+          "mean_diff": 0.423,
+          "p_value": 0.04177,
+          "wins": 12,
+          "ties": 1,
+          "losses": 5
+        },
+        "pixel_ap": {
+          "mean_diff": 0.585,
+          "p_value": 0.00649,
+          "wins": 13,
+          "ties": 1,
+          "losses": 4
+        },
+        "aupro_30": {
+          "mean_diff": 1.074,
+          "p_value": 0.07587,
+          "wins": 13,
+          "ties": 1,
+          "losses": 4
+        }
+      },
+      "Coh_H2_MobileNetV3_vs_RI_SpecAD_v2_MobileNetV3": {
+        "image_auroc": {
+          "mean_diff": -0.471,
+          "p_value": 0.07853,
+          "wins": 4,
+          "ties": 2,
+          "losses": 12
+        },
+        "pixel_auroc": {
+          "mean_diff": 0.038,
+          "p_value": 0.3386,
+          "wins": 10,
+          "ties": 2,
+          "losses": 6
+        },
+        "pixel_ap": {
+          "mean_diff": 0.001,
+          "p_value": 0.83173,
+          "wins": 9,
+          "ties": 0,
+          "losses": 9
+        },
+        "aupro_30": {
+          "mean_diff": 0.17,
+          "p_value": 0.3811,
+          "wins": 9,
+          "ties": 1,
+          "losses": 8
+        }
+      }
+    },
+    "MVTec_Textures_5": {
+      "Coh_H2_ResNet18_vs_Edge_Base_ResNet18": {
+        "image_auroc": {
+          "mean_diff": 2.536,
+          "p_value": 0.3125,
+          "wins": 4,
+          "ties": 0,
+          "losses": 1
+        },
+        "pixel_auroc": {
+          "mean_diff": 0.352,
+          "p_value": 0.3125,
+          "wins": 4,
+          "ties": 0,
+          "losses": 1
+        },
+        "pixel_ap": {
+          "mean_diff": 2.75,
+          "p_value": 0.0625,
+          "wins": 5,
+          "ties": 0,
+          "losses": 0
+        },
+        "aupro_30": {
+          "mean_diff": 1.56,
+          "p_value": 0.5,
+          "wins": 3,
+          "ties": 0,
+          "losses": 2
+        }
+      },
+      "Coh_H2_ResNet18_vs_RI_SpecAD_v2_ResNet18": {
+        "image_auroc": {
+          "mean_diff": -0.08,
+          "p_value": 0.625,
+          "wins": 2,
+          "ties": 0,
+          "losses": 3
+        },
+        "pixel_auroc": {
+          "mean_diff": -0.11,
+          "p_value": 0.125,
+          "wins": 0,
+          "ties": 1,
+          "losses": 4
+        },
+        "pixel_ap": {
+          "mean_diff": -0.384,
+          "p_value": 0.0625,
+          "wins": 0,
+          "ties": 0,
+          "losses": 5
+        },
+        "aupro_30": {
+          "mean_diff": -0.026,
+          "p_value": 0.8125,
+          "wins": 2,
+          "ties": 0,
+          "losses": 3
+        }
+      },
+      "Coh_H2_MobileNetV3_vs_Edge_Base_MobileNetV3": {
+        "image_auroc": {
+          "mean_diff": 1.832,
+          "p_value": 0.8125,
+          "wins": 2,
+          "ties": 0,
+          "losses": 3
+        },
+        "pixel_auroc": {
+          "mean_diff": 1.388,
+          "p_value": 0.125,
+          "wins": 4,
+          "ties": 0,
+          "losses": 1
+        },
+        "pixel_ap": {
+          "mean_diff": 1.836,
+          "p_value": 0.0625,
+          "wins": 5,
+          "ties": 0,
+          "losses": 0
+        },
+        "aupro_30": {
+          "mean_diff": 3.068,
+          "p_value": 0.4375,
+          "wins": 4,
+          "ties": 0,
+          "losses": 1
+        }
+      },
+      "Coh_H2_MobileNetV3_vs_RI_SpecAD_v2_MobileNetV3": {
+        "image_auroc": {
+          "mean_diff": -0.854,
+          "p_value": 0.125,
+          "wins": 0,
+          "ties": 1,
+          "losses": 4
+        },
+        "pixel_auroc": {
+          "mean_diff": -0.026,
+          "p_value": 0.625,
+          "wins": 1,
+          "ties": 1,
+          "losses": 3
+        },
+        "pixel_ap": {
+          "mean_diff": -0.288,
+          "p_value": 0.3125,
+          "wins": 2,
+          "ties": 0,
+          "losses": 3
+        },
+        "aupro_30": {
+          "mean_diff": -0.146,
+          "p_value": 0.375,
+          "wins": 1,
+          "ties": 1,
+          "losses": 3
+        }
+      }
+    },
+    "MPDD_6": {
+      "Coh_H2_ResNet18_vs_Edge_Base_ResNet18": {
+        "image_auroc": {
+          "mean_diff": 1.368,
+          "p_value": 0.1875,
+          "wins": 4,
+          "ties": 1,
+          "losses": 1
+        },
+        "pixel_auroc": {
+          "mean_diff": 0.007,
+          "p_value": 1.0,
+          "wins": 2,
+          "ties": 1,
+          "losses": 3
+        },
+        "pixel_ap": {
+          "mean_diff": 0.592,
+          "p_value": 1.0,
+          "wins": 2,
+          "ties": 0,
+          "losses": 4
+        },
+        "aupro_30": {
+          "mean_diff": 0.002,
+          "p_value": 0.84375,
+          "wins": 2,
+          "ties": 0,
+          "losses": 4
+        }
+      },
+      "Coh_H2_ResNet18_vs_RI_SpecAD_v2_ResNet18": {
+        "image_auroc": {
+          "mean_diff": 1.527,
+          "p_value": 0.125,
+          "wins": 4,
+          "ties": 1,
+          "losses": 1
+        },
+        "pixel_auroc": {
+          "mean_diff": 0.192,
+          "p_value": 0.21875,
+          "wins": 5,
+          "ties": 0,
+          "losses": 1
+        },
+        "pixel_ap": {
+          "mean_diff": 0.303,
+          "p_value": 0.6875,
+          "wins": 4,
+          "ties": 0,
+          "losses": 2
+        },
+        "aupro_30": {
+          "mean_diff": 0.49,
+          "p_value": 0.5625,
+          "wins": 3,
+          "ties": 0,
+          "losses": 3
+        }
+      },
+      "Coh_H2_MobileNetV3_vs_Edge_Base_MobileNetV3": {
+        "image_auroc": {
+          "mean_diff": -0.192,
+          "p_value": 1.0,
+          "wins": 3,
+          "ties": 1,
+          "losses": 2
+        },
+        "pixel_auroc": {
+          "mean_diff": 0.118,
+          "p_value": 0.84375,
+          "wins": 4,
+          "ties": 0,
+          "losses": 2
+        },
+        "pixel_ap": {
+          "mean_diff": 0.137,
+          "p_value": 0.5625,
+          "wins": 4,
+          "ties": 0,
+          "losses": 2
+        },
+        "aupro_30": {
+          "mean_diff": 0.067,
+          "p_value": 0.84375,
+          "wins": 4,
+          "ties": 0,
+          "losses": 2
+        }
+      },
+      "Coh_H2_MobileNetV3_vs_RI_SpecAD_v2_MobileNetV3": {
+        "image_auroc": {
+          "mean_diff": -1.408,
+          "p_value": 0.125,
+          "wins": 1,
+          "ties": 1,
+          "losses": 4
+        },
+        "pixel_auroc": {
+          "mean_diff": 0.018,
+          "p_value": 0.84375,
+          "wins": 4,
+          "ties": 0,
+          "losses": 2
+        },
+        "pixel_ap": {
+          "mean_diff": 0.678,
+          "p_value": 0.5625,
+          "wins": 4,
+          "ties": 0,
+          "losses": 2
+        },
+        "aupro_30": {
+          "mean_diff": 0.292,
+          "p_value": 0.84375,
+          "wins": 2,
+          "ties": 0,
+          "losses": 4
+        }
+      }
+    }
+  },
+  "degradation_macro": {
+    "Overall_18": {
+      "clean": {
+        "Edge_Base_ResNet18": {
+          "image_auroc": 94.08,
+          "pixel_auroc": 96.99,
+          "pixel_ap": 52.03,
+          "aupro_30": 87.29
+        },
+        "RI_SpecAD_v2_ResNet18": {
+          "image_auroc": 94.65,
+          "pixel_auroc": 97.06,
+          "pixel_ap": 52.85,
+          "aupro_30": 87.43
+        },
+        "Coh_H2_ResNet18": {
+          "image_auroc": 94.93,
+          "pixel_auroc": 97.04,
+          "pixel_ap": 52.89,
+          "aupro_30": 87.58
+        },
+        "Edge_Base_MobileNetV3": {
+          "image_auroc": 91.4,
+          "pixel_auroc": 96.63,
+          "pixel_ap": 55.1,
+          "aupro_30": 85.12
+        },
+        "RI_SpecAD_v2_MobileNetV3": {
+          "image_auroc": 92.14,
+          "pixel_auroc": 97.02,
+          "pixel_ap": 55.68,
+          "aupro_30": 86.02
+        },
+        "Coh_H2_MobileNetV3": {
+          "image_auroc": 91.67,
+          "pixel_auroc": 97.06,
+          "pixel_ap": 55.68,
+          "aupro_30": 86.19
+        }
+      },
+      "specular_glare": {
+        "Edge_Base_ResNet18": {
+          "image_auroc": 81.69,
+          "pixel_auroc": 90.39,
+          "pixel_ap": 39.12,
+          "aupro_30": 69.96
+        },
+        "RI_SpecAD_v2_ResNet18": {
+          "image_auroc": 82.93,
+          "pixel_auroc": 90.24,
+          "pixel_ap": 39.74,
+          "aupro_30": 69.88
+        },
+        "Coh_H2_ResNet18": {
+          "image_auroc": 83.09,
+          "pixel_auroc": 90.38,
+          "pixel_ap": 39.72,
+          "aupro_30": 70.04
+        },
+        "Edge_Base_MobileNetV3": {
+          "image_auroc": 78.04,
+          "pixel_auroc": 88.84,
+          "pixel_ap": 35.58,
+          "aupro_30": 62.51
+        },
+        "RI_SpecAD_v2_MobileNetV3": {
+          "image_auroc": 78.35,
+          "pixel_auroc": 88.94,
+          "pixel_ap": 35.63,
+          "aupro_30": 62.73
+        },
+        "Coh_H2_MobileNetV3": {
+          "image_auroc": 77.7,
+          "pixel_auroc": 89.01,
+          "pixel_ap": 35.55,
+          "aupro_30": 62.78
+        }
+      },
+      "defocus_blur": {
+        "Edge_Base_ResNet18": {
+          "image_auroc": 88.42,
+          "pixel_auroc": 94.52,
+          "pixel_ap": 47.28,
+          "aupro_30": 79.76
+        },
+        "RI_SpecAD_v2_ResNet18": {
+          "image_auroc": 88.99,
+          "pixel_auroc": 94.24,
+          "pixel_ap": 48.21,
+          "aupro_30": 79.5
+        },
+        "Coh_H2_ResNet18": {
+          "image_auroc": 89.29,
+          "pixel_auroc": 94.31,
+          "pixel_ap": 48.13,
+          "aupro_30": 79.63
+        },
+        "Edge_Base_MobileNetV3": {
+          "image_auroc": 83.18,
+          "pixel_auroc": 89.94,
+          "pixel_ap": 44.41,
+          "aupro_30": 69.4
+        },
+        "RI_SpecAD_v2_MobileNetV3": {
+          "image_auroc": 82.94,
+          "pixel_auroc": 90.0,
+          "pixel_ap": 44.83,
+          "aupro_30": 69.1
+        },
+        "Coh_H2_MobileNetV3": {
+          "image_auroc": 83.09,
+          "pixel_auroc": 90.01,
+          "pixel_ap": 44.71,
+          "aupro_30": 69.43
+        }
+      },
+      "sensor_noise": {
+        "Edge_Base_ResNet18": {
+          "image_auroc": 81.37,
+          "pixel_auroc": 87.76,
+          "pixel_ap": 36.83,
+          "aupro_30": 63.9
+        },
+        "RI_SpecAD_v2_ResNet18": {
+          "image_auroc": 80.42,
+          "pixel_auroc": 87.57,
+          "pixel_ap": 36.92,
+          "aupro_30": 63.82
+        },
+        "Coh_H2_ResNet18": {
+          "image_auroc": 80.44,
+          "pixel_auroc": 87.59,
+          "pixel_ap": 36.84,
+          "aupro_30": 63.93
+        },
+        "Edge_Base_MobileNetV3": {
+          "image_auroc": 70.58,
+          "pixel_auroc": 76.44,
+          "pixel_ap": 28.2,
+          "aupro_30": 46.4
+        },
+        "RI_SpecAD_v2_MobileNetV3": {
+          "image_auroc": 70.46,
+          "pixel_auroc": 76.23,
+          "pixel_ap": 28.35,
+          "aupro_30": 46.28
+        },
+        "Coh_H2_MobileNetV3": {
+          "image_auroc": 70.19,
+          "pixel_auroc": 76.58,
+          "pixel_ap": 28.23,
+          "aupro_30": 46.57
+        }
+      }
+    },
+    "MVTec_Textures_5": {
+      "clean": {
+        "Edge_Base_ResNet18": {
+          "image_auroc": 93.04,
+          "pixel_auroc": 96.96,
+          "pixel_ap": 46.23,
+          "aupro_30": 91.05
+        },
+        "RI_SpecAD_v2_ResNet18": {
+          "image_auroc": 95.66,
+          "pixel_auroc": 97.42,
+          "pixel_ap": 49.36,
+          "aupro_30": 92.63
+        },
+        "Coh_H2_ResNet18": {
+          "image_auroc": 95.58,
+          "pixel_auroc": 97.31,
+          "pixel_ap": 48.98,
+          "aupro_30": 92.61
+        },
+        "Edge_Base_MobileNetV3": {
+          "image_auroc": 87.2,
+          "pixel_auroc": 95.78,
+          "pixel_ap": 52.03,
+          "aupro_30": 85.1
+        },
+        "RI_SpecAD_v2_MobileNetV3": {
+          "image_auroc": 89.88,
+          "pixel_auroc": 97.19,
+          "pixel_ap": 54.15,
+          "aupro_30": 88.32
+        },
+        "Coh_H2_MobileNetV3": {
+          "image_auroc": 89.03,
+          "pixel_auroc": 97.17,
+          "pixel_ap": 53.87,
+          "aupro_30": 88.17
+        }
+      },
+      "specular_glare": {
+        "Edge_Base_ResNet18": {
+          "image_auroc": 90.97,
+          "pixel_auroc": 96.21,
+          "pixel_ap": 44.03,
+          "aupro_30": 87.92
+        },
+        "RI_SpecAD_v2_ResNet18": {
+          "image_auroc": 93.2,
+          "pixel_auroc": 96.46,
+          "pixel_ap": 46.0,
+          "aupro_30": 88.96
+        },
+        "Coh_H2_ResNet18": {
+          "image_auroc": 93.39,
+          "pixel_auroc": 96.39,
+          "pixel_ap": 45.94,
+          "aupro_30": 89.01
+        },
+        "Edge_Base_MobileNetV3": {
+          "image_auroc": 85.42,
+          "pixel_auroc": 93.0,
+          "pixel_ap": 45.74,
+          "aupro_30": 75.57
+        },
+        "RI_SpecAD_v2_MobileNetV3": {
+          "image_auroc": 85.86,
+          "pixel_auroc": 94.42,
+          "pixel_ap": 46.26,
+          "aupro_30": 78.24
+        },
+        "Coh_H2_MobileNetV3": {
+          "image_auroc": 85.97,
+          "pixel_auroc": 94.34,
+          "pixel_ap": 46.03,
+          "aupro_30": 77.99
+        }
+      },
+      "defocus_blur": {
+        "Edge_Base_ResNet18": {
+          "image_auroc": 87.68,
+          "pixel_auroc": 93.37,
+          "pixel_ap": 42.48,
+          "aupro_30": 80.17
+        },
+        "RI_SpecAD_v2_ResNet18": {
+          "image_auroc": 88.6,
+          "pixel_auroc": 93.24,
+          "pixel_ap": 45.27,
+          "aupro_30": 80.31
+        },
+        "Coh_H2_ResNet18": {
+          "image_auroc": 88.14,
+          "pixel_auroc": 93.34,
+          "pixel_ap": 44.82,
+          "aupro_30": 80.3
+        },
+        "Edge_Base_MobileNetV3": {
+          "image_auroc": 84.82,
+          "pixel_auroc": 90.84,
+          "pixel_ap": 47.57,
+          "aupro_30": 74.1
+        },
+        "RI_SpecAD_v2_MobileNetV3": {
+          "image_auroc": 84.77,
+          "pixel_auroc": 91.08,
+          "pixel_ap": 48.03,
+          "aupro_30": 74.35
+        },
+        "Coh_H2_MobileNetV3": {
+          "image_auroc": 85.83,
+          "pixel_auroc": 90.89,
+          "pixel_ap": 47.74,
+          "aupro_30": 74.31
+        }
+      },
+      "sensor_noise": {
+        "Edge_Base_ResNet18": {
+          "image_auroc": 86.47,
+          "pixel_auroc": 94.03,
+          "pixel_ap": 39.88,
+          "aupro_30": 83.26
+        },
+        "RI_SpecAD_v2_ResNet18": {
+          "image_auroc": 85.99,
+          "pixel_auroc": 94.29,
+          "pixel_ap": 40.54,
+          "aupro_30": 83.9
+        },
+        "Coh_H2_ResNet18": {
+          "image_auroc": 86.29,
+          "pixel_auroc": 94.01,
+          "pixel_ap": 40.42,
+          "aupro_30": 83.67
+        },
+        "Edge_Base_MobileNetV3": {
+          "image_auroc": 78.64,
+          "pixel_auroc": 90.74,
+          "pixel_ap": 45.94,
+          "aupro_30": 72.89
+        },
+        "RI_SpecAD_v2_MobileNetV3": {
+          "image_auroc": 78.67,
+          "pixel_auroc": 90.96,
+          "pixel_ap": 46.41,
+          "aupro_30": 73.08
+        },
+        "Coh_H2_MobileNetV3": {
+          "image_auroc": 78.82,
+          "pixel_auroc": 90.78,
+          "pixel_ap": 46.24,
+          "aupro_30": 73.12
+        }
+      }
+    }
+  },
+  "degradation_wilcoxon_18": {
+    "clean": {
+      "Coh_H2_ResNet18_vs_Edge_Base_ResNet18": {
+        "image_auroc": {
+          "mean_diff": 0.847,
+          "p_value": 0.77643,
+          "wins": 7,
+          "ties": 3,
+          "losses": 8
+        },
+        "pixel_auroc": {
+          "mean_diff": 0.041,
+          "p_value": 0.26581,
+          "wins": 7,
+          "ties": 1,
+          "losses": 10
+        },
+        "pixel_ap": {
+          "mean_diff": 0.859,
+          "p_value": 0.01304,
+          "wins": 13,
+          "ties": 0,
+          "losses": 5
+        },
+        "aupro_30": {
+          "mean_diff": 0.296,
+          "p_value": 0.39553,
+          "wins": 6,
+          "ties": 0,
+          "losses": 12
+        }
+      },
+      "Coh_H2_ResNet18_vs_RI_SpecAD_v2_ResNet18": {
+        "image_auroc": {
+          "mean_diff": 0.277,
+          "p_value": 0.60509,
+          "wins": 7,
+          "ties": 2,
+          "losses": 9
+        },
+        "pixel_auroc": {
+          "mean_diff": -0.021,
+          "p_value": 0.1769,
+          "wins": 4,
+          "ties": 4,
+          "losses": 10
+        },
+        "pixel_ap": {
+          "mean_diff": 0.044,
+          "p_value": 0.52266,
+          "wins": 6,
+          "ties": 1,
+          "losses": 11
+        },
+        "aupro_30": {
+          "mean_diff": 0.155,
+          "p_value": 0.4776,
+          "wins": 9,
+          "ties": 1,
+          "losses": 8
+        }
+      },
+      "Coh_H2_MobileNetV3_vs_Edge_Base_MobileNetV3": {
+        "image_auroc": {
+          "mean_diff": 0.274,
+          "p_value": 0.56949,
+          "wins": 5,
+          "ties": 2,
+          "losses": 11
+        },
+        "pixel_auroc": {
+          "mean_diff": 0.423,
+          "p_value": 0.04177,
+          "wins": 12,
+          "ties": 1,
+          "losses": 5
+        },
+        "pixel_ap": {
+          "mean_diff": 0.585,
+          "p_value": 0.00649,
+          "wins": 13,
+          "ties": 1,
+          "losses": 4
+        },
+        "aupro_30": {
+          "mean_diff": 1.074,
+          "p_value": 0.07587,
+          "wins": 13,
+          "ties": 1,
+          "losses": 4
+        }
+      },
+      "Coh_H2_MobileNetV3_vs_RI_SpecAD_v2_MobileNetV3": {
+        "image_auroc": {
+          "mean_diff": -0.471,
+          "p_value": 0.07853,
+          "wins": 4,
+          "ties": 2,
+          "losses": 12
+        },
+        "pixel_auroc": {
+          "mean_diff": 0.038,
+          "p_value": 0.3386,
+          "wins": 10,
+          "ties": 2,
+          "losses": 6
+        },
+        "pixel_ap": {
+          "mean_diff": 0.001,
+          "p_value": 0.83173,
+          "wins": 9,
+          "ties": 0,
+          "losses": 9
+        },
+        "aupro_30": {
+          "mean_diff": 0.17,
+          "p_value": 0.3811,
+          "wins": 9,
+          "ties": 1,
+          "losses": 8
+        }
+      }
+    },
+    "specular_glare": {
+      "Coh_H2_ResNet18_vs_Edge_Base_ResNet18": {
+        "image_auroc": {
+          "mean_diff": 1.402,
+          "p_value": 0.11688,
+          "wins": 12,
+          "ties": 0,
+          "losses": 6
+        },
+        "pixel_auroc": {
+          "mean_diff": -0.009,
+          "p_value": 0.61891,
+          "wins": 7,
+          "ties": 1,
+          "losses": 10
+        },
+        "pixel_ap": {
+          "mean_diff": 0.599,
+          "p_value": 0.30379,
+          "wins": 10,
+          "ties": 0,
+          "losses": 8
+        },
+        "aupro_30": {
+          "mean_diff": 0.082,
+          "p_value": 0.83126,
+          "wins": 7,
+          "ties": 1,
+          "losses": 10
+        }
+      },
+      "Coh_H2_ResNet18_vs_RI_SpecAD_v2_ResNet18": {
+        "image_auroc": {
+          "mean_diff": 0.16,
+          "p_value": 0.21214,
+          "wins": 11,
+          "ties": 0,
+          "losses": 7
+        },
+        "pixel_auroc": {
+          "mean_diff": 0.132,
+          "p_value": 0.6699,
+          "wins": 7,
+          "ties": 1,
+          "losses": 10
+        },
+        "pixel_ap": {
+          "mean_diff": -0.013,
+          "p_value": 0.86504,
+          "wins": 10,
+          "ties": 0,
+          "losses": 8
+        },
+        "aupro_30": {
+          "mean_diff": 0.165,
+          "p_value": 0.33789,
+          "wins": 11,
+          "ties": 0,
+          "losses": 7
+        }
+      },
+      "Coh_H2_MobileNetV3_vs_Edge_Base_MobileNetV3": {
+        "image_auroc": {
+          "mean_diff": -0.347,
+          "p_value": 0.28683,
+          "wins": 7,
+          "ties": 1,
+          "losses": 10
+        },
+        "pixel_auroc": {
+          "mean_diff": 0.168,
+          "p_value": 0.70487,
+          "wins": 10,
+          "ties": 1,
+          "losses": 7
+        },
+        "pixel_ap": {
+          "mean_diff": -0.024,
+          "p_value": 0.70188,
+          "wins": 9,
+          "ties": 0,
+          "losses": 9
+        },
+        "aupro_30": {
+          "mean_diff": 0.273,
+          "p_value": 0.6191,
+          "wins": 10,
+          "ties": 1,
+          "losses": 7
+        }
+      },
+      "Coh_H2_MobileNetV3_vs_RI_SpecAD_v2_MobileNetV3": {
+        "image_auroc": {
+          "mean_diff": -0.658,
+          "p_value": 0.0526,
+          "wins": 4,
+          "ties": 0,
+          "losses": 14
+        },
+        "pixel_auroc": {
+          "mean_diff": 0.069,
+          "p_value": 0.66316,
+          "wins": 11,
+          "ties": 0,
+          "losses": 7
+        },
+        "pixel_ap": {
+          "mean_diff": -0.08,
+          "p_value": 0.96224,
+          "wins": 10,
+          "ties": 1,
+          "losses": 7
+        },
+        "aupro_30": {
+          "mean_diff": 0.054,
+          "p_value": 0.67052,
+          "wins": 9,
+          "ties": 0,
+          "losses": 9
+        }
+      }
+    },
+    "defocus_blur": {
+      "Coh_H2_ResNet18_vs_Edge_Base_ResNet18": {
+        "image_auroc": {
+          "mean_diff": 0.864,
+          "p_value": 0.02985,
+          "wins": 11,
+          "ties": 2,
+          "losses": 5
+        },
+        "pixel_auroc": {
+          "mean_diff": -0.214,
+          "p_value": 0.26758,
+          "wins": 7,
+          "ties": 3,
+          "losses": 8
+        },
+        "pixel_ap": {
+          "mean_diff": 0.855,
+          "p_value": 0.09281,
+          "wins": 10,
+          "ties": 1,
+          "losses": 7
+        },
+        "aupro_30": {
+          "mean_diff": -0.133,
+          "p_value": 0.85636,
+          "wins": 9,
+          "ties": 2,
+          "losses": 7
+        }
+      },
+      "Coh_H2_ResNet18_vs_RI_SpecAD_v2_ResNet18": {
+        "image_auroc": {
+          "mean_diff": 0.293,
+          "p_value": 0.21148,
+          "wins": 9,
+          "ties": 3,
+          "losses": 6
+        },
+        "pixel_auroc": {
+          "mean_diff": 0.068,
+          "p_value": 0.64155,
+          "wins": 9,
+          "ties": 2,
+          "losses": 7
+        },
+        "pixel_ap": {
+          "mean_diff": -0.075,
+          "p_value": 0.52278,
+          "wins": 7,
+          "ties": 1,
+          "losses": 10
+        },
+        "aupro_30": {
+          "mean_diff": 0.127,
+          "p_value": 0.83131,
+          "wins": 8,
+          "ties": 1,
+          "losses": 9
+        }
+      },
+      "Coh_H2_MobileNetV3_vs_Edge_Base_MobileNetV3": {
+        "image_auroc": {
+          "mean_diff": -0.087,
+          "p_value": 0.91763,
+          "wins": 10,
+          "ties": 2,
+          "losses": 6
+        },
+        "pixel_auroc": {
+          "mean_diff": 0.076,
+          "p_value": 0.17881,
+          "wins": 11,
+          "ties": 2,
+          "losses": 5
+        },
+        "pixel_ap": {
+          "mean_diff": 0.294,
+          "p_value": 0.08531,
+          "wins": 10,
+          "ties": 0,
+          "losses": 8
+        },
+        "aupro_30": {
+          "mean_diff": 0.031,
+          "p_value": 0.75637,
+          "wins": 7,
+          "ties": 2,
+          "losses": 9
+        }
+      },
+      "Coh_H2_MobileNetV3_vs_RI_SpecAD_v2_MobileNetV3": {
+        "image_auroc": {
+          "mean_diff": 0.148,
+          "p_value": 0.66023,
+          "wins": 6,
+          "ties": 2,
+          "losses": 10
+        },
+        "pixel_auroc": {
+          "mean_diff": 0.014,
+          "p_value": 0.72735,
+          "wins": 7,
+          "ties": 0,
+          "losses": 11
+        },
+        "pixel_ap": {
+          "mean_diff": -0.122,
+          "p_value": 0.12205,
+          "wins": 6,
+          "ties": 0,
+          "losses": 12
+        },
+        "aupro_30": {
+          "mean_diff": 0.336,
+          "p_value": 0.60946,
+          "wins": 10,
+          "ties": 0,
+          "losses": 8
+        }
+      }
+    },
+    "sensor_noise": {
+      "Coh_H2_ResNet18_vs_Edge_Base_ResNet18": {
+        "image_auroc": {
+          "mean_diff": -0.927,
+          "p_value": 0.03861,
+          "wins": 5,
+          "ties": 2,
+          "losses": 11
+        },
+        "pixel_auroc": {
+          "mean_diff": -0.172,
+          "p_value": 0.75637,
+          "wins": 8,
+          "ties": 2,
+          "losses": 8
+        },
+        "pixel_ap": {
+          "mean_diff": 0.013,
+          "p_value": 0.89604,
+          "wins": 9,
+          "ties": 0,
+          "losses": 9
+        },
+        "aupro_30": {
+          "mean_diff": 0.03,
+          "p_value": 0.93228,
+          "wins": 11,
+          "ties": 0,
+          "losses": 7
+        }
+      },
+      "Coh_H2_ResNet18_vs_RI_SpecAD_v2_ResNet18": {
+        "image_auroc": {
+          "mean_diff": 0.018,
+          "p_value": 0.82028,
+          "wins": 9,
+          "ties": 3,
+          "losses": 6
+        },
+        "pixel_auroc": {
+          "mean_diff": 0.02,
+          "p_value": 0.38103,
+          "wins": 6,
+          "ties": 1,
+          "losses": 11
+        },
+        "pixel_ap": {
+          "mean_diff": -0.072,
+          "p_value": 0.8276,
+          "wins": 10,
+          "ties": 0,
+          "losses": 8
+        },
+        "aupro_30": {
+          "mean_diff": 0.111,
+          "p_value": 0.79459,
+          "wins": 8,
+          "ties": 1,
+          "losses": 9
+        }
+      },
+      "Coh_H2_MobileNetV3_vs_Edge_Base_MobileNetV3": {
+        "image_auroc": {
+          "mean_diff": -0.39,
+          "p_value": 0.72256,
+          "wins": 10,
+          "ties": 1,
+          "losses": 7
+        },
+        "pixel_auroc": {
+          "mean_diff": 0.139,
+          "p_value": 0.1181,
+          "wins": 13,
+          "ties": 1,
+          "losses": 4
+        },
+        "pixel_ap": {
+          "mean_diff": 0.029,
+          "p_value": 1.0,
+          "wins": 9,
+          "ties": 0,
+          "losses": 9
+        },
+        "aupro_30": {
+          "mean_diff": 0.171,
+          "p_value": 0.63969,
+          "wins": 11,
+          "ties": 0,
+          "losses": 7
+        }
+      },
+      "Coh_H2_MobileNetV3_vs_RI_SpecAD_v2_MobileNetV3": {
+        "image_auroc": {
+          "mean_diff": -0.273,
+          "p_value": 0.65287,
+          "wins": 7,
+          "ties": 1,
+          "losses": 10
+        },
+        "pixel_auroc": {
+          "mean_diff": 0.351,
+          "p_value": 0.32473,
+          "wins": 12,
+          "ties": 0,
+          "losses": 6
+        },
+        "pixel_ap": {
+          "mean_diff": -0.114,
+          "p_value": 0.63186,
+          "wins": 10,
+          "ties": 0,
+          "losses": 8
+        },
+        "aupro_30": {
+          "mean_diff": 0.299,
+          "p_value": 0.16735,
+          "wins": 11,
+          "ties": 0,
+          "losses": 7
+        }
+      }
+    }
+  },
+  "per_category": {
+    "mvtec/carpet": {
+      "dataset": "mvtec",
+      "category": "carpet",
+      "train_only_params": {
+        "sigma_base_c": 0.046947,
+        "S_sp_r18": 0.52574,
+        "H_intra_r18": 0.90402,
+        "alpha_coh_h2_r18": 0.13553,
+        "S_sp_mb": 0.41404,
+        "H_intra_mb": 0.88199,
+        "alpha_coh_h2_mb": 0.08001
+      },
+      "conditions": {
+        "clean": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 97.99,
+            "pixel_auroc": 99.02,
+            "pixel_ap": 60.1,
+            "aupro_30": 95.48
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 84.91,
+            "pixel_auroc": 97.08,
+            "pixel_ap": 56.37,
+            "aupro_30": 82.59
+          }
+        },
+        "specular_glare": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 96.47,
+            "pixel_auroc": 98.29,
+            "pixel_ap": 56.5,
+            "aupro_30": 92.05
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 80.7,
+            "pixel_auroc": 95.99,
+            "pixel_ap": 53.5,
+            "aupro_30": 77.95
+          }
+        },
+        "defocus_blur": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 96.19,
+            "pixel_auroc": 98.52,
+            "pixel_ap": 60.75,
+            "aupro_30": 93.3
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 94.86,
+            "pixel_auroc": 97.86,
+            "pixel_ap": 57.47,
+            "aupro_30": 90.01
+          }
+        },
+        "sensor_noise": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 96.79,
+            "pixel_auroc": 98.72,
+            "pixel_ap": 56.55,
+            "aupro_30": 94.44
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 77.17,
+            "pixel_auroc": 95.71,
+            "pixel_ap": 51.92,
+            "aupro_30": 76.8
+          }
+        }
+      },
+      "elapsed_sec": 21.95
+    },
+    "mvtec/grid": {
+      "dataset": "mvtec",
+      "category": "grid",
+      "train_only_params": {
+        "sigma_base_c": 0.014188,
+        "S_sp_r18": 0.78276,
+        "H_intra_r18": 0.93077,
+        "alpha_coh_h2_r18": 0.31849,
+        "S_sp_mb": 0.87921,
+        "H_intra_mb": 0.90448,
+        "alpha_coh_h2_mb": 0.37943
+      },
+      "conditions": {
+        "clean": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 81.54,
+            "pixel_auroc": 98.52,
+            "pixel_ap": 37.28,
+            "aupro_30": 94.09
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 66.92,
+            "pixel_auroc": 97.03,
+            "pixel_ap": 23.93,
+            "aupro_30": 90.67
+          }
+        },
+        "specular_glare": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 81.04,
+            "pixel_auroc": 97.19,
+            "pixel_ap": 31.03,
+            "aupro_30": 89.19
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 67.67,
+            "pixel_auroc": 90.51,
+            "pixel_ap": 8.73,
+            "aupro_30": 71.09
+          }
+        },
+        "defocus_blur": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 50.04,
+            "pixel_auroc": 82.84,
+            "pixel_ap": 8.53,
+            "aupro_30": 51.08
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 50.71,
+            "pixel_auroc": 73.09,
+            "pixel_ap": 6.67,
+            "aupro_30": 44.66
+          }
+        },
+        "sensor_noise": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 37.51,
+            "pixel_auroc": 86.89,
+            "pixel_ap": 14.08,
+            "aupro_30": 63.39
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 40.77,
+            "pixel_auroc": 75.81,
+            "pixel_ap": 8.82,
+            "aupro_30": 49.51
+          }
+        }
+      },
+      "elapsed_sec": 11.31
+    },
+    "mvtec/leather": {
+      "dataset": "mvtec",
+      "category": "leather",
+      "train_only_params": {
+        "sigma_base_c": 0.023921,
+        "S_sp_r18": 0.46923,
+        "H_intra_r18": 0.90564,
+        "alpha_coh_h2_r18": 0.10835,
+        "S_sp_mb": 0.47111,
+        "H_intra_mb": 0.81967,
+        "alpha_coh_h2_mb": 0.08947
+      },
+      "conditions": {
+        "clean": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 99.97,
+            "pixel_auroc": 99.41,
+            "pixel_ap": 50.9,
+            "aupro_30": 97.97
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 99.01,
+            "pixel_auroc": 99.31,
+            "pixel_ap": 50.23,
+            "aupro_30": 96.28
+          }
+        },
+        "specular_glare": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 96.91,
+            "pixel_auroc": 98.58,
+            "pixel_ap": 45.34,
+            "aupro_30": 94.07
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 95.45,
+            "pixel_auroc": 97.85,
+            "pixel_ap": 42.2,
+            "aupro_30": 85.1
+          }
+        },
+        "defocus_blur": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 100.0,
+            "pixel_auroc": 99.36,
+            "pixel_ap": 47.83,
+            "aupro_30": 98.14
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 99.66,
+            "pixel_auroc": 99.38,
+            "pixel_ap": 49.22,
+            "aupro_30": 96.22
+          }
+        },
+        "sensor_noise": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 99.69,
+            "pixel_auroc": 99.2,
+            "pixel_ap": 47.56,
+            "aupro_30": 96.67
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 96.5,
+            "pixel_auroc": 98.78,
+            "pixel_ap": 46.62,
+            "aupro_30": 90.32
+          }
+        }
+      },
+      "elapsed_sec": 18.2
+    },
+    "mvtec/tile": {
+      "dataset": "mvtec",
+      "category": "tile",
+      "train_only_params": {
+        "sigma_base_c": 0.015441,
+        "S_sp_r18": 0.7376,
+        "H_intra_r18": 0.86218,
+        "alpha_coh_h2_r18": 0.24266,
+        "S_sp_mb": 0.76477,
+        "H_intra_mb": 0.7517,
+        "alpha_coh_h2_mb": 0.19829
+      },
+      "conditions": {
+        "clean": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 99.96,
+            "pixel_auroc": 95.46,
+            "pixel_ap": 48.55,
+            "aupro_30": 86.73
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 99.49,
+            "pixel_auroc": 97.73,
+            "pixel_ap": 82.68,
+            "aupro_30": 89.18
+          }
+        },
+        "specular_glare": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 97.44,
+            "pixel_auroc": 95.19,
+            "pixel_ap": 49.12,
+            "aupro_30": 85.61
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 96.54,
+            "pixel_auroc": 96.24,
+            "pixel_ap": 77.11,
+            "aupro_30": 83.89
+          }
+        },
+        "defocus_blur": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 97.08,
+            "pixel_auroc": 93.55,
+            "pixel_ap": 61.37,
+            "aupro_30": 79.1
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 95.78,
+            "pixel_auroc": 95.1,
+            "pixel_ap": 80.79,
+            "aupro_30": 75.25
+          }
+        },
+        "sensor_noise": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 100.0,
+            "pixel_auroc": 94.27,
+            "pixel_ap": 43.89,
+            "aupro_30": 84.31
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 97.11,
+            "pixel_auroc": 96.53,
+            "pixel_ap": 81.03,
+            "aupro_30": 83.09
+          }
+        }
+      },
+      "elapsed_sec": 16.34
+    },
+    "mvtec/wood": {
+      "dataset": "mvtec",
+      "category": "wood",
+      "train_only_params": {
+        "sigma_base_c": 0.00993,
+        "S_sp_r18": 0.72762,
+        "H_intra_r18": 0.8731,
+        "alpha_coh_h2_r18": 0.24215,
+        "S_sp_mb": 0.65289,
+        "H_intra_mb": 0.84188,
+        "alpha_coh_h2_mb": 0.18127
+      },
+      "conditions": {
+        "clean": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 98.42,
+            "pixel_auroc": 94.15,
+            "pixel_ap": 48.07,
+            "aupro_30": 88.77
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 94.82,
+            "pixel_auroc": 94.68,
+            "pixel_ap": 56.12,
+            "aupro_30": 82.14
+          }
+        },
+        "specular_glare": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 95.09,
+            "pixel_auroc": 92.7,
+            "pixel_ap": 47.73,
+            "aupro_30": 84.12
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 89.47,
+            "pixel_auroc": 91.1,
+            "pixel_ap": 48.62,
+            "aupro_30": 71.93
+          }
+        },
+        "defocus_blur": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 97.37,
+            "pixel_auroc": 92.45,
+            "pixel_ap": 45.6,
+            "aupro_30": 79.86
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 88.16,
+            "pixel_auroc": 89.02,
+            "pixel_ap": 44.55,
+            "aupro_30": 65.43
+          }
+        },
+        "sensor_noise": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 97.46,
+            "pixel_auroc": 90.95,
+            "pixel_ap": 40.02,
+            "aupro_30": 79.55
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 82.54,
+            "pixel_auroc": 87.08,
+            "pixel_ap": 42.81,
+            "aupro_30": 65.9
+          }
+        }
+      },
+      "elapsed_sec": 17.68
+    },
+    "mvtec/bottle": {
+      "dataset": "mvtec",
+      "category": "bottle",
+      "train_only_params": {
+        "sigma_base_c": 0.004027,
+        "S_sp_r18": 0.04856,
+        "H_intra_r18": 0.57702,
+        "alpha_coh_h2_r18": 0.00047,
+        "S_sp_mb": 0.02482,
+        "H_intra_mb": 0.19958,
+        "alpha_coh_h2_mb": 1e-05
+      },
+      "conditions": {
+        "clean": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 100.0,
+            "pixel_auroc": 98.24,
+            "pixel_ap": 70.02,
+            "aupro_30": 92.76
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 100.0,
+            "pixel_auroc": 98.67,
+            "pixel_ap": 78.6,
+            "aupro_30": 93.82
+          }
+        },
+        "specular_glare": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 93.73,
+            "pixel_auroc": 94.55,
+            "pixel_ap": 54.26,
+            "aupro_30": 79.82
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 79.84,
+            "pixel_auroc": 90.17,
+            "pixel_ap": 38.49,
+            "aupro_30": 66.12
+          }
+        },
+        "defocus_blur": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 100.0,
+            "pixel_auroc": 98.02,
+            "pixel_ap": 68.22,
+            "aupro_30": 91.91
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 100.0,
+            "pixel_auroc": 97.96,
+            "pixel_ap": 74.89,
+            "aupro_30": 92.13
+          }
+        },
+        "sensor_noise": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 94.84,
+            "pixel_auroc": 95.08,
+            "pixel_ap": 54.81,
+            "aupro_30": 79.87
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 97.86,
+            "pixel_auroc": 91.66,
+            "pixel_ap": 58.72,
+            "aupro_30": 71.59
+          }
+        }
+      },
+      "elapsed_sec": 11.58
+    },
+    "mvtec/cable": {
+      "dataset": "mvtec",
+      "category": "cable",
+      "train_only_params": {
+        "sigma_base_c": 0.008589,
+        "S_sp_r18": 0.33596,
+        "H_intra_r18": 0.60657,
+        "alpha_coh_h2_r18": 0.02492,
+        "S_sp_mb": 0.25949,
+        "H_intra_mb": 0.21648,
+        "alpha_coh_h2_mb": 0.00189
+      },
+      "conditions": {
+        "clean": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 99.23,
+            "pixel_auroc": 97.71,
+            "pixel_ap": 66.17,
+            "aupro_30": 93.06
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 97.64,
+            "pixel_auroc": 96.44,
+            "pixel_ap": 64.1,
+            "aupro_30": 87.04
+          }
+        },
+        "specular_glare": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 98.29,
+            "pixel_auroc": 97.16,
+            "pixel_ap": 62.64,
+            "aupro_30": 91.84
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 93.05,
+            "pixel_auroc": 94.13,
+            "pixel_ap": 51.79,
+            "aupro_30": 82.41
+          }
+        },
+        "defocus_blur": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 98.89,
+            "pixel_auroc": 97.09,
+            "pixel_ap": 65.81,
+            "aupro_30": 90.61
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 93.4,
+            "pixel_auroc": 93.15,
+            "pixel_ap": 58.0,
+            "aupro_30": 77.79
+          }
+        },
+        "sensor_noise": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 97.47,
+            "pixel_auroc": 95.34,
+            "pixel_ap": 56.59,
+            "aupro_30": 88.02
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 63.79,
+            "pixel_auroc": 81.31,
+            "pixel_ap": 30.72,
+            "aupro_30": 45.44
+          }
+        }
+      },
+      "elapsed_sec": 21.17
+    },
+    "mvtec/capsule": {
+      "dataset": "mvtec",
+      "category": "capsule",
+      "train_only_params": {
+        "sigma_base_c": 0.003216,
+        "S_sp_r18": 0.0972,
+        "H_intra_r18": 0.66428,
+        "alpha_coh_h2_r18": 0.0025,
+        "S_sp_mb": 0.05632,
+        "H_intra_mb": 0.44697,
+        "alpha_coh_h2_mb": 0.00038
+      },
+      "conditions": {
+        "clean": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 91.18,
+            "pixel_auroc": 98.19,
+            "pixel_ap": 39.22,
+            "aupro_30": 88.44
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 88.39,
+            "pixel_auroc": 98.61,
+            "pixel_ap": 43.05,
+            "aupro_30": 89.64
+          }
+        },
+        "specular_glare": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 63.7,
+            "pixel_auroc": 69.28,
+            "pixel_ap": 8.12,
+            "aupro_30": 21.18
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 64.46,
+            "pixel_auroc": 65.41,
+            "pixel_ap": 4.8,
+            "aupro_30": 18.74
+          }
+        },
+        "defocus_blur": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 82.41,
+            "pixel_auroc": 92.27,
+            "pixel_ap": 32.46,
+            "aupro_30": 67.52
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 64.58,
+            "pixel_auroc": 80.35,
+            "pixel_ap": 25.85,
+            "aupro_30": 37.92
+          }
+        },
+        "sensor_noise": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 74.91,
+            "pixel_auroc": 85.91,
+            "pixel_ap": 19.9,
+            "aupro_30": 47.33
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 64.54,
+            "pixel_auroc": 89.66,
+            "pixel_ap": 10.81,
+            "aupro_30": 56.24
+          }
+        }
+      },
+      "elapsed_sec": 19.17
+    },
+    "mvtec/hazelnut": {
+      "dataset": "mvtec",
+      "category": "hazelnut",
+      "train_only_params": {
+        "sigma_base_c": 0.008922,
+        "S_sp_r18": 0.36225,
+        "H_intra_r18": 0.66595,
+        "alpha_coh_h2_r18": 0.03492,
+        "S_sp_mb": 0.29351,
+        "H_intra_mb": 0.40276,
+        "alpha_coh_h2_mb": 0.00838
+      },
+      "conditions": {
+        "clean": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 100.0,
+            "pixel_auroc": 98.66,
+            "pixel_ap": 54.92,
+            "aupro_30": 94.24
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 98.71,
+            "pixel_auroc": 98.41,
+            "pixel_ap": 57.28,
+            "aupro_30": 93.61
+          }
+        },
+        "specular_glare": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 94.14,
+            "pixel_auroc": 97.08,
+            "pixel_ap": 42.58,
+            "aupro_30": 89.75
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 75.82,
+            "pixel_auroc": 93.03,
+            "pixel_ap": 29.14,
+            "aupro_30": 82.09
+          }
+        },
+        "defocus_blur": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 99.75,
+            "pixel_auroc": 98.3,
+            "pixel_ap": 52.75,
+            "aupro_30": 91.25
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 87.71,
+            "pixel_auroc": 96.95,
+            "pixel_ap": 50.68,
+            "aupro_30": 87.46
+          }
+        },
+        "sensor_noise": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 96.18,
+            "pixel_auroc": 94.31,
+            "pixel_ap": 38.68,
+            "aupro_30": 84.29
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 52.36,
+            "pixel_auroc": 49.68,
+            "pixel_ap": 7.53,
+            "aupro_30": 29.57
+          }
+        }
+      },
+      "elapsed_sec": 24.2
+    },
+    "mvtec/metal_nut": {
+      "dataset": "mvtec",
+      "category": "metal_nut",
+      "train_only_params": {
+        "sigma_base_c": 0.015069,
+        "S_sp_r18": 0.39247,
+        "H_intra_r18": 0.60378,
+        "alpha_coh_h2_r18": 0.03369,
+        "S_sp_mb": 0.35894,
+        "H_intra_mb": 0.18888,
+        "alpha_coh_h2_mb": 0.00276
+      },
+      "conditions": {
+        "clean": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 99.66,
+            "pixel_auroc": 95.75,
+            "pixel_ap": 76.24,
+            "aupro_30": 90.33
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 99.27,
+            "pixel_auroc": 95.2,
+            "pixel_ap": 79.57,
+            "aupro_30": 89.97
+          }
+        },
+        "specular_glare": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 92.38,
+            "pixel_auroc": 94.21,
+            "pixel_ap": 66.91,
+            "aupro_30": 85.19
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 89.69,
+            "pixel_auroc": 91.81,
+            "pixel_ap": 58.68,
+            "aupro_30": 78.56
+          }
+        },
+        "defocus_blur": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 99.32,
+            "pixel_auroc": 94.89,
+            "pixel_ap": 75.03,
+            "aupro_30": 86.45
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 89.25,
+            "pixel_auroc": 89.15,
+            "pixel_ap": 50.85,
+            "aupro_30": 70.99
+          }
+        },
+        "sensor_noise": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 79.77,
+            "pixel_auroc": 79.29,
+            "pixel_ap": 41.81,
+            "aupro_30": 45.16
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 80.16,
+            "pixel_auroc": 44.71,
+            "pixel_ap": 9.69,
+            "aupro_30": 10.4
+          }
+        }
+      },
+      "elapsed_sec": 13.13
+    },
+    "mvtec/pill": {
+      "dataset": "mvtec",
+      "category": "pill",
+      "train_only_params": {
+        "sigma_base_c": 0.010835,
+        "S_sp_r18": 0.18196,
+        "H_intra_r18": 0.63803,
+        "alpha_coh_h2_r18": 0.00809,
+        "S_sp_mb": 0.10864,
+        "H_intra_mb": 0.3184,
+        "alpha_coh_h2_mb": 0.00072
+      },
+      "conditions": {
+        "clean": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 96.26,
+            "pixel_auroc": 96.68,
+            "pixel_ap": 73.43,
+            "aupro_30": 91.57
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 93.56,
+            "pixel_auroc": 95.98,
+            "pixel_ap": 74.67,
+            "aupro_30": 91.54
+          }
+        },
+        "specular_glare": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 56.96,
+            "pixel_auroc": 90.2,
+            "pixel_ap": 30.95,
+            "aupro_30": 66.55
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 66.18,
+            "pixel_auroc": 87.15,
+            "pixel_ap": 38.19,
+            "aupro_30": 57.35
+          }
+        },
+        "defocus_blur": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 90.78,
+            "pixel_auroc": 94.45,
+            "pixel_ap": 66.12,
+            "aupro_30": 86.68
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 67.81,
+            "pixel_auroc": 85.69,
+            "pixel_ap": 49.62,
+            "aupro_30": 69.32
+          }
+        },
+        "sensor_noise": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 68.93,
+            "pixel_auroc": 74.23,
+            "pixel_ap": 30.85,
+            "aupro_30": 42.48
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 72.7,
+            "pixel_auroc": 76.49,
+            "pixel_ap": 41.25,
+            "aupro_30": 56.71
+          }
+        }
+      },
+      "elapsed_sec": 18.03
+    },
+    "mvtec/screw": {
+      "dataset": "mvtec",
+      "category": "screw",
+      "train_only_params": {
+        "sigma_base_c": 0.002892,
+        "S_sp_r18": 0.70139,
+        "H_intra_r18": 0.69366,
+        "alpha_coh_h2_r18": 0.14203,
+        "S_sp_mb": 0.74209,
+        "H_intra_mb": 0.49095,
+        "alpha_coh_h2_mb": 0.07964
+      },
+      "conditions": {
+        "clean": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 84.61,
+            "pixel_auroc": 94.42,
+            "pixel_ap": 15.22,
+            "aupro_30": 81.31
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 74.4,
+            "pixel_auroc": 96.91,
+            "pixel_ap": 18.78,
+            "aupro_30": 87.49
+          }
+        },
+        "specular_glare": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 64.56,
+            "pixel_auroc": 51.14,
+            "pixel_ap": 0.24,
+            "aupro_30": 10.17
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 65.87,
+            "pixel_auroc": 68.05,
+            "pixel_ap": 0.37,
+            "aupro_30": 17.43
+          }
+        },
+        "defocus_blur": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 52.57,
+            "pixel_auroc": 95.05,
+            "pixel_ap": 9.33,
+            "aupro_30": 78.98
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 56.22,
+            "pixel_auroc": 92.94,
+            "pixel_ap": 5.8,
+            "aupro_30": 75.47
+          }
+        },
+        "sensor_noise": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 49.62,
+            "pixel_auroc": 48.9,
+            "pixel_ap": 1.85,
+            "aupro_30": 17.49
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 42.86,
+            "pixel_auroc": 40.32,
+            "pixel_ap": 0.25,
+            "aupro_30": 16.2
+          }
+        }
+      },
+      "elapsed_sec": 16.01
+    },
+    "mvtec/toothbrush": {
+      "dataset": "mvtec",
+      "category": "toothbrush",
+      "train_only_params": {
+        "sigma_base_c": 0.014033,
+        "S_sp_r18": 0.12885,
+        "H_intra_r18": 0.63872,
+        "alpha_coh_h2_r18": 0.00406,
+        "S_sp_mb": 0.11141,
+        "H_intra_mb": 0.31551,
+        "alpha_coh_h2_mb": 0.00074
+      },
+      "conditions": {
+        "clean": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 86.94,
+            "pixel_auroc": 98.5,
+            "pixel_ap": 43.1,
+            "aupro_30": 87.47
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 86.39,
+            "pixel_auroc": 98.56,
+            "pixel_ap": 46.02,
+            "aupro_30": 86.08
+          }
+        },
+        "specular_glare": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 78.06,
+            "pixel_auroc": 93.53,
+            "pixel_ap": 22.07,
+            "aupro_30": 48.41
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 67.78,
+            "pixel_auroc": 93.35,
+            "pixel_ap": 27.34,
+            "aupro_30": 44.54
+          }
+        },
+        "defocus_blur": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 82.22,
+            "pixel_auroc": 97.57,
+            "pixel_ap": 39.72,
+            "aupro_30": 79.89
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 83.89,
+            "pixel_auroc": 96.88,
+            "pixel_ap": 45.64,
+            "aupro_30": 74.15
+          }
+        },
+        "sensor_noise": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 73.61,
+            "pixel_auroc": 88.24,
+            "pixel_ap": 33.91,
+            "aupro_30": 31.21
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 76.39,
+            "pixel_auroc": 68.43,
+            "pixel_ap": 13.65,
+            "aupro_30": 12.32
+          }
+        }
+      },
+      "elapsed_sec": 6.7
+    },
+    "mvtec/transistor": {
+      "dataset": "mvtec",
+      "category": "transistor",
+      "train_only_params": {
+        "sigma_base_c": 0.006001,
+        "S_sp_r18": 0.32633,
+        "H_intra_r18": 0.69696,
+        "alpha_coh_h2_r18": 0.03104,
+        "S_sp_mb": 0.27654,
+        "H_intra_mb": 0.43017,
+        "alpha_coh_h2_mb": 0.00849
+      },
+      "conditions": {
+        "clean": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 98.38,
+            "pixel_auroc": 92.73,
+            "pixel_ap": 58.79,
+            "aupro_30": 83.19
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 100.0,
+            "pixel_auroc": 94.74,
+            "pixel_ap": 57.9,
+            "aupro_30": 87.98
+          }
+        },
+        "specular_glare": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 81.5,
+            "pixel_auroc": 88.17,
+            "pixel_ap": 44.61,
+            "aupro_30": 71.74
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 86.42,
+            "pixel_auroc": 86.63,
+            "pixel_ap": 35.18,
+            "aupro_30": 69.98
+          }
+        },
+        "defocus_blur": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 94.38,
+            "pixel_auroc": 86.67,
+            "pixel_ap": 52.59,
+            "aupro_30": 73.74
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 95.71,
+            "pixel_auroc": 90.85,
+            "pixel_ap": 49.67,
+            "aupro_30": 80.87
+          }
+        },
+        "sensor_noise": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 90.38,
+            "pixel_auroc": 81.61,
+            "pixel_ap": 45.97,
+            "aupro_30": 66.52
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 79.46,
+            "pixel_auroc": 70.83,
+            "pixel_ap": 25.54,
+            "aupro_30": 45.1
+          }
+        }
+      },
+      "elapsed_sec": 17.74
+    },
+    "mvtec/zipper": {
+      "dataset": "mvtec",
+      "category": "zipper",
+      "train_only_params": {
+        "sigma_base_c": 0.025029,
+        "S_sp_r18": 0.13084,
+        "H_intra_r18": 0.70827,
+        "alpha_coh_h2_r18": 0.00515,
+        "S_sp_mb": 0.0989,
+        "H_intra_mb": 0.45567,
+        "alpha_coh_h2_mb": 0.00122
+      },
+      "conditions": {
+        "clean": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 95.85,
+            "pixel_auroc": 97.22,
+            "pixel_ap": 40.68,
+            "aupro_30": 91.14
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 90.36,
+            "pixel_auroc": 95.89,
+            "pixel_ap": 35.58,
+            "aupro_30": 88.01
+          }
+        },
+        "specular_glare": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 70.04,
+            "pixel_auroc": 82.05,
+            "pixel_ap": 9.27,
+            "aupro_30": 50.83
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 54.25,
+            "pixel_auroc": 76.71,
+            "pixel_ap": 5.19,
+            "aupro_30": 39.8
+          }
+        },
+        "defocus_blur": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 92.62,
+            "pixel_auroc": 88.09,
+            "pixel_ap": 29.51,
+            "aupro_30": 74.46
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 81.46,
+            "pixel_auroc": 60.68,
+            "pixel_ap": 12.72,
+            "aupro_30": 32.57
+          }
+        },
+        "sensor_noise": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 72.16,
+            "pixel_auroc": 86.53,
+            "pixel_ap": 16.06,
+            "aupro_30": 64.01
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 67.78,
+            "pixel_auroc": 57.74,
+            "pixel_ap": 2.92,
+            "aupro_30": 27.95
+          }
+        }
+      },
+      "elapsed_sec": 14.02
+    },
+    "btad/01": {
+      "dataset": "btad",
+      "category": "01",
+      "train_only_params": {
+        "sigma_base_c": 0.008078,
+        "S_sp_r18": 0.05629,
+        "H_intra_r18": 0.6263,
+        "alpha_coh_h2_r18": 0.00075,
+        "S_sp_mb": 0.03221,
+        "H_intra_mb": 0.26096,
+        "alpha_coh_h2_mb": 4e-05
+      },
+      "conditions": {
+        "clean": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 96.99,
+            "pixel_auroc": 95.89,
+            "pixel_ap": 48.53,
+            "aupro_30": 67.04
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 99.13,
+            "pixel_auroc": 95.99,
+            "pixel_ap": 51.48,
+            "aupro_30": 64.55
+          }
+        },
+        "specular_glare": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 58.31,
+            "pixel_auroc": 92.48,
+            "pixel_ap": 29.73,
+            "aupro_30": 53.9
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 65.79,
+            "pixel_auroc": 91.5,
+            "pixel_ap": 33.6,
+            "aupro_30": 47.57
+          }
+        },
+        "defocus_blur": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 96.4,
+            "pixel_auroc": 94.96,
+            "pixel_ap": 43.63,
+            "aupro_30": 68.91
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 95.72,
+            "pixel_auroc": 93.7,
+            "pixel_ap": 41.98,
+            "aupro_30": 64.26
+          }
+        },
+        "sensor_noise": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 68.22,
+            "pixel_auroc": 85.87,
+            "pixel_ap": 26.62,
+            "aupro_30": 35.74
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 68.8,
+            "pixel_auroc": 77.64,
+            "pixel_ap": 9.24,
+            "aupro_30": 20.72
+          }
+        }
+      },
+      "elapsed_sec": 17.38
+    },
+    "btad/02": {
+      "dataset": "btad",
+      "category": "02",
+      "train_only_params": {
+        "sigma_base_c": 0.002578,
+        "S_sp_r18": 0.3801,
+        "H_intra_r18": 0.79939,
+        "alpha_coh_h2_r18": 0.05539,
+        "S_sp_mb": 0.27873,
+        "H_intra_mb": 0.6787,
+        "alpha_coh_h2_mb": 0.02147
+      },
+      "conditions": {
+        "clean": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 81.88,
+            "pixel_auroc": 96.65,
+            "pixel_ap": 68.04,
+            "aupro_30": 55.21
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 78.25,
+            "pixel_auroc": 96.27,
+            "pixel_ap": 71.42,
+            "aupro_30": 53.28
+          }
+        },
+        "specular_glare": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 79.23,
+            "pixel_auroc": 96.04,
+            "pixel_ap": 64.71,
+            "aupro_30": 50.93
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 80.58,
+            "pixel_auroc": 95.43,
+            "pixel_ap": 68.35,
+            "aupro_30": 49.97
+          }
+        },
+        "defocus_blur": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 80.5,
+            "pixel_auroc": 95.43,
+            "pixel_ap": 58.08,
+            "aupro_30": 49.46
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 77.67,
+            "pixel_auroc": 94.73,
+            "pixel_ap": 63.62,
+            "aupro_30": 47.56
+          }
+        },
+        "sensor_noise": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 69.33,
+            "pixel_auroc": 95.32,
+            "pixel_ap": 56.69,
+            "aupro_30": 46.97
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 69.17,
+            "pixel_auroc": 94.63,
+            "pixel_ap": 66.03,
+            "aupro_30": 45.55
+          }
+        }
+      },
+      "elapsed_sec": 17.41
+    },
+    "btad/03": {
+      "dataset": "btad",
+      "category": "03",
+      "train_only_params": {
+        "sigma_base_c": 0.004493,
+        "S_sp_r18": 0.09601,
+        "H_intra_r18": 0.57513,
+        "alpha_coh_h2_r18": 0.00183,
+        "S_sp_mb": 0.07137,
+        "H_intra_mb": 0.21762,
+        "alpha_coh_h2_mb": 0.00014
+      },
+      "conditions": {
+        "clean": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 99.88,
+            "pixel_auroc": 99.44,
+            "pixel_ap": 52.81,
+            "aupro_30": 97.72
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 98.83,
+            "pixel_auroc": 99.51,
+            "pixel_ap": 54.49,
+            "aupro_30": 97.57
+          }
+        },
+        "specular_glare": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 97.79,
+            "pixel_auroc": 98.93,
+            "pixel_ap": 49.21,
+            "aupro_30": 95.43
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 78.96,
+            "pixel_auroc": 97.1,
+            "pixel_ap": 18.65,
+            "aupro_30": 85.56
+          }
+        },
+        "defocus_blur": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 96.63,
+            "pixel_auroc": 98.0,
+            "pixel_ap": 49.07,
+            "aupro_30": 91.96
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 73.06,
+            "pixel_auroc": 92.71,
+            "pixel_ap": 36.68,
+            "aupro_30": 67.72
+          }
+        },
+        "sensor_noise": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 81.02,
+            "pixel_auroc": 95.99,
+            "pixel_ap": 37.34,
+            "aupro_30": 83.29
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 33.44,
+            "pixel_auroc": 81.49,
+            "pixel_ap": 0.61,
+            "aupro_30": 34.93
+          }
+        }
+      },
+      "elapsed_sec": 27.01
+    },
+    "mpdd/bracket_black": {
+      "dataset": "mpdd",
+      "category": "bracket_black",
+      "train_only_params": {
+        "sigma_base_c": 0.002941,
+        "S_sp_r18": 0.51167,
+        "H_intra_r18": 0.6787,
+        "alpha_coh_h2_r18": 0.07236,
+        "S_sp_mb": 0.48357,
+        "H_intra_mb": 0.48115,
+        "alpha_coh_h2_mb": 0.03248
+      },
+      "conditions": {
+        "clean": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 77.06,
+            "pixel_auroc": 91.28,
+            "pixel_ap": 7.2,
+            "aupro_30": 84.03
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 68.48,
+            "pixel_auroc": 89.84,
+            "pixel_ap": 1.81,
+            "aupro_30": 77.67
+          }
+        }
+      },
+      "elapsed_sec": 15.45
+    },
+    "mpdd/bracket_brown": {
+      "dataset": "mpdd",
+      "category": "bracket_brown",
+      "train_only_params": {
+        "sigma_base_c": 0.002556,
+        "S_sp_r18": 0.35815,
+        "H_intra_r18": 0.69945,
+        "alpha_coh_h2_r18": 0.03765,
+        "S_sp_mb": 0.32648,
+        "H_intra_mb": 0.5586,
+        "alpha_coh_h2_mb": 0.01996
+      },
+      "conditions": {
+        "clean": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 96.61,
+            "pixel_auroc": 97.26,
+            "pixel_ap": 14.9,
+            "aupro_30": 82.92
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 90.95,
+            "pixel_auroc": 96.77,
+            "pixel_ap": 10.61,
+            "aupro_30": 82.11
+          }
+        }
+      },
+      "elapsed_sec": 11.75
+    },
+    "mpdd/bracket_white": {
+      "dataset": "mpdd",
+      "category": "bracket_white",
+      "train_only_params": {
+        "sigma_base_c": 0.003955,
+        "S_sp_r18": 0.29189,
+        "H_intra_r18": 0.7183,
+        "alpha_coh_h2_r18": 0.02638,
+        "S_sp_mb": 0.25687,
+        "H_intra_mb": 0.54024,
+        "alpha_coh_h2_mb": 0.01155
+      },
+      "conditions": {
+        "clean": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 93.56,
+            "pixel_auroc": 96.9,
+            "pixel_ap": 4.66,
+            "aupro_30": 75.6
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 75.67,
+            "pixel_auroc": 92.08,
+            "pixel_ap": 0.48,
+            "aupro_30": 66.03
+          }
+        }
+      },
+      "elapsed_sec": 7.93
+    },
+    "mpdd/connector": {
+      "dataset": "mpdd",
+      "category": "connector",
+      "train_only_params": {
+        "sigma_base_c": 0.00266,
+        "S_sp_r18": 0.31112,
+        "H_intra_r18": 0.68541,
+        "alpha_coh_h2_r18": 0.02728,
+        "S_sp_mb": 0.2827,
+        "H_intra_mb": 0.52483,
+        "alpha_coh_h2_mb": 0.01321
+      },
+      "conditions": {
+        "clean": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 97.86,
+            "pixel_auroc": 99.17,
+            "pixel_ap": 41.02,
+            "aupro_30": 97.14
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 95.24,
+            "pixel_auroc": 98.82,
+            "pixel_ap": 40.94,
+            "aupro_30": 95.93
+          }
+        }
+      },
+      "elapsed_sec": 8.14
+    },
+    "mpdd/metal_plate": {
+      "dataset": "mpdd",
+      "category": "metal_plate",
+      "train_only_params": {
+        "sigma_base_c": 0.002697,
+        "S_sp_r18": 0.44208,
+        "H_intra_r18": 0.66335,
+        "alpha_coh_h2_r18": 0.0516,
+        "S_sp_mb": 0.47652,
+        "H_intra_mb": 0.44559,
+        "alpha_coh_h2_mb": 0.02705
+      },
+      "conditions": {
+        "clean": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 100.0,
+            "pixel_auroc": 98.65,
+            "pixel_ap": 92.21,
+            "aupro_30": 93.13
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 100.0,
+            "pixel_auroc": 98.97,
+            "pixel_ap": 94.85,
+            "aupro_30": 93.93
+          }
+        }
+      },
+      "elapsed_sec": 6.77
+    },
+    "mpdd/tubes": {
+      "dataset": "mpdd",
+      "category": "tubes",
+      "train_only_params": {
+        "sigma_base_c": 0.019553,
+        "S_sp_r18": 0.48241,
+        "H_intra_r18": 0.6728,
+        "alpha_coh_h2_r18": 0.0632,
+        "S_sp_mb": 0.46552,
+        "H_intra_mb": 0.36762,
+        "alpha_coh_h2_mb": 0.01757
+      },
+      "conditions": {
+        "clean": {
+          "Coh_H2_ResNet18": {
+            "image_auroc": 89.09,
+            "pixel_auroc": 98.03,
+            "pixel_ap": 50.24,
+            "aupro_30": 93.31
+          },
+          "Coh_H2_MobileNetV3": {
+            "image_auroc": 82.02,
+            "pixel_auroc": 95.74,
+            "pixel_ap": 35.93,
+            "aupro_30": 87.23
+          }
+        }
+      },
+      "elapsed_sec": 9.78
+    }
+  },
+  "has_nan_or_inf": false,
+  "peak_vram_mb": 1486.9,
+  "elapsed_sec": 385.1
+}

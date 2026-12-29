@@ -1,0 +1,582 @@
+{
+  "experiment": "train_only_stationarity_diagnostic_24cats",
+  "elapsed_sec": 299.85,
+  "categories": {
+    "mvtec/carpet": {
+      "dataset": "mvtec",
+      "category": "carpet",
+      "resnet18": {
+        "n_train": 280,
+        "S_sp": 0.52574,
+        "E_erg2": 0.91338,
+        "E_erg4": 0.65788,
+        "E_cb": 0.88332,
+        "H_intra": 0.90402,
+        "U_otsu": 0.26348,
+        "alpha_cur_v2": 0.16584
+      },
+      "wide_resnet50": {
+        "n_train": 280,
+        "S_sp": 0.6459,
+        "E_erg2": 0.88393,
+        "E_erg4": 0.6173,
+        "E_cb": 0.91392,
+        "H_intra": 0.90328,
+        "U_otsu": 0.27879,
+        "alpha_cur_v2": 0.25031
+      }
+    },
+    "mvtec/grid": {
+      "dataset": "mvtec",
+      "category": "grid",
+      "resnet18": {
+        "n_train": 264,
+        "S_sp": 0.78276,
+        "E_erg2": 0.85133,
+        "E_erg4": 0.56097,
+        "E_cb": 0.8633,
+        "H_intra": 0.93077,
+        "U_otsu": 0.25077,
+        "alpha_cur_v2": 0.36763
+      },
+      "wide_resnet50": {
+        "n_train": 264,
+        "S_sp": 0.8582,
+        "E_erg2": 0.85705,
+        "E_erg4": 0.54262,
+        "E_cb": 0.8361,
+        "H_intra": 0.94394,
+        "U_otsu": 0.25328,
+        "alpha_cur_v2": 0.44191
+      }
+    },
+    "mvtec/leather": {
+      "dataset": "mvtec",
+      "category": "leather",
+      "resnet18": {
+        "n_train": 245,
+        "S_sp": 0.46923,
+        "E_erg2": 0.88143,
+        "E_erg4": 0.59649,
+        "E_cb": 0.86007,
+        "H_intra": 0.90564,
+        "U_otsu": 0.26014,
+        "alpha_cur_v2": 0.13211
+      },
+      "wide_resnet50": {
+        "n_train": 245,
+        "S_sp": 0.59841,
+        "E_erg2": 0.8636,
+        "E_erg4": 0.59151,
+        "E_cb": 0.90022,
+        "H_intra": 0.91877,
+        "U_otsu": 0.28419,
+        "alpha_cur_v2": 0.21486
+      }
+    },
+    "mvtec/tile": {
+      "dataset": "mvtec",
+      "category": "tile",
+      "resnet18": {
+        "n_train": 230,
+        "S_sp": 0.7376,
+        "E_erg2": 0.90797,
+        "E_erg4": 0.67641,
+        "E_cb": 0.92656,
+        "H_intra": 0.86218,
+        "U_otsu": 0.31905,
+        "alpha_cur_v2": 0.32643
+      },
+      "wide_resnet50": {
+        "n_train": 230,
+        "S_sp": 0.79951,
+        "E_erg2": 0.90578,
+        "E_erg4": 0.66966,
+        "E_cb": 0.94091,
+        "H_intra": 0.88884,
+        "U_otsu": 0.30632,
+        "alpha_cur_v2": 0.38353
+      }
+    },
+    "mvtec/wood": {
+      "dataset": "mvtec",
+      "category": "wood",
+      "resnet18": {
+        "n_train": 247,
+        "S_sp": 0.72762,
+        "E_erg2": 0.88661,
+        "E_erg4": 0.64071,
+        "E_cb": 0.92107,
+        "H_intra": 0.8731,
+        "U_otsu": 0.2989,
+        "alpha_cur_v2": 0.31766
+      },
+      "wide_resnet50": {
+        "n_train": 247,
+        "S_sp": 0.79471,
+        "E_erg2": 0.86626,
+        "E_erg4": 0.59629,
+        "E_cb": 0.93302,
+        "H_intra": 0.88796,
+        "U_otsu": 0.31299,
+        "alpha_cur_v2": 0.37894
+      }
+    },
+    "mvtec/bottle": {
+      "dataset": "mvtec",
+      "category": "bottle",
+      "resnet18": {
+        "n_train": 209,
+        "S_sp": 0.04856,
+        "E_erg2": 0.79824,
+        "E_erg4": 0.48078,
+        "E_cb": 0.89054,
+        "H_intra": 0.57702,
+        "U_otsu": 0.39276,
+        "alpha_cur_v2": 0.00141
+      },
+      "wide_resnet50": {
+        "n_train": 209,
+        "S_sp": 0.05706,
+        "E_erg2": 0.8718,
+        "E_erg4": 0.49781,
+        "E_cb": 0.83485,
+        "H_intra": 0.63934,
+        "U_otsu": 0.35829,
+        "alpha_cur_v2": 0.00195
+      }
+    },
+    "mvtec/cable": {
+      "dataset": "mvtec",
+      "category": "cable",
+      "resnet18": {
+        "n_train": 224,
+        "S_sp": 0.33596,
+        "E_erg2": 0.8467,
+        "E_erg4": 0.5522,
+        "E_cb": 0.9278,
+        "H_intra": 0.60657,
+        "U_otsu": 0.33496,
+        "alpha_cur_v2": 0.06772
+      },
+      "wide_resnet50": {
+        "n_train": 224,
+        "S_sp": 0.38057,
+        "E_erg2": 0.87371,
+        "E_erg4": 0.56648,
+        "E_cb": 0.91426,
+        "H_intra": 0.68498,
+        "U_otsu": 0.36926,
+        "alpha_cur_v2": 0.0869
+      }
+    },
+    "mvtec/capsule": {
+      "dataset": "mvtec",
+      "category": "capsule",
+      "resnet18": {
+        "n_train": 219,
+        "S_sp": 0.0972,
+        "E_erg2": 0.85534,
+        "E_erg4": 0.54429,
+        "E_cb": 0.91051,
+        "H_intra": 0.66428,
+        "U_otsu": 0.2477,
+        "alpha_cur_v2": 0.00567
+      },
+      "wide_resnet50": {
+        "n_train": 219,
+        "S_sp": 0.12118,
+        "E_erg2": 0.84088,
+        "E_erg4": 0.50261,
+        "E_cb": 0.89084,
+        "H_intra": 0.715,
+        "U_otsu": 0.26368,
+        "alpha_cur_v2": 0.00881
+      }
+    },
+    "mvtec/hazelnut": {
+      "dataset": "mvtec",
+      "category": "hazelnut",
+      "resnet18": {
+        "n_train": 391,
+        "S_sp": 0.36225,
+        "E_erg2": 0.88048,
+        "E_erg4": 0.56293,
+        "E_cb": 0.84906,
+        "H_intra": 0.66595,
+        "U_otsu": 0.221,
+        "alpha_cur_v2": 0.07873
+      },
+      "wide_resnet50": {
+        "n_train": 391,
+        "S_sp": 0.43819,
+        "E_erg2": 0.89381,
+        "E_erg4": 0.52442,
+        "E_cb": 0.82773,
+        "H_intra": 0.72346,
+        "U_otsu": 0.17901,
+        "alpha_cur_v2": 0.11521
+      }
+    },
+    "mvtec/metal_nut": {
+      "dataset": "mvtec",
+      "category": "metal_nut",
+      "resnet18": {
+        "n_train": 220,
+        "S_sp": 0.39247,
+        "E_erg2": 0.88665,
+        "E_erg4": 0.61198,
+        "E_cb": 0.89014,
+        "H_intra": 0.60378,
+        "U_otsu": 0.36221,
+        "alpha_cur_v2": 0.09242
+      },
+      "wide_resnet50": {
+        "n_train": 220,
+        "S_sp": 0.40123,
+        "E_erg2": 0.90063,
+        "E_erg4": 0.58547,
+        "E_cb": 0.87856,
+        "H_intra": 0.66867,
+        "U_otsu": 0.36395,
+        "alpha_cur_v2": 0.09659
+      }
+    },
+    "mvtec/pill": {
+      "dataset": "mvtec",
+      "category": "pill",
+      "resnet18": {
+        "n_train": 267,
+        "S_sp": 0.18196,
+        "E_erg2": 0.88778,
+        "E_erg4": 0.56923,
+        "E_cb": 0.86499,
+        "H_intra": 0.63803,
+        "U_otsu": 0.25689,
+        "alpha_cur_v2": 0.01987
+      },
+      "wide_resnet50": {
+        "n_train": 267,
+        "S_sp": 0.22653,
+        "E_erg2": 0.90329,
+        "E_erg4": 0.52532,
+        "E_cb": 0.83516,
+        "H_intra": 0.70807,
+        "U_otsu": 0.27737,
+        "alpha_cur_v2": 0.03079
+      }
+    },
+    "mvtec/screw": {
+      "dataset": "mvtec",
+      "category": "screw",
+      "resnet18": {
+        "n_train": 320,
+        "S_sp": 0.70139,
+        "E_erg2": 0.86293,
+        "E_erg4": 0.56261,
+        "E_cb": 0.91082,
+        "H_intra": 0.69366,
+        "U_otsu": 0.21031,
+        "alpha_cur_v2": 0.29517
+      },
+      "wide_resnet50": {
+        "n_train": 320,
+        "S_sp": 0.74548,
+        "E_erg2": 0.84513,
+        "E_erg4": 0.52073,
+        "E_cb": 0.90773,
+        "H_intra": 0.75194,
+        "U_otsu": 0.23666,
+        "alpha_cur_v2": 0.33345
+      }
+    },
+    "mvtec/toothbrush": {
+      "dataset": "mvtec",
+      "category": "toothbrush",
+      "resnet18": {
+        "n_train": 60,
+        "S_sp": 0.12885,
+        "E_erg2": 0.92257,
+        "E_erg4": 0.57114,
+        "E_cb": 0.88297,
+        "H_intra": 0.63872,
+        "U_otsu": 0.14881,
+        "alpha_cur_v2": 0.00996
+      },
+      "wide_resnet50": {
+        "n_train": 60,
+        "S_sp": 0.17332,
+        "E_erg2": 0.91839,
+        "E_erg4": 0.52464,
+        "E_cb": 0.8699,
+        "H_intra": 0.7043,
+        "U_otsu": 0.19093,
+        "alpha_cur_v2": 0.01802
+      }
+    },
+    "mvtec/transistor": {
+      "dataset": "mvtec",
+      "category": "transistor",
+      "resnet18": {
+        "n_train": 213,
+        "S_sp": 0.32633,
+        "E_erg2": 0.92613,
+        "E_erg4": 0.71348,
+        "E_cb": 0.93732,
+        "H_intra": 0.69696,
+        "U_otsu": 0.28906,
+        "alpha_cur_v2": 0.06389
+      },
+      "wide_resnet50": {
+        "n_train": 213,
+        "S_sp": 0.32681,
+        "E_erg2": 0.91075,
+        "E_erg4": 0.63664,
+        "E_cb": 0.91561,
+        "H_intra": 0.74665,
+        "U_otsu": 0.27319,
+        "alpha_cur_v2": 0.06408
+      }
+    },
+    "mvtec/zipper": {
+      "dataset": "mvtec",
+      "category": "zipper",
+      "resnet18": {
+        "n_train": 240,
+        "S_sp": 0.13084,
+        "E_erg2": 0.93277,
+        "E_erg4": 0.65691,
+        "E_cb": 0.86516,
+        "H_intra": 0.70827,
+        "U_otsu": 0.2287,
+        "alpha_cur_v2": 0.01027
+      },
+      "wide_resnet50": {
+        "n_train": 240,
+        "S_sp": 0.12904,
+        "E_erg2": 0.93552,
+        "E_erg4": 0.61113,
+        "E_cb": 0.86337,
+        "H_intra": 0.72055,
+        "U_otsu": 0.21066,
+        "alpha_cur_v2": 0.00999
+      }
+    },
+    "btad/01": {
+      "dataset": "btad",
+      "category": "01",
+      "resnet18": {
+        "n_train": 400,
+        "S_sp": 0.05629,
+        "E_erg2": 0.76053,
+        "E_erg4": 0.46622,
+        "E_cb": 0.94796,
+        "H_intra": 0.6263,
+        "U_otsu": 0.4317,
+        "alpha_cur_v2": 0.0019
+      },
+      "wide_resnet50": {
+        "n_train": 400,
+        "S_sp": 0.05323,
+        "E_erg2": 0.87106,
+        "E_erg4": 0.52889,
+        "E_cb": 0.93707,
+        "H_intra": 0.68998,
+        "U_otsu": 0.22915,
+        "alpha_cur_v2": 0.0017
+      }
+    },
+    "btad/02": {
+      "dataset": "btad",
+      "category": "02",
+      "resnet18": {
+        "n_train": 399,
+        "S_sp": 0.3801,
+        "E_erg2": 0.84116,
+        "E_erg4": 0.55271,
+        "E_cb": 0.92629,
+        "H_intra": 0.79939,
+        "U_otsu": 0.33018,
+        "alpha_cur_v2": 0.08669
+      },
+      "wide_resnet50": {
+        "n_train": 399,
+        "S_sp": 0.38408,
+        "E_erg2": 0.84009,
+        "E_erg4": 0.53131,
+        "E_cb": 0.92441,
+        "H_intra": 0.80308,
+        "U_otsu": 0.30392,
+        "alpha_cur_v2": 0.08851
+      }
+    },
+    "btad/03": {
+      "dataset": "btad",
+      "category": "03",
+      "resnet18": {
+        "n_train": 1000,
+        "S_sp": 0.09601,
+        "E_erg2": 0.7852,
+        "E_erg4": 0.47658,
+        "E_cb": 0.90331,
+        "H_intra": 0.57513,
+        "U_otsu": 0.37208,
+        "alpha_cur_v2": 0.00553
+      },
+      "wide_resnet50": {
+        "n_train": 1000,
+        "S_sp": 0.11857,
+        "E_erg2": 0.86652,
+        "E_erg4": 0.5136,
+        "E_cb": 0.85326,
+        "H_intra": 0.65414,
+        "U_otsu": 0.31967,
+        "alpha_cur_v2": 0.00844
+      }
+    },
+    "mpdd/bracket_black": {
+      "dataset": "mpdd",
+      "category": "bracket_black",
+      "resnet18": {
+        "n_train": 289,
+        "S_sp": 0.51167,
+        "E_erg2": 0.85829,
+        "E_erg4": 0.57301,
+        "E_cb": 0.937,
+        "H_intra": 0.6787,
+        "U_otsu": 0.22206,
+        "alpha_cur_v2": 0.15709
+      },
+      "wide_resnet50": {
+        "n_train": 289,
+        "S_sp": 0.53477,
+        "E_erg2": 0.85095,
+        "E_erg4": 0.55178,
+        "E_cb": 0.9405,
+        "H_intra": 0.74382,
+        "U_otsu": 0.23317,
+        "alpha_cur_v2": 0.17159
+      }
+    },
+    "mpdd/bracket_brown": {
+      "dataset": "mpdd",
+      "category": "bracket_brown",
+      "resnet18": {
+        "n_train": 185,
+        "S_sp": 0.35815,
+        "E_erg2": 0.83876,
+        "E_erg4": 0.55817,
+        "E_cb": 0.94259,
+        "H_intra": 0.69945,
+        "U_otsu": 0.25271,
+        "alpha_cur_v2": 0.07696
+      },
+      "wide_resnet50": {
+        "n_train": 185,
+        "S_sp": 0.36279,
+        "E_erg2": 0.83579,
+        "E_erg4": 0.54795,
+        "E_cb": 0.95098,
+        "H_intra": 0.76612,
+        "U_otsu": 0.27452,
+        "alpha_cur_v2": 0.07897
+      }
+    },
+    "mpdd/bracket_white": {
+      "dataset": "mpdd",
+      "category": "bracket_white",
+      "resnet18": {
+        "n_train": 110,
+        "S_sp": 0.29189,
+        "E_erg2": 0.83752,
+        "E_erg4": 0.57054,
+        "E_cb": 0.9376,
+        "H_intra": 0.7183,
+        "U_otsu": 0.28104,
+        "alpha_cur_v2": 0.05112
+      },
+      "wide_resnet50": {
+        "n_train": 110,
+        "S_sp": 0.31745,
+        "E_erg2": 0.82583,
+        "E_erg4": 0.54066,
+        "E_cb": 0.93982,
+        "H_intra": 0.75699,
+        "U_otsu": 0.24943,
+        "alpha_cur_v2": 0.06046
+      }
+    },
+    "mpdd/connector": {
+      "dataset": "mpdd",
+      "category": "connector",
+      "resnet18": {
+        "n_train": 128,
+        "S_sp": 0.31112,
+        "E_erg2": 0.83075,
+        "E_erg4": 0.56748,
+        "E_cb": 0.93114,
+        "H_intra": 0.68541,
+        "U_otsu": 0.27576,
+        "alpha_cur_v2": 0.05808
+      },
+      "wide_resnet50": {
+        "n_train": 128,
+        "S_sp": 0.33417,
+        "E_erg2": 0.81793,
+        "E_erg4": 0.53835,
+        "E_cb": 0.93646,
+        "H_intra": 0.75171,
+        "U_otsu": 0.33005,
+        "alpha_cur_v2": 0.067
+      }
+    },
+    "mpdd/metal_plate": {
+      "dataset": "mpdd",
+      "category": "metal_plate",
+      "resnet18": {
+        "n_train": 54,
+        "S_sp": 0.44208,
+        "E_erg2": 0.90051,
+        "E_erg4": 0.61579,
+        "E_cb": 0.87118,
+        "H_intra": 0.66335,
+        "U_otsu": 0.28004,
+        "alpha_cur_v2": 0.11726
+      },
+      "wide_resnet50": {
+        "n_train": 54,
+        "S_sp": 0.43906,
+        "E_erg2": 0.89488,
+        "E_erg4": 0.54563,
+        "E_cb": 0.83998,
+        "H_intra": 0.70841,
+        "U_otsu": 0.24996,
+        "alpha_cur_v2": 0.11566
+      }
+    },
+    "mpdd/tubes": {
+      "dataset": "mpdd",
+      "category": "tubes",
+      "resnet18": {
+        "n_train": 122,
+        "S_sp": 0.48241,
+        "E_erg2": 0.87851,
+        "E_erg4": 0.56262,
+        "E_cb": 0.87374,
+        "H_intra": 0.6728,
+        "U_otsu": 0.16743,
+        "alpha_cur_v2": 0.13963
+      },
+      "wide_resnet50": {
+        "n_train": 122,
+        "S_sp": 0.46382,
+        "E_erg2": 0.86953,
+        "E_erg4": 0.516,
+        "E_cb": 0.86361,
+        "H_intra": 0.73338,
+        "U_otsu": 0.19266,
+        "alpha_cur_v2": 0.12908
+      }
+    }
+  }
+}

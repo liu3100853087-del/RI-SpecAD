@@ -1,0 +1,179 @@
+{
+  "experiment": "Stage3_Pilot_SimpleNet_and_EfficientAD_S",
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "img_size": 256,
+  "pilot_categories": {
+    "mvtec/bottle": {
+      "SimpleNet_WRN50": {
+        "final_ep160": {
+          "train_sec": 96.28,
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.23,
+          "pixel_ap": 67.85,
+          "aupro_30": 92.24
+        },
+        "milestones": {
+          "ep_40": {
+            "train_sec": 28.37,
+            "image_auroc": 100.0,
+            "pixel_auroc": 98.21,
+            "pixel_ap": 67.95,
+            "aupro_30": 91.91
+          },
+          "ep_80": {
+            "train_sec": 50.69,
+            "image_auroc": 99.92,
+            "pixel_auroc": 98.26,
+            "pixel_ap": 68.43,
+            "aupro_30": 92.47
+          },
+          "ep_120": {
+            "train_sec": 73.99,
+            "image_auroc": 100.0,
+            "pixel_auroc": 98.2,
+            "pixel_ap": 67.52,
+            "aupro_30": 92.16
+          },
+          "ep_160": {
+            "train_sec": 96.28,
+            "image_auroc": 100.0,
+            "pixel_auroc": 98.23,
+            "pixel_ap": 67.85,
+            "aupro_30": 92.24
+          }
+        },
+        "feat_extract_sec": 4.92,
+        "head_train_sec_ep160": 91.36,
+        "train_sec_ep160": 96.28,
+        "peak_vram_mb": 5115.4,
+        "head_ckpt_mb": 15.033,
+        "full_infer_ckpt_mb": 278.162
+      },
+      "EfficientAD_S": {
+        "final": {
+          "train_sec": 578.04,
+          "image_auroc": 100.0,
+          "pixel_auroc": 98.82,
+          "pixel_ap": 85.57,
+          "aupro_30": 95.95
+        },
+        "final_step": "step_20000",
+        "milestones": {
+          "step_10000": {
+            "train_sec": 283.27,
+            "image_auroc": 100.0,
+            "pixel_auroc": 98.59,
+            "pixel_ap": 84.19,
+            "aupro_30": 95.13
+          },
+          "step_20000": {
+            "train_sec": 578.04,
+            "image_auroc": 100.0,
+            "pixel_auroc": 98.82,
+            "pixel_ap": 85.57,
+            "aupro_30": 95.95
+          }
+        },
+        "train_sec_final": 578.04,
+        "peak_vram_mb": 6759.9,
+        "full_infer_ckpt_mb": 30.752
+      }
+    },
+    "mvtec/grid": {
+      "SimpleNet_WRN50": {
+        "final_ep160": {
+          "train_sec": 115.1,
+          "image_auroc": 99.92,
+          "pixel_auroc": 98.46,
+          "pixel_ap": 31.39,
+          "aupro_30": 94.39
+        },
+        "milestones": {
+          "ep_40": {
+            "train_sec": 32.93,
+            "image_auroc": 100.0,
+            "pixel_auroc": 98.62,
+            "pixel_ap": 35.06,
+            "aupro_30": 94.93
+          },
+          "ep_80": {
+            "train_sec": 60.67,
+            "image_auroc": 99.92,
+            "pixel_auroc": 98.5,
+            "pixel_ap": 32.79,
+            "aupro_30": 94.56
+          },
+          "ep_120": {
+            "train_sec": 87.86,
+            "image_auroc": 99.67,
+            "pixel_auroc": 98.43,
+            "pixel_ap": 31.34,
+            "aupro_30": 94.24
+          },
+          "ep_160": {
+            "train_sec": 115.1,
+            "image_auroc": 99.92,
+            "pixel_auroc": 98.46,
+            "pixel_ap": 31.39,
+            "aupro_30": 94.39
+          }
+        },
+        "feat_extract_sec": 5.72,
+        "head_train_sec_ep160": 109.38,
+        "train_sec_ep160": 115.1,
+        "peak_vram_mb": 5265.9,
+        "head_ckpt_mb": 15.033,
+        "full_infer_ckpt_mb": 278.162
+      },
+      "EfficientAD_S": {
+        "final": {
+          "train_sec": 562.29,
+          "image_auroc": 99.92,
+          "pixel_auroc": 97.45,
+          "pixel_ap": 46.16,
+          "aupro_30": 93.35
+        },
+        "final_step": "step_20000",
+        "milestones": {
+          "step_10000": {
+            "train_sec": 276.53,
+            "image_auroc": 99.83,
+            "pixel_auroc": 97.26,
+            "pixel_ap": 45.91,
+            "aupro_30": 92.64
+          },
+          "step_20000": {
+            "train_sec": 562.29,
+            "image_auroc": 99.92,
+            "pixel_auroc": 97.45,
+            "pixel_ap": 46.16,
+            "aupro_30": 93.35
+          }
+        },
+        "train_sec_final": 562.29,
+        "peak_vram_mb": 5047.0,
+        "full_infer_ckpt_mb": 30.752
+      }
+    }
+  },
+  "idle_latency": {
+    "SimpleNet_WRN50": {
+      "gpu_ms": 17.18,
+      "gpu_fps": 58.2,
+      "cpu_8t_ms": 212.77,
+      "cpu_8t_fps": 4.7,
+      "cpu_1t_ms": 619.08,
+      "cpu_1t_fps": 1.62
+    },
+    "EfficientAD_S": {
+      "gpu_ms": 33.57,
+      "gpu_fps": 29.8,
+      "cpu_8t_ms": 205.47,
+      "cpu_8t_fps": 4.87,
+      "cpu_1t_ms": 690.58,
+      "cpu_1t_fps": 1.45
+    }
+  },
+  "has_nan_or_inf": false,
+  "elapsed_sec": 1461.24
+}

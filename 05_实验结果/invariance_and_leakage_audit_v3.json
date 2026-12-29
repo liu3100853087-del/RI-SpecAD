@@ -1,0 +1,76 @@
+{
+  "experiment": "RI_SpecAD_v3_Coh_H2_invariance_and_leakage_audit",
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "d4_audit": {
+    "n_images": 20,
+    "baseline_s_sp": 0.678365,
+    "baseline_h_intra": 0.697795,
+    "baseline_alpha_coh_h2": 0.134442,
+    "h_intra_feature_grid_max_abs_diff": 0.0,
+    "s_sp_feature_grid_max_abs_diff": 1.895e-07,
+    "alpha_c_feature_grid_max_abs_diff": 7.51e-08,
+    "opt_worst_rel_l2_err": 7.341e-05,
+    "opt_worst_patch_cos_sim": 1.0,
+    "passed": true,
+    "per_d4": {
+      "rot_90": {
+        "opt_rel_l2_err": 7.341e-05,
+        "opt_cos_sim": 1.0,
+        "h_intra_abs_diff": 0.0,
+        "alpha_c_abs_diff": 7.51e-08
+      },
+      "rot_180": {
+        "opt_rel_l2_err": 3.009e-05,
+        "opt_cos_sim": 1.0,
+        "h_intra_abs_diff": 0.0,
+        "alpha_c_abs_diff": 0.0
+      },
+      "rot_270": {
+        "opt_rel_l2_err": 2.541e-05,
+        "opt_cos_sim": 1.0,
+        "h_intra_abs_diff": 0.0,
+        "alpha_c_abs_diff": 7.51e-08
+      },
+      "hflip": {
+        "opt_rel_l2_err": 1.641e-05,
+        "opt_cos_sim": 1.0,
+        "h_intra_abs_diff": 0.0,
+        "alpha_c_abs_diff": 0.0
+      },
+      "hflip_rot90": {
+        "opt_rel_l2_err": 3.508e-05,
+        "opt_cos_sim": 1.0,
+        "h_intra_abs_diff": 0.0,
+        "alpha_c_abs_diff": 7.51e-08
+      },
+      "hflip_rot180": {
+        "opt_rel_l2_err": 3.961e-05,
+        "opt_cos_sim": 1.0,
+        "h_intra_abs_diff": 0.0,
+        "alpha_c_abs_diff": 0.0
+      },
+      "hflip_rot270": {
+        "opt_rel_l2_err": 5.993e-05,
+        "opt_cos_sim": 1.0,
+        "h_intra_abs_diff": 0.0,
+        "alpha_c_abs_diff": 7.51e-08
+      }
+    }
+  },
+  "differential_leakage_probe": {
+    "train_only_sigma_base": 0.014674,
+    "train_only_S_sp": 0.368281,
+    "train_only_H_intra": 0.607007,
+    "train_only_alpha_c": 0.029984,
+    "max_diff_sigma_base": 0.0,
+    "max_diff_s_sp": 0.0,
+    "max_diff_h_intra": 0.0,
+    "max_diff_alpha_c": 0.0,
+    "max_diff_bank": 0.0,
+    "max_diff_other_test_scores": 0.0,
+    "max_diff_other_test_maps": 0.0,
+    "perturbed_sample0_score_delta": 0.128835,
+    "passed": true
+  },
+  "elapsed_sec": 16.59
+}

@@ -1,0 +1,691 @@
+{
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "categories": [
+    "screw",
+    "metal_nut",
+    "tile",
+    "grid"
+  ],
+  "alpha_freq": 0.25,
+  "full_shot": {
+    "Heavy_Ref_WideResNet50": {
+      "per_category": {
+        "screw": {
+          "image_auroc": 77.11,
+          "pixel_auroc": 87.42,
+          "pixel_ap": 12.88,
+          "aupro_30": 63.81
+        },
+        "metal_nut": {
+          "image_auroc": 99.56,
+          "pixel_auroc": 98.19,
+          "pixel_ap": 86.02,
+          "aupro_30": 91.62
+        },
+        "tile": {
+          "image_auroc": 99.78,
+          "pixel_auroc": 96.62,
+          "pixel_ap": 62.39,
+          "aupro_30": 88.4
+        },
+        "grid": {
+          "image_auroc": 68.42,
+          "pixel_auroc": 96.25,
+          "pixel_ap": 26.01,
+          "aupro_30": 87.76
+        }
+      },
+      "mean_image_auroc": 86.22,
+      "mean_pixel_auroc": 94.62,
+      "mean_pixel_ap": 46.82,
+      "mean_aupro_30": 82.9,
+      "bank_mb_per_cat": 12.0
+    },
+    "Edge_Base_ResNet18": {
+      "per_category": {
+        "screw": {
+          "image_auroc": 75.88,
+          "pixel_auroc": 93.68,
+          "pixel_ap": 15.52,
+          "aupro_30": 78.95
+        },
+        "metal_nut": {
+          "image_auroc": 99.76,
+          "pixel_auroc": 96.2,
+          "pixel_ap": 76.67,
+          "aupro_30": 90.72
+        },
+        "tile": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 95.07,
+          "pixel_ap": 45.82,
+          "aupro_30": 85.66
+        },
+        "grid": {
+          "image_auroc": 84.21,
+          "pixel_auroc": 96.17,
+          "pixel_ap": 28.2,
+          "aupro_30": 87.37
+        }
+      },
+      "mean_image_auroc": 89.96,
+      "mean_pixel_auroc": 95.28,
+      "mean_pixel_ap": 41.55,
+      "mean_aupro_30": 85.68,
+      "bank_mb_per_cat": 3.0
+    },
+    "Pilot_v1_Cartesian_ResNet18": {
+      "per_category": {
+        "screw": {
+          "image_auroc": 77.6,
+          "pixel_auroc": 93.35,
+          "pixel_ap": 13.86,
+          "aupro_30": 77.48
+        },
+        "metal_nut": {
+          "image_auroc": 99.71,
+          "pixel_auroc": 95.77,
+          "pixel_ap": 76.96,
+          "aupro_30": 89.95
+        },
+        "tile": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 95.44,
+          "pixel_ap": 49.1,
+          "aupro_30": 86.5
+        },
+        "grid": {
+          "image_auroc": 90.06,
+          "pixel_auroc": 98.23,
+          "pixel_ap": 35.1,
+          "aupro_30": 93.1
+        }
+      },
+      "mean_image_auroc": 91.84,
+      "mean_pixel_auroc": 95.7,
+      "mean_pixel_ap": 43.75,
+      "mean_aupro_30": 86.76,
+      "bank_mb_per_cat": 3.14
+    },
+    "Proposed_v2_RISpecAD_ResNet18": {
+      "per_category": {
+        "screw": {
+          "image_auroc": 78.91,
+          "pixel_auroc": 93.57,
+          "pixel_ap": 14.6,
+          "aupro_30": 79.12
+        },
+        "metal_nut": {
+          "image_auroc": 99.61,
+          "pixel_auroc": 96.06,
+          "pixel_ap": 77.42,
+          "aupro_30": 89.76
+        },
+        "tile": {
+          "image_auroc": 100.0,
+          "pixel_auroc": 95.61,
+          "pixel_ap": 51.61,
+          "aupro_30": 86.82
+        },
+        "grid": {
+          "image_auroc": 90.64,
+          "pixel_auroc": 98.11,
+          "pixel_ap": 35.04,
+          "aupro_30": 93.33
+        }
+      },
+      "mean_image_auroc": 92.29,
+      "mean_pixel_auroc": 95.84,
+      "mean_pixel_ap": 44.67,
+      "mean_aupro_30": 87.26,
+      "bank_mb_per_cat": 3.12
+    },
+    "Edge_Base_MobileNetV3": {
+      "per_category": {
+        "screw": {
+          "image_auroc": 80.14,
+          "pixel_auroc": 96.91,
+          "pixel_ap": 19.49,
+          "aupro_30": 87.06
+        },
+        "metal_nut": {
+          "image_auroc": 98.68,
+          "pixel_auroc": 95.75,
+          "pixel_ap": 79.96,
+          "aupro_30": 90.48
+        },
+        "tile": {
+          "image_auroc": 99.31,
+          "pixel_auroc": 97.53,
+          "pixel_ap": 81.72,
+          "aupro_30": 90.11
+        },
+        "grid": {
+          "image_auroc": 65.91,
+          "pixel_auroc": 91.38,
+          "pixel_ap": 16.99,
+          "aupro_30": 77.23
+        }
+      },
+      "mean_image_auroc": 86.01,
+      "mean_pixel_auroc": 95.39,
+      "mean_pixel_ap": 49.54,
+      "mean_aupro_30": 86.22,
+      "bank_mb_per_cat": 0.56
+    },
+    "Proposed_v2_RISpecAD_MobileNetV3": {
+      "per_category": {
+        "screw": {
+          "image_auroc": 75.43,
+          "pixel_auroc": 96.69,
+          "pixel_ap": 19.51,
+          "aupro_30": 87.12
+        },
+        "metal_nut": {
+          "image_auroc": 98.78,
+          "pixel_auroc": 95.83,
+          "pixel_ap": 80.26,
+          "aupro_30": 89.54
+        },
+        "tile": {
+          "image_auroc": 99.46,
+          "pixel_auroc": 97.65,
+          "pixel_ap": 83.02,
+          "aupro_30": 90.24
+        },
+        "grid": {
+          "image_auroc": 66.92,
+          "pixel_auroc": 95.95,
+          "pixel_ap": 21.01,
+          "aupro_30": 86.57
+        }
+      },
+      "mean_image_auroc": 85.15,
+      "mean_pixel_auroc": 96.53,
+      "mean_pixel_ap": 50.95,
+      "mean_aupro_30": 88.37,
+      "bank_mb_per_cat": 0.69
+    },
+    "Ablation_v2_OpticalOnly": {
+      "per_category": {
+        "screw": {
+          "image_auroc": 56.79,
+          "pixel_auroc": 40.51,
+          "pixel_ap": 0.2,
+          "aupro_30": 10.32
+        },
+        "metal_nut": {
+          "image_auroc": 74.88,
+          "pixel_auroc": 84.94,
+          "pixel_ap": 32.76,
+          "aupro_30": 28.74
+        },
+        "tile": {
+          "image_auroc": 93.65,
+          "pixel_auroc": 84.48,
+          "pixel_ap": 52.51,
+          "aupro_30": 70.61
+        },
+        "grid": {
+          "image_auroc": 67.25,
+          "pixel_auroc": 93.9,
+          "pixel_ap": 24.29,
+          "aupro_30": 84.84
+        }
+      },
+      "mean_image_auroc": 73.14,
+      "mean_pixel_auroc": 75.96,
+      "mean_pixel_ap": 27.44,
+      "mean_aupro_30": 48.63,
+      "bank_mb_per_cat": 0.12
+    }
+  },
+  "four_shot": {
+    "Edge_Base_ResNet18": {
+      "per_category": {
+        "screw": {
+          "image_auroc_mean": 49.19,
+          "image_auroc_sd": 2.35,
+          "pixel_ap_mean": 1.17,
+          "pixel_ap_sd": 0.17,
+          "aupro_30_mean": 56.15,
+          "aupro_30_sd": 2.32
+        },
+        "metal_nut": {
+          "image_auroc_mean": 97.28,
+          "image_auroc_sd": 1.0,
+          "pixel_ap_mean": 71.24,
+          "pixel_ap_sd": 3.71,
+          "aupro_30_mean": 85.49,
+          "aupro_30_sd": 1.34
+        },
+        "tile": {
+          "image_auroc_mean": 98.68,
+          "image_auroc_sd": 0.59,
+          "pixel_ap_mean": 45.54,
+          "pixel_ap_sd": 1.07,
+          "aupro_30_mean": 85.3,
+          "aupro_30_sd": 0.86
+        },
+        "grid": {
+          "image_auroc_mean": 51.32,
+          "image_auroc_sd": 3.8,
+          "pixel_ap_mean": 2.75,
+          "pixel_ap_sd": 0.48,
+          "aupro_30_mean": 35.3,
+          "aupro_30_sd": 5.48
+        }
+      },
+      "mean_image_auroc_mean": 74.12,
+      "mean_image_auroc_sd": 0.34,
+      "mean_pixel_auroc_mean": 86.08,
+      "mean_pixel_auroc_sd": 0.4,
+      "mean_pixel_ap_mean": 30.18,
+      "mean_pixel_ap_sd": 0.75,
+      "mean_aupro_30_mean": 65.56,
+      "mean_aupro_30_sd": 0.96
+    },
+    "Proposed_v2_RISpecAD_ResNet18": {
+      "per_category": {
+        "screw": {
+          "image_auroc_mean": 48.94,
+          "image_auroc_sd": 2.4,
+          "pixel_ap_mean": 1.13,
+          "pixel_ap_sd": 0.17,
+          "aupro_30_mean": 55.04,
+          "aupro_30_sd": 2.42
+        },
+        "metal_nut": {
+          "image_auroc_mean": 97.26,
+          "image_auroc_sd": 0.77,
+          "pixel_ap_mean": 73.48,
+          "pixel_ap_sd": 3.22,
+          "aupro_30_mean": 85.5,
+          "aupro_30_sd": 1.2
+        },
+        "tile": {
+          "image_auroc_mean": 99.09,
+          "image_auroc_sd": 0.45,
+          "pixel_ap_mean": 52.1,
+          "pixel_ap_sd": 1.31,
+          "aupro_30_mean": 86.72,
+          "aupro_30_sd": 0.73
+        },
+        "grid": {
+          "image_auroc_mean": 54.05,
+          "image_auroc_sd": 3.26,
+          "pixel_ap_mean": 3.92,
+          "pixel_ap_sd": 0.8,
+          "aupro_30_mean": 41.66,
+          "aupro_30_sd": 6.03
+        }
+      },
+      "mean_image_auroc_mean": 74.84,
+      "mean_image_auroc_sd": 0.31,
+      "mean_pixel_auroc_mean": 87.45,
+      "mean_pixel_auroc_sd": 0.45,
+      "mean_pixel_ap_mean": 32.66,
+      "mean_pixel_ap_sd": 0.72,
+      "mean_aupro_30_mean": 67.23,
+      "mean_aupro_30_sd": 1.07
+    },
+    "Edge_Base_ResNet18_RotAug": {
+      "per_category": {
+        "screw": {
+          "image_auroc_mean": 63.28,
+          "image_auroc_sd": 13.11,
+          "pixel_ap_mean": 5.82,
+          "pixel_ap_sd": 3.59,
+          "aupro_30_mean": 74.95,
+          "aupro_30_sd": 7.62
+        },
+        "metal_nut": {
+          "image_auroc_mean": 97.18,
+          "image_auroc_sd": 2.01,
+          "pixel_ap_mean": 68.9,
+          "pixel_ap_sd": 4.45,
+          "aupro_30_mean": 85.8,
+          "aupro_30_sd": 1.88
+        },
+        "tile": {
+          "image_auroc_mean": 98.88,
+          "image_auroc_sd": 0.63,
+          "pixel_ap_mean": 45.21,
+          "pixel_ap_sd": 0.85,
+          "aupro_30_mean": 85.3,
+          "aupro_30_sd": 0.62
+        },
+        "grid": {
+          "image_auroc_mean": 61.32,
+          "image_auroc_sd": 6.39,
+          "pixel_ap_mean": 8.58,
+          "pixel_ap_sd": 4.9,
+          "aupro_30_mean": 49.96,
+          "aupro_30_sd": 11.92
+        }
+      },
+      "mean_image_auroc_mean": 80.17,
+      "mean_image_auroc_sd": 2.49,
+      "mean_pixel_auroc_mean": 90.18,
+      "mean_pixel_auroc_sd": 0.54,
+      "mean_pixel_ap_mean": 32.13,
+      "mean_pixel_ap_sd": 0.95,
+      "mean_aupro_30_mean": 74.0,
+      "mean_aupro_30_sd": 1.21
+    },
+    "Proposed_v2_RISpecAD_ResNet18_RotAug": {
+      "per_category": {
+        "screw": {
+          "image_auroc_mean": 62.59,
+          "image_auroc_sd": 12.85,
+          "pixel_ap_mean": 5.53,
+          "pixel_ap_sd": 3.28,
+          "aupro_30_mean": 73.85,
+          "aupro_30_sd": 7.52
+        },
+        "metal_nut": {
+          "image_auroc_mean": 97.28,
+          "image_auroc_sd": 1.86,
+          "pixel_ap_mean": 70.94,
+          "pixel_ap_sd": 4.01,
+          "aupro_30_mean": 85.69,
+          "aupro_30_sd": 1.69
+        },
+        "tile": {
+          "image_auroc_mean": 99.07,
+          "image_auroc_sd": 0.58,
+          "pixel_ap_mean": 51.82,
+          "pixel_ap_sd": 1.1,
+          "aupro_30_mean": 86.68,
+          "aupro_30_sd": 0.48
+        },
+        "grid": {
+          "image_auroc_mean": 64.16,
+          "image_auroc_sd": 4.16,
+          "pixel_ap_mean": 12.26,
+          "pixel_ap_sd": 6.7,
+          "aupro_30_mean": 58.99,
+          "aupro_30_sd": 12.66
+        }
+      },
+      "mean_image_auroc_mean": 80.78,
+      "mean_image_auroc_sd": 2.94,
+      "mean_pixel_auroc_mean": 91.54,
+      "mean_pixel_auroc_sd": 0.52,
+      "mean_pixel_ap_mean": 35.14,
+      "mean_pixel_ap_sd": 0.76,
+      "mean_aupro_30_mean": 76.3,
+      "mean_aupro_30_sd": 1.57
+    }
+  },
+  "latency": {
+    "Heavy_Ref_WideResNet50": {
+      "gpu_ms_per_img": 11.57,
+      "gpu_fps": 86.5,
+      "cpu_ms_per_img": 177.16,
+      "cpu_fps": 5.64
+    },
+    "Edge_Base_ResNet18": {
+      "gpu_ms_per_img": 13.72,
+      "gpu_fps": 72.9,
+      "cpu_ms_per_img": 137.81,
+      "cpu_fps": 7.26
+    },
+    "Pilot_v1_Cartesian_ResNet18": {
+      "gpu_ms_per_img": 15.68,
+      "gpu_fps": 63.8,
+      "cpu_ms_per_img": 56.48,
+      "cpu_fps": 17.7
+    },
+    "Proposed_v2_RISpecAD_ResNet18": {
+      "gpu_ms_per_img": 20.22,
+      "gpu_fps": 49.5,
+      "cpu_ms_per_img": 107.0,
+      "cpu_fps": 9.35
+    },
+    "Edge_Base_MobileNetV3": {
+      "gpu_ms_per_img": 14.86,
+      "gpu_fps": 67.3,
+      "cpu_ms_per_img": 22.17,
+      "cpu_fps": 45.1
+    },
+    "Proposed_v2_RISpecAD_MobileNetV3": {
+      "gpu_ms_per_img": 22.22,
+      "gpu_fps": 45.0,
+      "cpu_ms_per_img": 32.27,
+      "cpu_fps": 30.99
+    },
+    "Ablation_v2_OpticalOnly": {
+      "gpu_ms_per_img": 12.35,
+      "gpu_fps": 81.0,
+      "cpu_ms_per_img": 18.28,
+      "cpu_fps": 54.71
+    }
+  },
+  "paired_bootstrap": {
+    "Proposed_v2_RISpecAD_ResNet18_vs_Edge_Base_ResNet18": {
+      "screw": {
+        "delta_image_auroc": {
+          "mean_diff": 0.02977290428366469,
+          "ci95": [
+            -0.031568969051035095,
+            0.09039249846279979
+          ],
+          "p_two_sided": 0.354
+        },
+        "delta_pixel_ap": {
+          "mean_diff": -0.00929242680706987,
+          "ci95": [
+            -0.02230079446580795,
+            0.0034313254785077268
+          ],
+          "p_two_sided": 0.163
+        }
+      },
+      "metal_nut": {
+        "delta_image_auroc": {
+          "mean_diff": -0.0015078201368523936,
+          "ci95": [
+            -0.007331378299120228,
+            0.00245601173020521
+          ],
+          "p_two_sided": 0.68
+        },
+        "delta_pixel_ap": {
+          "mean_diff": 0.007487228308374437,
+          "ci95": [
+            0.0035565215494721995,
+            0.012060246717061015
+          ],
+          "p_two_sided": 0.0
+        }
+      },
+      "tile": {
+        "delta_image_auroc": {
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_two_sided": 1.0
+        },
+        "delta_pixel_ap": {
+          "mean_diff": 0.05716533123504463,
+          "ci95": [
+            0.03454818407170555,
+            0.08123373556394753
+          ],
+          "p_two_sided": 0.0
+        }
+      },
+      "grid": {
+        "delta_image_auroc": {
+          "mean_diff": 0.06466750208855472,
+          "ci95": [
+            0.022535505430242218,
+            0.11781537176274012
+          ],
+          "p_two_sided": 0.003
+        },
+        "delta_pixel_ap": {
+          "mean_diff": 0.06784496364959242,
+          "ci95": [
+            0.04667819644082224,
+            0.09196834475126137
+          ],
+          "p_two_sided": 0.0
+        }
+      }
+    },
+    "Proposed_v2_RISpecAD_ResNet18_vs_Pilot_v1_Cartesian_ResNet18": {
+      "screw": {
+        "delta_image_auroc": {
+          "mean_diff": 0.012451219512195123,
+          "ci95": [
+            -0.039557286329165886,
+            0.06333777413404379
+          ],
+          "p_two_sided": 0.637
+        },
+        "delta_pixel_ap": {
+          "mean_diff": 0.007419467592406386,
+          "ci95": [
+            -0.006523545374354277,
+            0.02444603029014506
+          ],
+          "p_two_sided": 0.361
+        }
+      },
+      "metal_nut": {
+        "delta_image_auroc": {
+          "mean_diff": -0.0009677419354838701,
+          "ci95": [
+            -0.004887585532746819,
+            0.0019550342130987275
+          ],
+          "p_two_sided": 0.789
+        },
+        "delta_pixel_ap": {
+          "mean_diff": 0.004650956002694474,
+          "ci95": [
+            0.0006889865261451078,
+            0.008918421302393953
+          ],
+          "p_two_sided": 0.02
+        }
+      },
+      "tile": {
+        "delta_image_auroc": {
+          "mean_diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_two_sided": 1.0
+        },
+        "delta_pixel_ap": {
+          "mean_diff": 0.02448274567731278,
+          "ci95": [
+            0.01427376758408489,
+            0.03556499132917844
+          ],
+          "p_two_sided": 0.0
+        }
+      },
+      "grid": {
+        "delta_image_auroc": {
+          "mean_diff": 0.005847953216374268,
+          "ci95": [
+            -0.021741854636591475,
+            0.03508771929824561
+          ],
+          "p_two_sided": 0.687
+        },
+        "delta_pixel_ap": {
+          "mean_diff": 0.00045661171031776717,
+          "ci95": [
+            -0.014426839145524402,
+            0.018266962787289148
+          ],
+          "p_two_sided": 0.999
+        }
+      }
+    },
+    "Proposed_v2_RISpecAD_MobileNetV3_vs_Edge_Base_MobileNetV3": {
+      "screw": {
+        "delta_image_auroc": {
+          "mean_diff": -0.04731123180979709,
+          "ci95": [
+            -0.12277105964336954,
+            0.024825783972125263
+          ],
+          "p_two_sided": 0.224
+        },
+        "delta_pixel_ap": {
+          "mean_diff": -0.0002962507616282884,
+          "ci95": [
+            -0.020184583539718286,
+            0.019275003543078758
+          ],
+          "p_two_sided": 0.946
+        }
+      },
+      "metal_nut": {
+        "delta_image_auroc": {
+          "mean_diff": 0.001080156402737047,
+          "ci95": [
+            -0.003421309872922773,
+            0.006353861192570864
+          ],
+          "p_two_sided": 0.731
+        },
+        "delta_pixel_ap": {
+          "mean_diff": 0.002925124051824083,
+          "ci95": [
+            -0.0014587118479672146,
+            0.007559113169669063
+          ],
+          "p_two_sided": 0.195
+        }
+      },
+      "tile": {
+        "delta_image_auroc": {
+          "mean_diff": 0.0014410173160173147,
+          "ci95": [
+            0.0,
+            0.005050505050505083
+          ],
+          "p_two_sided": 0.393
+        },
+        "delta_pixel_ap": {
+          "mean_diff": 0.012979146897371579,
+          "ci95": [
+            0.004832113222742499,
+            0.02326171598590603
+          ],
+          "p_two_sided": 0.0
+        }
+      },
+      "grid": {
+        "delta_image_auroc": {
+          "mean_diff": 0.010221804511278196,
+          "ci95": [
+            -0.0451336675020886,
+            0.06265664160400997
+          ],
+          "p_two_sided": 0.706
+        },
+        "delta_pixel_ap": {
+          "mean_diff": 0.04122868066396724,
+          "ci95": [
+            0.02733689682284562,
+            0.05771246169489331
+          ],
+          "p_two_sided": 0.0
+        }
+      }
+    }
+  },
+  "peak_vram_mb": 5712.3,
+  "elapsed_sec": 521.97
+}

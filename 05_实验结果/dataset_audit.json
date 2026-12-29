@@ -1,0 +1,727 @@
+{
+  "mvtec_ad": {
+    "num_categories": 15,
+    "total_images": 5354,
+    "total_train": 3629,
+    "total_test_good": 467,
+    "total_test_defect": 1258,
+    "total_corrupt": 0,
+    "total_missing_masks": 0,
+    "total_md5_overlaps": 0,
+    "categories": {
+      "bottle": {
+        "dataset": "mvtec_ad",
+        "category": "bottle",
+        "native_sizes_hw": [
+          [
+            900,
+            900
+          ]
+        ],
+        "color_modes": [
+          "RGB"
+        ],
+        "train_good": 209,
+        "test_good": 20,
+        "test_defect_total": 63,
+        "defects": {
+          "broken_large": {
+            "test_images": 20,
+            "gt_masks_valid": 20
+          },
+          "broken_small": {
+            "test_images": 22,
+            "gt_masks_valid": 22
+          },
+          "contamination": {
+            "test_images": 21,
+            "gt_masks_valid": 21
+          }
+        },
+        "missing_masks": [],
+        "corrupt_files": [],
+        "train_test_md5_overlap": 0,
+        "total_images": 292
+      },
+      "cable": {
+        "dataset": "mvtec_ad",
+        "category": "cable",
+        "native_sizes_hw": [
+          [
+            1024,
+            1024
+          ]
+        ],
+        "color_modes": [
+          "RGB"
+        ],
+        "train_good": 224,
+        "test_good": 58,
+        "test_defect_total": 92,
+        "defects": {
+          "bent_wire": {
+            "test_images": 13,
+            "gt_masks_valid": 13
+          },
+          "cable_swap": {
+            "test_images": 12,
+            "gt_masks_valid": 12
+          },
+          "combined": {
+            "test_images": 11,
+            "gt_masks_valid": 11
+          },
+          "cut_inner_insulation": {
+            "test_images": 14,
+            "gt_masks_valid": 14
+          },
+          "cut_outer_insulation": {
+            "test_images": 10,
+            "gt_masks_valid": 10
+          },
+          "missing_cable": {
+            "test_images": 12,
+            "gt_masks_valid": 12
+          },
+          "missing_wire": {
+            "test_images": 10,
+            "gt_masks_valid": 10
+          },
+          "poke_insulation": {
+            "test_images": 10,
+            "gt_masks_valid": 10
+          }
+        },
+        "missing_masks": [],
+        "corrupt_files": [],
+        "train_test_md5_overlap": 0,
+        "total_images": 374
+      },
+      "capsule": {
+        "dataset": "mvtec_ad",
+        "category": "capsule",
+        "native_sizes_hw": [
+          [
+            1000,
+            1000
+          ]
+        ],
+        "color_modes": [
+          "RGB"
+        ],
+        "train_good": 219,
+        "test_good": 23,
+        "test_defect_total": 109,
+        "defects": {
+          "crack": {
+            "test_images": 23,
+            "gt_masks_valid": 23
+          },
+          "faulty_imprint": {
+            "test_images": 22,
+            "gt_masks_valid": 22
+          },
+          "poke": {
+            "test_images": 21,
+            "gt_masks_valid": 21
+          },
+          "scratch": {
+            "test_images": 23,
+            "gt_masks_valid": 23
+          },
+          "squeeze": {
+            "test_images": 20,
+            "gt_masks_valid": 20
+          }
+        },
+        "missing_masks": [],
+        "corrupt_files": [],
+        "train_test_md5_overlap": 0,
+        "total_images": 351
+      },
+      "carpet": {
+        "dataset": "mvtec_ad",
+        "category": "carpet",
+        "native_sizes_hw": [
+          [
+            1024,
+            1024
+          ]
+        ],
+        "color_modes": [
+          "RGB"
+        ],
+        "train_good": 280,
+        "test_good": 28,
+        "test_defect_total": 89,
+        "defects": {
+          "color": {
+            "test_images": 19,
+            "gt_masks_valid": 19
+          },
+          "cut": {
+            "test_images": 17,
+            "gt_masks_valid": 17
+          },
+          "hole": {
+            "test_images": 17,
+            "gt_masks_valid": 17
+          },
+          "metal_contamination": {
+            "test_images": 17,
+            "gt_masks_valid": 17
+          },
+          "thread": {
+            "test_images": 19,
+            "gt_masks_valid": 19
+          }
+        },
+        "missing_masks": [],
+        "corrupt_files": [],
+        "train_test_md5_overlap": 0,
+        "total_images": 397
+      },
+      "grid": {
+        "dataset": "mvtec_ad",
+        "category": "grid",
+        "native_sizes_hw": [
+          [
+            1024,
+            1024
+          ]
+        ],
+        "color_modes": [
+          "L"
+        ],
+        "train_good": 264,
+        "test_good": 21,
+        "test_defect_total": 57,
+        "defects": {
+          "bent": {
+            "test_images": 12,
+            "gt_masks_valid": 12
+          },
+          "broken": {
+            "test_images": 12,
+            "gt_masks_valid": 12
+          },
+          "glue": {
+            "test_images": 11,
+            "gt_masks_valid": 11
+          },
+          "metal_contamination": {
+            "test_images": 11,
+            "gt_masks_valid": 11
+          },
+          "thread": {
+            "test_images": 11,
+            "gt_masks_valid": 11
+          }
+        },
+        "missing_masks": [],
+        "corrupt_files": [],
+        "train_test_md5_overlap": 0,
+        "total_images": 342
+      },
+      "hazelnut": {
+        "dataset": "mvtec_ad",
+        "category": "hazelnut",
+        "native_sizes_hw": [
+          [
+            1024,
+            1024
+          ]
+        ],
+        "color_modes": [
+          "RGB"
+        ],
+        "train_good": 391,
+        "test_good": 40,
+        "test_defect_total": 70,
+        "defects": {
+          "crack": {
+            "test_images": 18,
+            "gt_masks_valid": 18
+          },
+          "cut": {
+            "test_images": 17,
+            "gt_masks_valid": 17
+          },
+          "hole": {
+            "test_images": 18,
+            "gt_masks_valid": 18
+          },
+          "print": {
+            "test_images": 17,
+            "gt_masks_valid": 17
+          }
+        },
+        "missing_masks": [],
+        "corrupt_files": [],
+        "train_test_md5_overlap": 0,
+        "total_images": 501
+      },
+      "leather": {
+        "dataset": "mvtec_ad",
+        "category": "leather",
+        "native_sizes_hw": [
+          [
+            1024,
+            1024
+          ]
+        ],
+        "color_modes": [
+          "RGB"
+        ],
+        "train_good": 245,
+        "test_good": 32,
+        "test_defect_total": 92,
+        "defects": {
+          "color": {
+            "test_images": 19,
+            "gt_masks_valid": 19
+          },
+          "cut": {
+            "test_images": 19,
+            "gt_masks_valid": 19
+          },
+          "fold": {
+            "test_images": 17,
+            "gt_masks_valid": 17
+          },
+          "glue": {
+            "test_images": 19,
+            "gt_masks_valid": 19
+          },
+          "poke": {
+            "test_images": 18,
+            "gt_masks_valid": 18
+          }
+        },
+        "missing_masks": [],
+        "corrupt_files": [],
+        "train_test_md5_overlap": 0,
+        "total_images": 369
+      },
+      "metal_nut": {
+        "dataset": "mvtec_ad",
+        "category": "metal_nut",
+        "native_sizes_hw": [
+          [
+            700,
+            700
+          ]
+        ],
+        "color_modes": [
+          "RGB"
+        ],
+        "train_good": 220,
+        "test_good": 22,
+        "test_defect_total": 93,
+        "defects": {
+          "bent": {
+            "test_images": 25,
+            "gt_masks_valid": 25
+          },
+          "color": {
+            "test_images": 22,
+            "gt_masks_valid": 22
+          },
+          "flip": {
+            "test_images": 23,
+            "gt_masks_valid": 23
+          },
+          "scratch": {
+            "test_images": 23,
+            "gt_masks_valid": 23
+          }
+        },
+        "missing_masks": [],
+        "corrupt_files": [],
+        "train_test_md5_overlap": 0,
+        "total_images": 335
+      },
+      "pill": {
+        "dataset": "mvtec_ad",
+        "category": "pill",
+        "native_sizes_hw": [
+          [
+            800,
+            800
+          ]
+        ],
+        "color_modes": [
+          "RGB"
+        ],
+        "train_good": 267,
+        "test_good": 26,
+        "test_defect_total": 141,
+        "defects": {
+          "color": {
+            "test_images": 25,
+            "gt_masks_valid": 25
+          },
+          "combined": {
+            "test_images": 17,
+            "gt_masks_valid": 17
+          },
+          "contamination": {
+            "test_images": 21,
+            "gt_masks_valid": 21
+          },
+          "crack": {
+            "test_images": 26,
+            "gt_masks_valid": 26
+          },
+          "faulty_imprint": {
+            "test_images": 19,
+            "gt_masks_valid": 19
+          },
+          "pill_type": {
+            "test_images": 9,
+            "gt_masks_valid": 9
+          },
+          "scratch": {
+            "test_images": 24,
+            "gt_masks_valid": 24
+          }
+        },
+        "missing_masks": [],
+        "corrupt_files": [],
+        "train_test_md5_overlap": 0,
+        "total_images": 434
+      },
+      "screw": {
+        "dataset": "mvtec_ad",
+        "category": "screw",
+        "native_sizes_hw": [
+          [
+            1024,
+            1024
+          ]
+        ],
+        "color_modes": [
+          "L"
+        ],
+        "train_good": 320,
+        "test_good": 41,
+        "test_defect_total": 119,
+        "defects": {
+          "manipulated_front": {
+            "test_images": 24,
+            "gt_masks_valid": 24
+          },
+          "scratch_head": {
+            "test_images": 24,
+            "gt_masks_valid": 24
+          },
+          "scratch_neck": {
+            "test_images": 25,
+            "gt_masks_valid": 25
+          },
+          "thread_side": {
+            "test_images": 23,
+            "gt_masks_valid": 23
+          },
+          "thread_top": {
+            "test_images": 23,
+            "gt_masks_valid": 23
+          }
+        },
+        "missing_masks": [],
+        "corrupt_files": [],
+        "train_test_md5_overlap": 0,
+        "total_images": 480
+      },
+      "tile": {
+        "dataset": "mvtec_ad",
+        "category": "tile",
+        "native_sizes_hw": [
+          [
+            840,
+            840
+          ]
+        ],
+        "color_modes": [
+          "RGB"
+        ],
+        "train_good": 230,
+        "test_good": 33,
+        "test_defect_total": 84,
+        "defects": {
+          "crack": {
+            "test_images": 17,
+            "gt_masks_valid": 17
+          },
+          "glue_strip": {
+            "test_images": 18,
+            "gt_masks_valid": 18
+          },
+          "gray_stroke": {
+            "test_images": 16,
+            "gt_masks_valid": 16
+          },
+          "oil": {
+            "test_images": 18,
+            "gt_masks_valid": 18
+          },
+          "rough": {
+            "test_images": 15,
+            "gt_masks_valid": 15
+          }
+        },
+        "missing_masks": [],
+        "corrupt_files": [],
+        "train_test_md5_overlap": 0,
+        "total_images": 347
+      },
+      "toothbrush": {
+        "dataset": "mvtec_ad",
+        "category": "toothbrush",
+        "native_sizes_hw": [
+          [
+            1024,
+            1024
+          ]
+        ],
+        "color_modes": [
+          "RGB"
+        ],
+        "train_good": 60,
+        "test_good": 12,
+        "test_defect_total": 30,
+        "defects": {
+          "defective": {
+            "test_images": 30,
+            "gt_masks_valid": 30
+          }
+        },
+        "missing_masks": [],
+        "corrupt_files": [],
+        "train_test_md5_overlap": 0,
+        "total_images": 102
+      },
+      "transistor": {
+        "dataset": "mvtec_ad",
+        "category": "transistor",
+        "native_sizes_hw": [
+          [
+            1024,
+            1024
+          ]
+        ],
+        "color_modes": [
+          "RGB"
+        ],
+        "train_good": 213,
+        "test_good": 60,
+        "test_defect_total": 40,
+        "defects": {
+          "bent_lead": {
+            "test_images": 10,
+            "gt_masks_valid": 10
+          },
+          "cut_lead": {
+            "test_images": 10,
+            "gt_masks_valid": 10
+          },
+          "damaged_case": {
+            "test_images": 10,
+            "gt_masks_valid": 10
+          },
+          "misplaced": {
+            "test_images": 10,
+            "gt_masks_valid": 10
+          }
+        },
+        "missing_masks": [],
+        "corrupt_files": [],
+        "train_test_md5_overlap": 0,
+        "total_images": 313
+      },
+      "wood": {
+        "dataset": "mvtec_ad",
+        "category": "wood",
+        "native_sizes_hw": [
+          [
+            1024,
+            1024
+          ]
+        ],
+        "color_modes": [
+          "RGB"
+        ],
+        "train_good": 247,
+        "test_good": 19,
+        "test_defect_total": 60,
+        "defects": {
+          "color": {
+            "test_images": 8,
+            "gt_masks_valid": 8
+          },
+          "combined": {
+            "test_images": 11,
+            "gt_masks_valid": 11
+          },
+          "hole": {
+            "test_images": 10,
+            "gt_masks_valid": 10
+          },
+          "liquid": {
+            "test_images": 10,
+            "gt_masks_valid": 10
+          },
+          "scratch": {
+            "test_images": 21,
+            "gt_masks_valid": 21
+          }
+        },
+        "missing_masks": [],
+        "corrupt_files": [],
+        "train_test_md5_overlap": 0,
+        "total_images": 326
+      },
+      "zipper": {
+        "dataset": "mvtec_ad",
+        "category": "zipper",
+        "native_sizes_hw": [
+          [
+            1024,
+            1024
+          ]
+        ],
+        "color_modes": [
+          "L"
+        ],
+        "train_good": 240,
+        "test_good": 32,
+        "test_defect_total": 119,
+        "defects": {
+          "broken_teeth": {
+            "test_images": 19,
+            "gt_masks_valid": 19
+          },
+          "combined": {
+            "test_images": 16,
+            "gt_masks_valid": 16
+          },
+          "fabric_border": {
+            "test_images": 17,
+            "gt_masks_valid": 17
+          },
+          "fabric_interior": {
+            "test_images": 16,
+            "gt_masks_valid": 16
+          },
+          "rough": {
+            "test_images": 17,
+            "gt_masks_valid": 17
+          },
+          "split_teeth": {
+            "test_images": 18,
+            "gt_masks_valid": 18
+          },
+          "squeezed_teeth": {
+            "test_images": 16,
+            "gt_masks_valid": 16
+          }
+        },
+        "missing_masks": [],
+        "corrupt_files": [],
+        "train_test_md5_overlap": 0,
+        "total_images": 391
+      }
+    }
+  },
+  "btad": {
+    "num_categories": 3,
+    "total_images": 2540,
+    "total_train": 1799,
+    "total_test_good": 451,
+    "total_test_defect": 290,
+    "total_corrupt": 0,
+    "total_missing_masks": 0,
+    "total_md5_overlaps": 0,
+    "categories": {
+      "01": {
+        "dataset": "btad",
+        "category": "01",
+        "native_sizes_hw": [
+          [
+            1600,
+            1600
+          ]
+        ],
+        "color_modes": [
+          "RGB"
+        ],
+        "train_good": 400,
+        "test_good": 21,
+        "test_defect_total": 49,
+        "defects": {
+          "ko": {
+            "test_images": 49,
+            "gt_masks_valid": 49
+          }
+        },
+        "missing_masks": [],
+        "corrupt_files": [],
+        "train_test_md5_overlap": 0,
+        "total_images": 470
+      },
+      "02": {
+        "dataset": "btad",
+        "category": "02",
+        "native_sizes_hw": [
+          [
+            600,
+            600
+          ]
+        ],
+        "color_modes": [
+          "RGB"
+        ],
+        "train_good": 399,
+        "test_good": 30,
+        "test_defect_total": 200,
+        "defects": {
+          "ko": {
+            "test_images": 200,
+            "gt_masks_valid": 200
+          }
+        },
+        "missing_masks": [],
+        "corrupt_files": [],
+        "train_test_md5_overlap": 0,
+        "total_images": 629
+      },
+      "03": {
+        "dataset": "btad",
+        "category": "03",
+        "native_sizes_hw": [
+          [
+            600,
+            800
+          ]
+        ],
+        "color_modes": [
+          "RGB"
+        ],
+        "train_good": 1000,
+        "test_good": 400,
+        "test_defect_total": 41,
+        "defects": {
+          "ko": {
+            "test_images": 41,
+            "gt_masks_valid": 41
+          }
+        },
+        "missing_masks": [],
+        "corrupt_files": [],
+        "train_test_md5_overlap": 0,
+        "total_images": 1441
+      }
+    }
+  },
+  "elapsed_sec": 166.58
+}

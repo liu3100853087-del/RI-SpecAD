@@ -1,0 +1,14 @@
+# CPU / Audit venv (Python 3.12.14)
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1
+pandas==3.1.1
+matplotlib==3.11.2
+pillow==13.0.0
+requests==2.34.2
+
+# Read-only GPU runtime (Python 3.13.14)
+# torch==2.13.0+cu130 (CUDA=True, device=NVIDIA GeForce RTX 4070 Laptop GPU)
+# torchvision==0.28.0+cu130
+# scipy==1.18.0
+# opencv==5.0.0
