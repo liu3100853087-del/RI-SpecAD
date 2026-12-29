@@ -14,6 +14,7 @@ from __future__ import annotations
 import json
 import re
 import shutil
+import xml.etree.ElementTree as ET
 import zipfile
 from pathlib import Path
 from xml.sax.saxutils import escape
@@ -33,6 +34,66 @@ REPO_URL = "https://github.com/liu3100853087-del/RI-SpecAD"
 
 def load_json(name: str) -> dict:
     return json.loads((RES_DIR / name).read_text(encoding="utf-8"))
+
+
+# ---------------------------------------------------------------------------
+# Pure-Python OOXML Math (OMML) Helpers for Crisp 12 pt Display Equations
+# ---------------------------------------------------------------------------
+EQ_PT = 12.0
+
+
+def m_r(text: str, normal: bool = False, bold: bool = False, size_pt: float = EQ_PT) -> str:
+    sz = int(round(size_pt * 2))
+    if normal and bold:
+        mpr = '<m:rPr><m:nor/><m:sty m:val="b"/></m:rPr>'
+        style_w = "<w:b/>"
+    elif normal:
+        mpr = '<m:rPr><m:nor/></m:rPr>'
+        style_w = ""
+    elif bold:
+        mpr = '<m:rPr><m:sty m:val="bi"/></m:rPr>'
+        style_w = "<w:b/><w:i/>"
+    else:
+        mpr = '<m:rPr><m:sty m:val="i"/></m:rPr>'
+        style_w = "<w:i/>"
+    return (
+        f'<m:r>{mpr}'
+        f'<w:rPr><w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math" w:cs="Cambria Math"/>'
+        f'{style_w}<w:sz w:val="{sz}"/><w:szCs w:val="{sz}"/></w:rPr>'
+        f'<m:t xml:space="preserve">{escape(text)}</m:t></m:r>'
+    )
+
+
+def m_frac(num: str, den: str) -> str:
+    return f'<m:f><m:fPr><m:type m:val="bar"/></m:fPr><m:num>{num}</m:num><m:den>{den}</m:den></m:f>'
+
+
+def m_rad(inner: str) -> str:
+    return f'<m:rad><m:radPr><m:degHide m:val="1"/></m:radPr><m:deg/><m:e>{inner}</m:e></m:rad>'
+
+
+def m_sub(base: str, sub: str) -> str:
+    return f'<m:sSub><m:e>{base}</m:e><m:sub>{sub}</m:sub></m:sSub>'
+
+
+def m_sup(base: str, sup: str) -> str:
+    return f'<m:sSup><m:e>{base}</m:e><m:sup>{sup}</m:sup></m:sSup>'
+
+
+def m_subsup(base: str, sub: str, sup: str) -> str:
+    return f'<m:sSubSup><m:e>{base}</m:e><m:sub>{sub}</m:sub><m:sup>{sup}</m:sup></m:sSubSup>'
+
+
+def m_lim(op: str, low: str) -> str:
+    return f'<m:limLow><m:e>{op}</m:e><m:lim>{low}</m:lim></m:limLow>'
+
+
+def m_del(inner: str, beg: str = "(", end: str = ")") -> str:
+    return f'<m:d><m:dPr><m:begChr m:val="{escape(beg)}"/><m:endChr m:val="{escape(end)}"/></m:dPr><m:e>{inner}</m:e></m:d>'
+
+
+def m_acc(base: str, ch: str = "\u0302") -> str:
+    return f'<m:acc><m:accPr><m:chr m:val="{escape(ch)}"/></m:accPr><m:e>{base}</m:e></m:acc>'
 
 
 # ---------------------------------------------------------------------------
@@ -95,6 +156,7 @@ class AcademicDocx:
         line: int = 290,
         first_line_indent: int = 0,
         keep_next: bool = False,
+        keep_lines: bool = False,
     ) -> None:
         full_t = "".join(r[0] for r in runs)
         if full_t:
@@ -106,6 +168,8 @@ class AcademicDocx:
             ppr.append(f'<w:ind w:firstLine="{first_line_indent}"/>')
         if keep_next:
             ppr.append("<w:keepNext/>")
+        if keep_lines:
+            ppr.append("<w:keepLines/>")
         inner = "".join(self._run(t, b, it, sz, col) for t, b, it, sz, col in runs)
         self.body_parts.append(f'<w:p><w:pPr>{"".join(ppr)}</w:pPr>{inner}</w:p>')
 
@@ -143,25 +207,32 @@ class AcademicDocx:
         if self.bilingual and zh:
             self.add_para("  " + zh, align="both", space_before=0, space_after=70, line=265, size_pt=9.8, color="333333")
 
-    def add_equation(self, eq_text: str, eq_num: int) -> None:
-        self._plain_text_chunks.append(f"{eq_text} ({eq_num})")
-        lines = str(eq_text).split("\n")
-        eq_ps = "".join(
-            f'<w:p><w:pPr><w:spacing w:before="{40 if i == 0 else 10}" w:after="{40 if i == len(lines) - 1 else 10}" w:line="230" w:lineRule="auto"/><w:jc w:val="center"/></w:pPr>'
-            f'{self._run(ln, italic=True, size_pt=9.9)}</w:p>'
-            for i, ln in enumerate(lines)
-        )
-        num_r = self._run(f"({eq_num})", bold=False, size_pt=10.0)
+    def add_equation(self, eq_plain: str, eq_num: int, omml_lines: list[str] | None = None) -> None:
+        self._plain_text_chunks.append(f"{eq_plain} ({eq_num})")
+        if omml_lines:
+            eq_ps = "".join(
+                f'<w:p><w:pPr><w:spacing w:before="{55 if i == 0 else 25}" w:after="{55 if i == len(omml_lines) - 1 else 25}" w:line="240" w:lineRule="auto"/><w:jc w:val="center"/></w:pPr>'
+                f'<m:oMath>{ln_xml}</m:oMath></w:p>'
+                for i, ln_xml in enumerate(omml_lines)
+            )
+        else:
+            lines = str(eq_plain).split("\n")
+            eq_ps = "".join(
+                f'<w:p><w:pPr><w:spacing w:before="{80 if i == 0 else 25}" w:after="{80 if i == len(lines) - 1 else 25}" w:line="260" w:lineRule="auto"/><w:jc w:val="center"/></w:pPr>'
+                f'{self._run(ln, italic=True, size_pt=EQ_PT)}</w:p>'
+                for i, ln in enumerate(lines)
+            )
+        num_r = self._run(f"({eq_num})", bold=False, size_pt=11.0)
         tbl = (
             '<w:tbl><w:tblPr><w:tblW w:w="9360" w:type="dxa"/><w:tblLayout w:type="fixed"/><w:jc w:val="center"/>'
             '<w:tblBorders><w:top w:val="none"/><w:bottom w:val="none"/><w:left w:val="none"/>'
             '<w:right w:val="none"/><w:insideH w:val="none"/><w:insideV w:val="none"/></w:tblBorders></w:tblPr>'
-            '<w:tblGrid><w:gridCol w:w="8460"/><w:gridCol w:w="900"/></w:tblGrid>'
+            '<w:tblGrid><w:gridCol w:w="8500"/><w:gridCol w:w="860"/></w:tblGrid>'
             '<w:tr><w:trPr><w:cantSplit/></w:trPr>'
-            '<w:tc><w:tcPr><w:tcW w:w="8460" w:type="dxa"/><w:vAlign w:val="center"/></w:tcPr>'
+            '<w:tc><w:tcPr><w:tcW w:w="8500" w:type="dxa"/><w:vAlign w:val="center"/></w:tcPr>'
             f'{eq_ps}</w:tc>'
-            '<w:tc><w:tcPr><w:tcW w:w="900" w:type="dxa"/><w:vAlign w:val="center"/></w:tcPr>'
-            f'<w:p><w:pPr><w:spacing w:before="40" w:after="40" w:line="230" w:lineRule="auto"/><w:jc w:val="right"/></w:pPr>{num_r}</w:p></w:tc>'
+            '<w:tc><w:tcPr><w:tcW w:w="860" w:type="dxa"/><w:vAlign w:val="center"/></w:tcPr>'
+            f'<w:p><w:pPr><w:spacing w:before="60" w:after="60" w:line="250" w:lineRule="auto"/><w:jc w:val="right"/></w:pPr>{num_r}</w:p></w:tc>'
             "</w:tr></w:tbl>"
         )
         self.body_parts.append(tbl)
@@ -199,11 +270,11 @@ class AcademicDocx:
         )
         self.body_parts.append(xml)
         if self.mode == "zh":
-            self.add_mixed_para([(zh_lbl + " ", True, False, 9.3, None), (zh_cap, False, False, 9.3, None)], align="both", space_before=15, space_after=120, line=245)
+            self.add_mixed_para([(zh_lbl + " ", True, False, 9.3, None), (zh_cap, False, False, 9.3, None)], align="both", space_before=15, space_after=120, line=245, keep_lines=True)
         else:
-            self.add_mixed_para([(en_lbl + " ", True, False, 9.2, None), (en_cap, False, False, 9.2, None)], align="both", space_before=15, space_after=35 if self.bilingual else 120, line=240)
+            self.add_mixed_para([(en_lbl + " ", True, False, 9.2, None), (en_cap, False, False, 9.2, None)], align="both", space_before=15, space_after=35 if self.bilingual else 120, line=240, keep_lines=True)
             if self.bilingual and zh_cap:
-                self.add_mixed_para([(zh_lbl + " ", True, False, 9.0, "333333"), (zh_cap, False, False, 9.0, "333333")], align="both", space_before=0, space_after=120, line=240)
+                self.add_mixed_para([(zh_lbl + " ", True, False, 9.0, "333333"), (zh_cap, False, False, 9.0, "333333")], align="both", space_before=0, space_after=120, line=240, keep_lines=True)
 
     def add_table(self, headers: list[str], rows: list[list[str]], col_widths: list[int], en_title: str = "", zh_title: str = "", bold_rows: set[int] | None = None, font_pt: float = 8.4) -> None:
         if self.mode == "zh":
@@ -261,6 +332,7 @@ class AcademicDocx:
             '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
             '<w:document xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" '
             'xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" '
+            'xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" '
             'xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">'
             "<w:body>"
             + "".join(self.body_parts)
@@ -268,6 +340,7 @@ class AcademicDocx:
             '<w:pgMar w:top="1296" w:right="1296" w:bottom="1296" w:left="1296" w:header="720" w:footer="720" w:gutter="0"/>'
             "</w:sectPr></w:body></w:document>"
         )
+        ET.fromstring(doc_xml)
         ct_xml = (
             '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
             '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">'
@@ -496,20 +569,59 @@ def build_manuscript(mode: str, D: dict) -> tuple[AcademicDocx, str, list[str]]:
         "On luminance L = 0.299R + 0.587G + 0.114B, noise standard deviation is estimated per frame using the D4-invariant interior Immerkær Laplacian estimator [16] with kernel K_imm = [[1, -2, 1], [-2, 4, -2], [1, -2, 1]]:",
         "在亮度通道 L = 0.299R + 0.587G + 0.114B 上，利用 D4 不变的 Immerkær 算子[16]（卷积核 K_imm = [[1, -2, 1], [-2, 4, -2], [1, -2, 1]]）进行单图噪声标准差估计：",
     )
-    doc.add_equation("σ_pix(I) = median(|K_imm * L|) / (0.6745 · 6)", 1)
+    doc.add_equation(
+        "σ_pix(I) = median(|K_imm * L|) / (0.6745 · 6)", 1,
+        omml_lines=[
+            m_sub(m_r("σ"), m_r("pix", True)) + m_del(m_r("I")) + m_r(" = ", True)
+            + m_frac(
+                m_r("median", True) + m_del(m_del(m_sub(m_r("K"), m_r("imm", True)) + m_r(" * ", True) + m_r("L"), "|", "|")),
+                m_r("0.6745 · 6", True),
+            )
+        ],
+    )
     doc.add_body(
         "A clean-frame noise ceiling σ_base,pix^(c) is recorded strictly as the 95th percentile of σ_pix(I) across the normal training set of category c. During inference, excess noise variance is computed relative to this category floor with safety multiplier κ = 1.25:",
         "仅在品类 c 的正常训练集上取 95% 分位作为洁净噪声底限 σ_base,pix^(c)。推理阶段按安全系数 κ = 1.25 计算超额噪声方差：",
     )
-    doc.add_equation("σ_ex²(I) = max(0, σ_pix(I)² − (κ · σ_base,pix^(c))²)", 2)
+    doc.add_equation(
+        "σ_ex²(I) = max(0, σ_pix(I)² − (κ · σ_base,pix^(c))²)", 2,
+        omml_lines=[
+            m_subsup(m_r("σ"), m_r("ex", True), m_r("2", True)) + m_del(m_r("I")) + m_r(" = ", True)
+            + m_r("max", True) + m_del(
+                m_r("0, ", True)
+                + m_sup(m_sub(m_r("σ"), m_r("pix", True)) + m_del(m_r("I")), m_r("2", True))
+                + m_r(" − ", True)
+                + m_sup(
+                    m_del(m_r("κ") + m_r(" · ", True) + m_subsup(m_r("σ"), m_r("base,pix", True), m_del(m_r("c")))),
+                    m_r("2", True),
+                )
+            )
+        ],
+    )
     doc.add_body(
         "When σ_ex²(I) = 0, P1_Guided executes a zero-copy identity bypass, preserving clean images bitwise identically. When triggered (σ_ex²(I) > 0), a reflect-padded 5×5 self-guided edge-preserving filter [17] with noise-calibrated regularization ε = 2σ_ex² suppresses sensor noise without blurring structural edges:",
         "当 σ_ex²(I) = 0 时，P1_Guided 直接执行零拷贝恒等旁路；仅当触发时，启用噪声标定正则 ε = 2σ_ex² 的 5×5 反射填充自导向保边滤波[17]：",
     )
     doc.add_equation(
         "I_pur = clip(Box₅(a) ⊙ I + Box₅(b), 0, 1)\n"
-        "a = Var₅(I) / (Var₅(I) + 2σ_ex² + 10⁻⁸),    b = (1 − a) ⊙ Mean₅(I)",
-        3,
+        "a = Var₅(I) / (Var₅(I) + 2σ_ex² + 10⁻⁸),    b = (1 − a) ⊙ Mean₅(I)", 3,
+        omml_lines=[
+            m_sub(m_r("I"), m_r("pur", True)) + m_r(" = ", True) + m_r("clip", True)
+            + m_del(
+                m_sub(m_r("Box", True), m_r("5", True)) + m_del(m_r("a")) + m_r(" ⊙ ", True) + m_r("I")
+                + m_r(" + ", True) + m_sub(m_r("Box", True), m_r("5", True)) + m_del(m_r("b"))
+                + m_r(", 0, 1", True)
+            ),
+            m_r("a") + m_r(" = ", True) + m_frac(
+                m_sub(m_r("Var", True), m_r("5", True)) + m_del(m_r("I")),
+                m_sub(m_r("Var", True), m_r("5", True)) + m_del(m_r("I"))
+                + m_r(" + 2", True) + m_subsup(m_r("σ"), m_r("ex", True), m_r("2", True))
+                + m_r(" + ", True) + m_sup(m_r("10", True), m_r("−8", True)),
+            )
+            + m_r(",    ", True) + m_r("b") + m_r(" = ", True)
+            + m_del(m_r("1 − ", True) + m_r("a")) + m_r(" ⊙ ", True)
+            + m_sub(m_r("Mean", True), m_r("5", True)) + m_del(m_r("I")),
+        ],
     )
     doc.add_body(
         "where Mean₅, Var₅, and Box₅ denote reflect-padded 5×5 mean and variance filters, ensuring strict D4 equivariance and zero batch coupling.",
@@ -521,21 +633,71 @@ def build_manuscript(mode: str, D: dict) -> tuple[AcademicDocx, str, list[str]]:
         "Guided by our LOOO causal attribution (Section 3.4), local finite-difference operators (structure tensor and Laplacian) are removed. From luminance L_p of I_pur, log-domain homomorphic reflectance separation removes slow multiplicative illumination variations [13]:",
         "依据 LOOO 因果故障归因（第 3.4 节），移除局部有限差分算子（结构张量与拉普拉斯）。在 I_pur 的亮度通道 L_p 上执行对数同态光照—反射分离[13]：",
     )
-    doc.add_equation("R = log(L_p + 10⁻³) − G₂₁,₅ * log(L_p + 10⁻³)", 4)
+    doc.add_equation(
+        "R = log(L_p + 10⁻³) − G₂₁,₅ * log(L_p + 10⁻³)", 4,
+        omml_lines=[
+            m_r("R") + m_r(" = ", True) + m_r("log", True)
+            + m_del(m_sub(m_r("L"), m_r("p")) + m_r(" + ", True) + m_sup(m_r("10", True), m_r("−3", True)))
+            + m_r(" − ", True) + m_sub(m_r("G"), m_r("21,5", True)) + m_r(" * ", True) + m_r("log", True)
+            + m_del(m_sub(m_r("L"), m_r("p")) + m_r(" + ", True) + m_sup(m_r("10", True), m_r("−3", True)))
+        ],
+    )
     doc.add_body(
         "where G₂₁,₅ is a 21×21 reflect-padded Gaussian kernel (σ = 5.0). Let F = RFFT2(R) denote the orthonormal 2D real Fourier transform and r(u, v) = √(u² + v²) the normalized radial frequency. Three isotropic annular filters extract multi-scale periodic and fine-scratch bands:",
         "其中 G₂₁,₅ 为 21×21 反射填充高斯核（σ = 5.0），F = RFFT2(R) 为正交二维实傅里叶变换，r(u, v) 为归一化径向频率。三个各向同性环带滤波器定义如下：",
     )
     doc.add_equation(
         "W_lm(r) = exp(−(r − 0.09)² / (2·0.04²)),    W_mh(r) = exp(−(r − 0.18)² / (2·0.06²))\n"
-        "W_hi(r) = 1 − exp(−r² / (2·0.22²))",
-        5,
+        "W_hi(r) = 1 − exp(−r² / (2·0.22²))", 5,
+        omml_lines=[
+            m_sub(m_r("W"), m_r("lm", True)) + m_del(m_r("r")) + m_r(" = ", True) + m_r("exp", True)
+            + m_del(
+                m_r("−", True) + m_frac(
+                    m_sup(m_del(m_r("r") + m_r(" − 0.09", True)), m_r("2", True)),
+                    m_r("2 · ", True) + m_sup(m_r("0.04", True), m_r("2", True)),
+                )
+            )
+            + m_r(",    ", True)
+            + m_sub(m_r("W"), m_r("mh", True)) + m_del(m_r("r")) + m_r(" = ", True) + m_r("exp", True)
+            + m_del(
+                m_r("−", True) + m_frac(
+                    m_sup(m_del(m_r("r") + m_r(" − 0.18", True)), m_r("2", True)),
+                    m_r("2 · ", True) + m_sup(m_r("0.06", True), m_r("2", True)),
+                )
+            ),
+            m_sub(m_r("W"), m_r("hi", True)) + m_del(m_r("r")) + m_r(" = 1 − ", True) + m_r("exp", True)
+            + m_del(
+                m_r("−", True) + m_frac(
+                    m_sup(m_r("r"), m_r("2", True)),
+                    m_r("2 · ", True) + m_sup(m_r("0.22", True), m_r("2", True)),
+                )
+            ),
+        ],
     )
     doc.add_body(
         "To retain defect-revealing phase residuals [15] without amplifying sensor noise spikes, the excess-noise regularized phase-only spectrum (EN-PHOT) damps low-SNR frequency bins using the homomorphic-domain Immerkær noise estimate σ_R(R) referenced against the category's clean training 90th-percentile floor σ_base,c:",
         "为保留相位缺陷残差[15]并避免放大高频噪声尖峰，超额噪声正则纯相位谱（EN-PHOT）以品类正常训练集 90% 分位 σ_base,c 为底限对低信噪比频点进行阻尼：",
     )
-    doc.add_equation("F_ph = F / √(|F|² + γ · max(0, σ_R(R)² − σ_base,c²) + 10⁻¹²),   γ = 4.0", 6)
+    doc.add_equation(
+        "F_ph = F / √(|F|² + γ · max(0, σ_R(R)² − σ_base,c²) + 10⁻¹²),   γ = 4.0", 6,
+        omml_lines=[
+            m_sub(m_r("F"), m_r("ph", True)) + m_r(" = ", True)
+            + m_frac(
+                m_r("F"),
+                m_rad(
+                    m_sup(m_del(m_r("F"), "|", "|"), m_r("2", True))
+                    + m_r(" + ", True) + m_r("γ") + m_r(" · ", True) + m_r("max", True)
+                    + m_del(
+                        m_r("0, ", True)
+                        + m_sup(m_sub(m_r("σ"), m_r("R")) + m_del(m_r("R")), m_r("2", True))
+                        + m_r(" − ", True) + m_subsup(m_r("σ"), m_r("base,", True) + m_r("c"), m_r("2", True))
+                    )
+                    + m_r(" + ", True) + m_sup(m_r("10", True), m_r("−12", True))
+                ),
+            )
+            + m_r(",    ", True) + m_r("γ") + m_r(" = 4.0", True)
+        ],
+    )
     doc.add_body(
         "Four non-negative spatial magnitude maps [|IRFFT2(F·W_lm)|, |IRFFT2(F·W_mh)|, |IRFFT2(F·W_hi)|, |IRFFT2(F_ph·W_hi)|] are robustly normalized per image and per channel via median/MAD standardization (clamped to [−5, 15]), pooled over 8×8 cells by both average and max pooling (yielding 8 channels aligned to the 32×32 grid), smoothed with a 3×3 average filter, and L2-normalized per patch to produce f̂_opt(y, x) ∈ S⁷.",
         "四个非负幅值图经单图分通道中位数/MAD 标准化（截断至 [−5, 15]）、8×8 网格均值与最大池化（得 8 通道 32×32 特征）、3×3 平滑与逐块 L2 归一化，得到单位球面光学特征 f̂_opt(y, x) ∈ S⁷。",
@@ -546,18 +708,75 @@ def build_manuscript(mode: str, D: dict) -> tuple[AcademicDocx, str, list[str]]:
         "Let f̂_sp ∈ ℝ^(N×C_s×32×32) denote unit-L2-normalized spatial backbone features computed strictly on the N normal training images of category c. Spatial translation stationarity S_sp measures the fraction of total patch variance not explained by fixed positional mean structure (with Bessel scaling for 2 ≤ N < 20):",
         "设 f̂_sp 为品类 c 的 N 张正常训练图提取的逐块单位 L2 空间特征。空间平移平稳性 S_sp 衡量非固定位置均值所能解释的总方差占比（2 ≤ N < 20 时施加贝塞尔修正）：",
     )
-    doc.add_equation("S_sp = clip(1 − Var_{y,x}(E_N[f̂_sp]) / (Var_{N,y,x}(f̂_sp) + 10⁻¹²), 0, 1)", 7)
+    doc.add_equation(
+        "S_sp = clip(1 − Var_{y,x}(E_N[f̂_sp]) / (Var_{N,y,x}(f̂_sp) + 10⁻¹²), 0, 1)", 7,
+        omml_lines=[
+            m_sub(m_r("S"), m_r("sp", True)) + m_r(" = ", True) + m_r("clip", True)
+            + m_del(
+                m_r("1 − ", True) + m_frac(
+                    m_sub(m_r("Var", True), m_r("y") + m_r(",", True) + m_r("x"))
+                    + m_del(m_sub(m_r("𝔼", True), m_r("N")) + m_del(m_sub(m_acc(m_r("f"), "\u0302"), m_r("sp", True)), "[", "]")),
+                    m_sub(m_r("Var", True), m_r("N") + m_r(",", True) + m_r("y") + m_r(",", True) + m_r("x"))
+                    + m_del(m_sub(m_acc(m_r("f"), "\u0302"), m_r("sp", True)))
+                    + m_r(" + ", True) + m_sup(m_r("10", True), m_r("−12", True)),
+                )
+                + m_r(", 0, 1", True)
+            )
+        ],
+    )
     doc.add_body(
         "Because S_sp alone conflates stationary textures with multi-pose rigid parts whose spatial templates shift across training views (e.g., screws and metal brackets), we pair it with D4-invariant intra-image directional coherence energy H_intra:",
         "由于 S_sp 会混淆真实平稳纹理与多姿态刚体位移散度，本文引入 D4 不变的单图方向相干能量 H_intra：",
     )
-    doc.add_equation("H_intra = E_N[ || E_{y,x}[f̂_sp,n] ||₂² ] ∈ [0, 1]", 8)
+    doc.add_equation(
+        "H_intra = E_N[ || E_{y,x}[f̂_sp,n] ||₂² ] ∈ [0, 1]", 8,
+        omml_lines=[
+            m_sub(m_r("H"), m_r("intra", True)) + m_r(" = ", True)
+            + m_sub(m_r("𝔼", True), m_r("N"))
+            + m_del(
+                m_subsup(
+                    m_del(
+                        m_sub(m_r("𝔼", True), m_r("y") + m_r(",", True) + m_r("x"))
+                        + m_del(m_sub(m_acc(m_r("f"), "\u0302"), m_r("sp,", True) + m_r("n")), "[", "]"),
+                        "‖", "‖",
+                    ),
+                    m_r("2", True), m_r("2", True),
+                ),
+                "[", "]",
+            )
+            + m_r(" ∈ [0, 1]", True)
+        ],
+    )
     doc.add_body(
         "Textures exhibit aligned local descriptors across positions within one image (high H_intra), whereas multi-pose rigid objects contain diverse edges and backgrounds that partially cancel (lower H_intra). Define effective category stationarity ρ_c = S_sp · H_intra ∈ [0, 1]. Inside a single unit hypersphere concatenation z̃ = L2([f̂_sp, √α_c · f̂_opt]), the optical energy share is w_c = α_c / (1 + α_c). Because both f̂_sp and f̂_opt are already unit-norm (||f̂_sp||₂ = ||f̂_opt||₂ = 1), equal energy allocation represents the maximum-entropy balance limit (w_max = 1/2) for a maximally stationary texture (ρ_c → 1), while vanishing quadratically (amplitude-linearly, √w_c ∝ ρ_c) as ρ_c → 0. Setting w_c = ½ ρ_c² yields the closed-form, zero-constant equipartition gate (Theory_T1):",
         "平稳纹理单图内局部描述子高度一致（H_intra 高），而多姿态刚体包含异质背景与边缘（H_intra 较低）。令有效平稳度 ρ_c = S_sp · H_intra。在单位球拼接 z̃ = L2([f̂_sp, √α_c · f̂_opt]) 中，光学分支能量占比为 w_c = α_c / (1 + α_c)。由于两分支均已单位化，等能量均分（w_max = 1/2）是 ρ_c → 1 时的最大熵上界，且令振幅随 ρ_c 线性缩放（w_c = ½ ρ_c²），即得无经验常数的闭式均分门控 Theory_T1：",
     )
-    doc.add_equation("ρ_c = S_sp · H_intra,     w_c = α_c* / (1 + α_c*) = ½ ρ_c²   ⇒   α_c* = ρ_c² / (2 − ρ_c²)", 9)
-    doc.add_equation("z̃(y, x) = [ (1 / √(1 + α_c*)) f̂_sp(y, x),   (√α_c* / √(1 + α_c*)) f̂_opt(y, x) ]", 10)
+    doc.add_equation(
+        "ρ_c = S_sp · H_intra,     w_c = α_c* / (1 + α_c*) = ½ ρ_c²   ⇒   α_c* = ρ_c² / (2 − ρ_c²)", 9,
+        omml_lines=[
+            m_sub(m_r("ρ"), m_r("c")) + m_r(" = ", True) + m_sub(m_r("S"), m_r("sp", True))
+            + m_r(" · ", True) + m_sub(m_r("H"), m_r("intra", True)) + m_r(",    ", True)
+            + m_sub(m_r("w"), m_r("c")) + m_r(" = ", True)
+            + m_frac(m_subsup(m_r("α"), m_r("c"), m_r("*", True)), m_r("1 + ", True) + m_subsup(m_r("α"), m_r("c"), m_r("*", True)))
+            + m_r(" = ", True) + m_frac(m_r("1", True), m_r("2", True)) + m_subsup(m_r("ρ"), m_r("c"), m_r("2", True))
+            + m_r("   ⇒   ", True) + m_subsup(m_r("α"), m_r("c"), m_r("*", True)) + m_r(" = ", True)
+            + m_frac(m_subsup(m_r("ρ"), m_r("c"), m_r("2", True)), m_r("2 − ", True) + m_subsup(m_r("ρ"), m_r("c"), m_r("2", True)))
+        ],
+    )
+    doc.add_equation(
+        "z̃(y, x) = [ (1 / √(1 + α_c*)) f̂_sp(y, x),   (√α_c* / √(1 + α_c*)) f̂_opt(y, x) ]", 10,
+        omml_lines=[
+            m_acc(m_r("z"), "\u0303") + m_del(m_r("y") + m_r(", ", True) + m_r("x")) + m_r(" = ", True)
+            + m_del(
+                m_frac(m_r("1", True), m_rad(m_r("1 + ", True) + m_subsup(m_r("α"), m_r("c"), m_r("*", True))))
+                + m_sub(m_acc(m_r("f"), "\u0302"), m_r("sp", True)) + m_del(m_r("y") + m_r(", ", True) + m_r("x"))
+                + m_r(",   ", True)
+                + m_frac(m_rad(m_subsup(m_r("α"), m_r("c"), m_r("*", True))), m_rad(m_r("1 + ", True) + m_subsup(m_r("α"), m_r("c"), m_r("*", True))))
+                + m_sub(m_acc(m_r("f"), "\u0302"), m_r("opt", True)) + m_del(m_r("y") + m_r(", ", True) + m_r("x")),
+                "[", "]",
+            )
+        ],
+    )
     doc.add_body(
         "Notably, Theory_T1 depends on zero empirical fitting constants (replacing heuristic 0.60 scaling). For 1-shot regimes (N < 2), α_c* defaults to a neutral prior of 0.25. Crucially, Eq. (10) never attempts to match per-channel variances or nearest-neighbor distances between 8-d and 384-d branches, avoiding the dimensional mismatch failure demonstrated in Section 3.1.",
         "Theory_T1 不含任何经验拟合常数（1-shot 下取中性先验 0.25），且完全避免了 8 维与 384 维分支间方差/近邻距离匹配导致的维度失配陷阱。",
@@ -568,17 +787,52 @@ def build_manuscript(mode: str, D: dict) -> tuple[AcademicDocx, str, list[str]]:
         "From all normal training patches {z̃}, greedy k-center subsampling [27] selects M = 2,048 prototypes forming bank B_c ∈ ℝ^(M×(C_s+8)) (3.062 MB for ResNet-18, 0.625 MB for MobileNetV3-Small, 12.062 MB for WRN50). For each test patch z̃_u, the nearest-prototype Euclidean distance computed via precomputed matrix-multiplication GEMM forms the raw 32×32 distance field D₃₂:",
         "使用贪婪 k-center 采样[27]从正常训练集提取 M = 2,048 个原型构成内存库 B_c（ResNet-18 仅 3.062 MB，MobileNetV3 仅 0.625 MB）。测试阶段通过预计算 GEMM 矩阵展开求取 32×32 最近邻距离场 D₃₂：",
     )
-    doc.add_equation("D₃₂(y, x) = min_{m ∈ B_c} √( max(0, ||z̃(y, x)||₂² + ||m||₂² − 2 z̃(y, x)ᵀ m) )", 11)
+    doc.add_equation(
+        "D₃₂(y, x) = min_{m ∈ B_c} √( max(0, ||z̃(y, x)||₂² + ||m||₂² − 2 z̃(y, x)ᵀ m) )", 11,
+        omml_lines=[
+            m_sub(m_r("D"), m_r("32", True)) + m_del(m_r("y") + m_r(", ", True) + m_r("x")) + m_r(" = ", True)
+            + m_lim(m_r("min", True), m_r("m") + m_r(" ∈ ", True) + m_sub(m_r("B"), m_r("c")))
+            + m_rad(
+                m_r("max", True) + m_del(
+                    m_r("0, ", True)
+                    + m_subsup(m_del(m_acc(m_r("z"), "\u0303") + m_del(m_r("y") + m_r(", ", True) + m_r("x")), "‖", "‖"), m_r("2", True), m_r("2", True))
+                    + m_r(" + ", True)
+                    + m_subsup(m_del(m_r("m"), "‖", "‖"), m_r("2", True), m_r("2", True))
+                    + m_r(" − 2", True)
+                    + m_sup(m_acc(m_r("z"), "\u0303"), m_r("⊤", True))
+                    + m_del(m_r("y") + m_r(", ", True) + m_r("x")) + m_r("m")
+                )
+            )
+        ],
+    )
     doc.add_body(
         "The full-resolution anomaly map M₂₅₆ and standard smoothed peak score (score_sm) follow bilinear upsampling and reflect-padded 15×15 Gaussian smoothing (σ = 4.0):",
         "经双线性上采样与 15×15 反射高斯平滑（σ = 4.0）得到像素定位图 M₂₅₆ 与标准平滑极值分 score_sm：",
     )
-    doc.add_equation("M₂₅₆ = G₁₅,₄ * Upsample₂₅₆(D₃₂),     score_sm = max_{y,x} M₂₅₆(y, x)", 12)
+    doc.add_equation(
+        "M₂₅₆ = G₁₅,₄ * Upsample₂₅₆(D₃₂),     score_sm = max_{y,x} M₂₅₆(y, x)", 12,
+        omml_lines=[
+            m_sub(m_r("M"), m_r("256", True)) + m_r(" = ", True) + m_sub(m_r("G"), m_r("15,4", True))
+            + m_r(" * ", True) + m_sub(m_r("Upsample", True), m_r("256", True)) + m_del(m_sub(m_r("D"), m_r("32", True)))
+            + m_r(",    ", True)
+            + m_sub(m_r("score", True), m_r("sm", True)) + m_r(" = ", True)
+            + m_lim(m_r("max", True), m_r("y") + m_r(",", True) + m_r("x"))
+            + m_sub(m_r("M"), m_r("256", True)) + m_del(m_r("y") + m_r(", ", True) + m_r("x"))
+        ],
+    )
     doc.add_body(
         "To eliminate fixed-threshold false-positive drift caused by uniform background distance elevation under blur or noise, Mechanism C (raw32_sub_p25) subtracts the single-image 25th-percentile intrinsic floor directly on D₃₂:",
         "为消除模糊或噪声导致正常背景距离整体抬升引发的固定阈值误报漂移，机制 C（raw32_sub_p25）在单图 D₃₂ 上扣除 25% 分位内禀基底：",
     )
-    doc.add_equation("score_cal = max_{y,x} D₃₂(y, x) − Q₂₅(D₃₂)", 13)
+    doc.add_equation(
+        "score_cal = max_{y,x} D₃₂(y, x) − Q₂₅(D₃₂)", 13,
+        omml_lines=[
+            m_sub(m_r("score", True), m_r("cal", True)) + m_r(" = ", True)
+            + m_lim(m_r("max", True), m_r("y") + m_r(",", True) + m_r("x"))
+            + m_sub(m_r("D"), m_r("32", True)) + m_del(m_r("y") + m_r(", ", True) + m_r("x"))
+            + m_r(" − ", True) + m_sub(m_r("Q"), m_r("25", True)) + m_del(m_sub(m_r("D"), m_r("32", True)))
+        ],
+    )
     doc.add_body(
         "Both outputs incur zero extra model parameters and zero batch statistics; score_cal serves fixed-threshold production screening under uniform degradations, whereas score_sm serves unconstrained-pose image ranking and pixel localization.",
         "两种输出均零额外权重且零批统计：score_cal 专为均匀光学退化下的固定阈值筛选服务，score_sm 适用于非约束姿态绝对排序与像素定位。",

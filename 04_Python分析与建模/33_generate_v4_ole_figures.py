@@ -76,6 +76,7 @@ def _draw_box(
     ax, x, y, w, h, title, subtitle="",
     fc="#FFFFFF", ec=C_CHARCOAL, lw=1.0,
     title_fs=8.2, sub_fs=6.7, title_c=C_CHARCOAL, sub_c="#475569", radius=0.015,
+    title_y=0.65, sub_y=0.30, sub_ls=1.22,
 ):
     box = FancyBboxPatch(
         (x, y), w, h,
@@ -84,10 +85,10 @@ def _draw_box(
     )
     ax.add_patch(box)
     if subtitle:
-        ax.text(x + w / 2, y + h * 0.65, title, ha="center", va="center",
+        ax.text(x + w / 2, y + h * title_y, title, ha="center", va="center",
                 fontsize=title_fs, fontweight="bold", color=title_c, zorder=4)
-        ax.text(x + w / 2, y + h * 0.30, subtitle, ha="center", va="center",
-                fontsize=sub_fs, color=sub_c, zorder=4, linespacing=1.2)
+        ax.text(x + w / 2, y + h * sub_y, subtitle, ha="center", va="center",
+                fontsize=sub_fs, color=sub_c, zorder=4, linespacing=sub_ls)
     else:
         ax.text(x + w / 2, y + h / 2, title, ha="center", va="center",
                 fontsize=title_fs, fontweight="bold", color=title_c, zorder=4)
@@ -119,33 +120,34 @@ def draw_graphical_abstract(b4: dict, rob4: dict, lat4: dict, mod3: dict, padim3
     )
 
     # Panel 1: Restrained monochrome/steel-blue pipeline schematic
-    ax1 = fig.add_axes([0.02, 0.08, 0.35, 0.76])
+    ax1 = fig.add_axes([0.015, 0.08, 0.365, 0.76])
     ax1.set_xlim(0, 1)
     ax1.set_ylim(0, 1)
     ax1.axis("off")
     bg1 = FancyBboxPatch(
-        (0.01, 0.02), 0.98, 0.96, boxstyle="round,pad=0.01,rounding_size=0.03",
+        (0.008, 0.02), 0.984, 0.96, boxstyle="round,pad=0.01,rounding_size=0.03",
         facecolor=C_LIGHT_BG, edgecolor=C_GRAY, lw=0.9,
     )
     ax1.add_patch(bg1)
     ax1.text(0.5, 0.92, "1. Physics-Gated Dual-Branch Pipeline", ha="center", va="center",
              fontsize=8.5, fontweight="bold", color=C_CHARCOAL)
 
-    _draw_box(ax1, 0.05, 0.41, 0.19, 0.24, "256×256\nRGB", "Single Image", fc="#FFFFFF", ec=C_CHARCOAL, lw=0.9, title_fs=7.1, sub_fs=5.9)
-    _draw_box(ax1, 0.28, 0.41, 0.20, 0.24, "P1_Guided\nGate", "Immerkaer\n100% Noise", fc="#FFFFFF", ec=C_PRIMARY, lw=1.3, title_fs=6.8, sub_fs=5.6, title_c=C_PRIMARY)
-    _draw_box(ax1, 0.53, 0.62, 0.24, 0.21, "Frozen Edge\nBackbone", "R18 / MNv3\n(No Training)", fc="#E8EDF3", ec=C_SLATE, lw=0.9, title_fs=6.6, sub_fs=5.5)
-    _draw_box(ax1, 0.53, 0.20, 0.24, 0.23, "8-d Optical\nKernel", "Log-Homo + FFT\n+ EN-PHOT", fc="#FFFFFF", ec=C_PRIMARY, lw=1.3, title_fs=6.6, sub_fs=5.4, title_c=C_PRIMARY)
-    _draw_box(ax1, 0.80, 0.40, 0.17, 0.26, "Theory_T1\n+ Mech C", "α*=ρ²/(2−ρ²)\nMax−Q₂₅(D)", fc=C_PRIMARY, ec=C_PRIMARY, lw=1.1, title_fs=6.1, sub_fs=5.1, title_c="#FFFFFF", sub_c="#E2E8F0")
+    _draw_box(ax1, 0.03, 0.40, 0.175, 0.25, "256×256\nRGB", "Single Image", fc="#FFFFFF", ec=C_CHARCOAL, lw=0.9, title_fs=7.1, sub_fs=6.0)
+    _draw_box(ax1, 0.24, 0.40, 0.195, 0.25, "P1_Guided\nGate", "Immerkær\n100% Noise", fc="#FFFFFF", ec=C_PRIMARY, lw=1.3, title_fs=6.9, sub_fs=5.9, title_c=C_PRIMARY)
+    _draw_box(ax1, 0.48, 0.61, 0.25, 0.22, "Frozen Edge\nBackbone", "R18 / MNv3\n(No Training)", fc="#E8EDF3", ec=C_SLATE, lw=0.9, title_fs=6.7, sub_fs=5.8)
+    _draw_box(ax1, 0.48, 0.19, 0.25, 0.24, "8-d Optical\nKernel", "Log-Homo + FFT\n+ EN-PHOT", fc="#FFFFFF", ec=C_PRIMARY, lw=1.3, title_fs=6.7, sub_fs=5.7, title_c=C_PRIMARY)
+    _draw_box(ax1, 0.77, 0.375, 0.205, 0.30, "Theory_T1\n+ Mech C", r"$\alpha^*\!=\!\rho^2/(2\!-\!\rho^2)$" + "\n" + r"$\max\!-\!Q_{25}(D)$",
+              fc=C_PRIMARY, ec=C_PRIMARY, lw=1.1, title_fs=6.4, sub_fs=5.9, title_c="#FFFFFF", sub_c="#E2E8F0", title_y=0.69, sub_y=0.31, sub_ls=1.32)
     ax1.text(0.5, 0.095, "0 Extra Weights (+0.0 MB)  •  1.13–2.02 s Build", ha="center", va="center",
              fontsize=6.4, color=C_PRIMARY, fontweight="bold")
-    _arrow(ax1, 0.245, 0.53, 0.275, 0.53, C_CHARCOAL, 1.0)
-    _arrow(ax1, 0.485, 0.58, 0.525, 0.72, C_SLATE, 1.0)
-    _arrow(ax1, 0.485, 0.48, 0.525, 0.32, C_PRIMARY, 1.0)
-    _arrow(ax1, 0.775, 0.72, 0.80, 0.57, C_PRIMARY, 1.0)
-    _arrow(ax1, 0.775, 0.32, 0.80, 0.49, C_PRIMARY, 1.0)
+    _arrow(ax1, 0.209, 0.525, 0.236, 0.525, C_CHARCOAL, 1.0)
+    _arrow(ax1, 0.439, 0.58, 0.476, 0.72, C_SLATE, 1.0)
+    _arrow(ax1, 0.439, 0.47, 0.476, 0.31, C_PRIMARY, 1.0)
+    _arrow(ax1, 0.734, 0.72, 0.766, 0.56, C_PRIMARY, 1.0)
+    _arrow(ax1, 0.734, 0.31, 0.766, 0.49, C_PRIMARY, 1.0)
 
     # Panel 2: CPU-8T Pareto frontier
-    ax2 = fig.add_axes([0.425, 0.19, 0.25, 0.58])
+    ax2 = fig.add_axes([0.432, 0.19, 0.245, 0.58])
     pts = [
         ("v4 MNv3\n(4.3 MB)", lat4["models"]["RI_SpecAD_v4_MobileNetV3"]["cpu_8t"]["clean_full_map"]["fps_median"],
          b4["macro_summary"]["Overall_24"]["RI_SpecAD_v4_MobileNetV3"]["aupro_30"], 4.29, C_SECONDARY, "s", (-6, 12)),
@@ -210,67 +212,88 @@ def draw_graphical_abstract(b4: dict, rob4: dict, lat4: dict, mod3: dict, padim3
 # Fig 1: Restrained Monochrome + Steel-Blue Architecture Schematic
 # ---------------------------------------------------------------------------
 def draw_fig1_architecture() -> None:
-    fig = plt.figure(figsize=(10.5, 4.45), dpi=300)
-    ax = fig.add_axes([0.01, 0.02, 0.98, 0.94])
+    fig = plt.figure(figsize=(10.5, 4.75), dpi=300)
+    ax = fig.add_axes([0.008, 0.02, 0.984, 0.94])
     ax.set_xlim(0, 1)
     ax.set_ylim(0, 1)
     ax.axis("off")
 
-    ax.text(0.5, 0.95, "RI-SpecAD v4: Training-Free Physics-Gated Dual-Branch Architecture",
-            ha="center", va="center", fontsize=11.0, fontweight="bold", color=C_CHARCOAL)
+    ax.text(0.5, 0.955, "RI-SpecAD v4: Training-Free Physics-Gated Dual-Branch Architecture",
+            ha="center", va="center", fontsize=11.4, fontweight="bold", color=C_CHARCOAL)
 
     # Subtle monochrome dashed containers
     grp_opt = FancyBboxPatch(
-        (0.305, 0.07), 0.255, 0.36, boxstyle="round,pad=0.008,rounding_size=0.02",
+        (0.295, 0.065), 0.264, 0.38, boxstyle="round,pad=0.007,rounding_size=0.02",
         facecolor=C_LIGHT_BG, edgecolor=C_PRIMARY, lw=0.95, ls="--", zorder=1,
     )
     ax.add_patch(grp_opt)
-    ax.text(0.432, 0.098, "Zero-Parameter D₄-Equivariant Optical Branch (8-d)", ha="center", va="center",
-            fontsize=6.7, color=C_PRIMARY, fontweight="bold")
+    ax.text(0.427, 0.092, r"Zero-Parameter $D_4$-Equivariant Optical Branch (8-d)", ha="center", va="center",
+            fontsize=6.3, color=C_PRIMARY, fontweight="bold")
 
     grp_tr = FancyBboxPatch(
-        (0.578, 0.66), 0.245, 0.24, boxstyle="round,pad=0.008,rounding_size=0.02",
+        (0.578, 0.65), 0.252, 0.265, boxstyle="round,pad=0.007,rounding_size=0.02",
         facecolor=C_LIGHT_BG, edgecolor=C_SLATE, lw=0.9, ls="--", zorder=1,
     )
     ax.add_patch(grp_tr)
-    ax.text(0.700, 0.875, "Train-Only Calibration (0 Labels)", ha="center", va="center",
-            fontsize=6.8, color=C_CHARCOAL, fontweight="bold")
+    ax.text(0.704, 0.892, "Train-Only Calibration (0 Labels)", ha="center", va="center",
+            fontsize=7.4, color=C_CHARCOAL, fontweight="bold")
 
-    # Nodes: white/cool-gray with thin dark or steel-blue borders
-    _draw_box(ax, 0.02, 0.43, 0.095, 0.20, "Input\n256×256", "RGB [0,1]\nZero Crop", fc="#FFFFFF", ec=C_CHARCOAL, lw=1.0, title_fs=8.0, sub_fs=6.7)
-    _draw_box(ax, 0.145, 0.41, 0.13, 0.24, "Module P1\nGuided Purify", "σ_pix > 1.25 σ̂_base\nClean: 0-copy bypass\n5×5 reflect GF", fc="#FFFFFF", ec=C_PRIMARY, lw=1.4, title_fs=7.9, sub_fs=6.2, title_c=C_PRIMARY)
+    # Nodes: white/cool-gray with thin dark or steel-blue borders & crisp mathtext formulas
+    _draw_box(ax, 0.015, 0.415, 0.10, 0.22, "Input\n256×256", "RGB [0,1]\nZero Crop",
+              fc="#FFFFFF", ec=C_CHARCOAL, lw=1.0, title_fs=8.5, sub_fs=7.3, title_y=0.68, sub_y=0.28)
+    _draw_box(ax, 0.138, 0.38, 0.138, 0.29, "Module P1\nGuided Purify",
+              r"$\sigma_{\mathrm{pix}} > 1.25\hat{\sigma}_{\mathrm{base}}$" + "\nClean: 0-copy bypass\n5×5 reflect GF",
+              fc="#FFFFFF", ec=C_PRIMARY, lw=1.4, title_fs=8.4, sub_fs=7.1, title_c=C_PRIMARY, title_y=0.73, sub_y=0.33, sub_ls=1.30)
 
-    _draw_box(ax, 0.32, 0.56, 0.225, 0.22, "Frozen Edge Backbone", "ResNet-18 (384-d) / MNv3-S (72-d)\nlayer2 + layer3, L₂-normalized\n32×32 spatial grid (f̂_sp)", fc="#E8EDF3", ec=C_CHARCOAL, lw=1.0, title_fs=8.1, sub_fs=6.4)
+    _draw_box(ax, 0.306, 0.555, 0.242, 0.24, "Frozen Edge Backbone",
+              "ResNet-18 (384-d) / MNv3-S (72-d)\nlayer2 + layer3, " + r"$L_2$" + "-normalized\n" + r"32×32 spatial grid ($\hat{f}_{\mathrm{sp}}$)",
+              fc="#E8EDF3", ec=C_CHARCOAL, lw=1.0, title_fs=8.6, sub_fs=7.2, title_y=0.75, sub_y=0.36, sub_ls=1.30)
 
-    _draw_box(ax, 0.32, 0.26, 0.105, 0.14, "Log-Homo\nReflectance", "log(I+ε) − G₂₁*log(I+ε)", fc="#FFFFFF", ec=C_PRIMARY, lw=1.0, title_fs=6.9, sub_fs=5.6, title_c=C_PRIMARY)
-    _draw_box(ax, 0.44, 0.26, 0.105, 0.14, "3-Band FFT\n+ EN-PHOT", "r=0.09, 0.18, high\nγ=4.0, σ̂_exc²", fc="#FFFFFF", ec=C_PRIMARY, lw=1.0, title_fs=6.9, sub_fs=5.6, title_c=C_PRIMARY)
-    _draw_box(ax, 0.32, 0.13, 0.225, 0.095, "MAD Norm & 8×8 Pool → f̂_opt (8-d)", "", fc="#FFFFFF", ec=C_SLATE, lw=0.9, title_fs=6.6, title_c=C_CHARCOAL)
+    _draw_box(ax, 0.306, 0.255, 0.112, 0.165, "Log-Homo\nReflectance",
+              r"$\log(L_p\!+\!\epsilon)-$" + "\n" + r"$G_{21}*\log(L_p\!+\!\epsilon)$",
+              fc="#FFFFFF", ec=C_PRIMARY, lw=1.0, title_fs=7.6, sub_fs=6.9, title_c=C_PRIMARY, title_y=0.72, sub_y=0.30, sub_ls=1.22)
+    _draw_box(ax, 0.436, 0.255, 0.112, 0.165, "3-Band FFT\n+ EN-PHOT",
+              r"$r = 0.09, 0.18, \mathrm{hi}$" + "\n" + r"$\gamma = 4.0,\ \sigma_{\mathrm{ex}}^2$",
+              fc="#FFFFFF", ec=C_PRIMARY, lw=1.0, title_fs=7.6, sub_fs=7.1, title_c=C_PRIMARY, title_y=0.72, sub_y=0.30, sub_ls=1.25)
+    _draw_box(ax, 0.306, 0.125, 0.242, 0.098,
+              r"MAD Norm & 8×8 Pool $\rightarrow\ \hat{f}_{\mathrm{opt}}$ (8-d)", "",
+              fc="#FFFFFF", ec=C_SLATE, lw=0.9, title_fs=7.4, title_c=C_CHARCOAL)
 
-    _draw_box(ax, 0.59, 0.685, 0.22, 0.155, "Theory_T1 Gate", "ρc = S_sp · H_intra\nαc* = ρc² / (2 − ρc²)\nNo empirical constant", fc="#FFFFFF", ec=C_PRIMARY, lw=1.4, title_fs=7.8, sub_fs=6.1, title_c=C_PRIMARY)
+    _draw_box(ax, 0.590, 0.675, 0.228, 0.188, "Theory_T1 Gate",
+              r"$\rho_c = S_{\mathrm{sp}}\cdot H_{\mathrm{intra}}$" + "\n" + r"$\alpha_c^* = \rho_c^2 / (2 - \rho_c^2)$" + "\nNo empirical constant",
+              fc="#FFFFFF", ec=C_PRIMARY, lw=1.4, title_fs=8.5, sub_fs=7.4, title_c=C_PRIMARY, title_y=0.78, sub_y=0.38, sub_ls=1.32)
 
-    _draw_box(ax, 0.59, 0.37, 0.14, 0.22, "Spherical\nFusion", "z̃ = L₂([f̂_sp, √αc* f̂_opt])\nSingle Unit Sphere\n(392-d / 80-d)", fc="#E8EDF3", ec=C_PRIMARY, lw=1.2, title_fs=7.6, sub_fs=6.0, title_c=C_PRIMARY)
-    _draw_box(ax, 0.755, 0.37, 0.10, 0.22, "Coreset\nBank", "Greedy k-center\n2,048 patches\n0.63 / 3.06 MB", fc="#FFFFFF", ec=C_CHARCOAL, lw=1.0, title_fs=7.5, sub_fs=5.9)
+    _draw_box(ax, 0.590, 0.355, 0.148, 0.245, "Spherical\nFusion",
+              r"$\tilde{z}=L_2([\hat{f}_{\mathrm{sp}},\sqrt{\alpha_c^*}\hat{f}_{\mathrm{opt}}])$" + "\nSingle Unit Sphere\n(392-d / 80-d)",
+              fc="#E8EDF3", ec=C_PRIMARY, lw=1.2, title_fs=8.3, sub_fs=7.0, title_c=C_PRIMARY, title_y=0.73, sub_y=0.32, sub_ls=1.32)
+    _draw_box(ax, 0.760, 0.355, 0.098, 0.245, "Coreset\nBank",
+              "Greedy k-center\n2,048 patches\n0.63 / 3.06 MB",
+              fc="#FFFFFF", ec=C_CHARCOAL, lw=1.0, title_fs=8.1, sub_fs=6.9, title_y=0.73, sub_y=0.32, sub_ls=1.30)
 
-    _draw_box(ax, 0.88, 0.54, 0.105, 0.20, "score_sm\n+ 256² Map", "Ranking & Pixel\nLocalization\n(12.2 ms GPU)", fc="#FFFFFF", ec=C_CHARCOAL, lw=1.0, title_fs=7.2, sub_fs=5.9)
-    _draw_box(ax, 0.88, 0.24, 0.105, 0.20, "Mech C\nscore_cal", "max(D₃₂)−Q₂₅(D₃₂)\nFixed-Tc FPR\nCalibration", fc=C_PRIMARY, ec=C_PRIMARY, lw=1.2, title_fs=7.2, sub_fs=5.9, title_c="#FFFFFF", sub_c="#E2E8F0")
+    _draw_box(ax, 0.878, 0.535, 0.11, 0.22, "score_sm\n+ 256² Map",
+              "Ranking & Pixel\nLocalization\n(12.2 ms GPU)",
+              fc="#FFFFFF", ec=C_CHARCOAL, lw=1.0, title_fs=8.0, sub_fs=6.9, title_y=0.73, sub_y=0.32, sub_ls=1.30)
+    _draw_box(ax, 0.878, 0.22, 0.11, 0.22, "Mech C\nscore_cal",
+              r"$\max(D_{32})-$" + "\n" + r"$Q_{25}(D_{32})$" + "\nFixed-$T_c$ Cal.",
+              fc=C_PRIMARY, ec=C_PRIMARY, lw=1.2, title_fs=8.0, sub_fs=7.1, title_c="#FFFFFF", sub_c="#E2E8F0", title_y=0.73, sub_y=0.32, sub_ls=1.26)
 
-    _arrow(ax, 0.117, 0.53, 0.143, 0.53, C_CHARCOAL, 1.2)
-    _arrow(ax, 0.278, 0.58, 0.317, 0.67, C_CHARCOAL, 1.2)
-    _arrow(ax, 0.278, 0.48, 0.317, 0.33, C_PRIMARY, 1.2)
-    _arrow(ax, 0.427, 0.33, 0.438, 0.33, C_PRIMARY, 1.0)
-    _arrow(ax, 0.492, 0.258, 0.492, 0.228, C_PRIMARY, 1.0)
-    _arrow(ax, 0.547, 0.67, 0.588, 0.51, C_CHARCOAL, 1.2)
-    _arrow(ax, 0.547, 0.69, 0.588, 0.75, C_SLATE, 1.0, ls="--")
-    _arrow(ax, 0.547, 0.178, 0.588, 0.43, C_PRIMARY, 1.2)
-    _arrow(ax, 0.66, 0.682, 0.66, 0.594, C_PRIMARY, 1.2, ls="--")
-    _arrow(ax, 0.733, 0.48, 0.753, 0.48, C_CHARCOAL, 1.2)
-    _arrow(ax, 0.858, 0.52, 0.878, 0.63, C_CHARCOAL, 1.1)
-    _arrow(ax, 0.858, 0.44, 0.878, 0.35, C_PRIMARY, 1.1)
+    _arrow(ax, 0.119, 0.525, 0.134, 0.525, C_CHARCOAL, 1.2)
+    _arrow(ax, 0.280, 0.58, 0.302, 0.675, C_CHARCOAL, 1.2)
+    _arrow(ax, 0.280, 0.465, 0.302, 0.335, C_PRIMARY, 1.2)
+    _arrow(ax, 0.422, 0.337, 0.432, 0.337, C_PRIMARY, 1.0)
+    _arrow(ax, 0.492, 0.251, 0.492, 0.227, C_PRIMARY, 1.0)
+    _arrow(ax, 0.552, 0.665, 0.586, 0.515, C_CHARCOAL, 1.2)
+    _arrow(ax, 0.552, 0.695, 0.586, 0.76, C_SLATE, 1.0, ls="--")
+    _arrow(ax, 0.552, 0.174, 0.586, 0.425, C_PRIMARY, 1.2)
+    _arrow(ax, 0.664, 0.671, 0.664, 0.604, C_PRIMARY, 1.2, ls="--")
+    _arrow(ax, 0.742, 0.478, 0.756, 0.478, C_CHARCOAL, 1.2)
+    _arrow(ax, 0.862, 0.525, 0.874, 0.635, C_CHARCOAL, 1.1)
+    _arrow(ax, 0.862, 0.43, 0.874, 0.34, C_PRIMARY, 1.1)
 
     ax.text(
         0.5, 0.025,
         "Strict Intra-Image Inference  |  Zero Cross-Image Batch Statistics  |  Differential Perturbation Probe = 0.00e+00  |  P1 + Mech C Extra Weights = 0.0 MB",
-        ha="center", va="center", fontsize=7.3, color="#475569", style="italic",
+        ha="center", va="center", fontsize=7.5, color="#475569", style="italic",
     )
     _save_fig(fig, "Fig1_RISpecAD_v4_Architecture", dpi=300, save_pdf=True)
 
